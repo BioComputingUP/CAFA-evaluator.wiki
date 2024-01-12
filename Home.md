@@ -1,6 +1,6 @@
 * Workflow
 * Internal representations
- * Ontology
+ ** Ontology
   * Topological sorting
  * Ground truth and predictions
  * Information accretion
