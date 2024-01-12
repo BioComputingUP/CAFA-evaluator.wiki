@@ -5,11 +5,11 @@
    * Ground truth and predictions
    * Information accretion
 * Evaluation
-* * Normalization
-* * Roots
-* * Score propagation
-* * Thresholds granularity
-* * Monotonic curves
+   * Normalization
+   * Roots
+   * Score propagation
+   * Thresholds granularity
+   * Monotonic curves
 
 
 
