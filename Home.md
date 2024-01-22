@@ -1,5 +1,7 @@
 ## Workflow
-## Internal representation
+
+[[/doc/figures/workflow_bg.png]]
+
 
 ### Ontology and topological sorting
 
