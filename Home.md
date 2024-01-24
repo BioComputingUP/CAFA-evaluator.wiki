@@ -4,7 +4,6 @@ The word `aspect`, `namespace` and `sub-ontology` are used interchangeably in th
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2d917580-0406-4c20-8572-aae37e3105b2">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/68996bd6-5cd8-47ae-9073-ff8b9804a986">
   <img alt="workflow" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/68996bd6-5cd8-47ae-9073-ff8b9804a986">
 </picture>
 
@@ -41,10 +40,8 @@ Two propagation strategies are available:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/7b04bced-968f-4fd3-984a-9b51445f64fd">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f">
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f">
 </picture>
-
 
 
 In some cases the propagation strategy can affect the final evaluation and is not possible to predict which one gives higher scores without knowing the data.
