@@ -39,7 +39,7 @@ Two propagation strategies are available:
   - `fill` prediction scores are propagated without overwriting the scores assigned to the parents.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/7b04bced-968f-4fd3-984a-9b51445f64fd" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7b04bced-968f-4fd3-984a-9b51445f64fd" width="800">
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f" width="800">
 </picture>
 
@@ -62,21 +62,21 @@ The CAFA-evaluator package provides different normalization strategies to provid
 In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1037-6) normalization is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3f398fae-cd65-435e-8249-906d7a53fb18" width="320">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/e1fa5248-0bbb-4173-b6e1-d4e485cd28c4" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3f398fae-cd65-435e-8249-906d7a53fb18" width="320">
+  <img alt="precision" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/e1fa5248-0bbb-4173-b6e1-d4e485cd28c4" width="320">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/03bc5d85-258e-4545-ad6a-4008096b81bf" width="320">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3ca21112-1ffc-49c2-88a9-fcfaa5c12ebf" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/03bc5d85-258e-4545-ad6a-4008096b81bf" width="320">
+  <img alt="recall" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3ca21112-1ffc-49c2-88a9-fcfaa5c12ebf" width="320">
 </picture>
 
 In the example below, target no. 2 is in the ground truth but it is not predicted. In the `cafa` and `gt` normalization modes the recall is normalized by the number of targets in the ground truth and therefore the method is penalized, while the `pred` normalization consider only targets for which there is a prediction at a given score.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="800">
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d7c9ae69-df65-442d-8209-9bc426ed503a" width="800">
 </picture>
 
@@ -85,15 +85,15 @@ In the example below, target no. 2 is in the ground truth but it is not predicte
 When the information accretion (IA) file is provided, the CAFA-evaluator tools also provides weighted evaluation for the precision, recall, misinformation and remaining uncertainty measures. This is provided by weighting nodes in the graph based on thei information accretion before calculating the confusion matrix. For example, for a given target the TP is not simply the number of intersecting nodes between the prediction and ground truth sub-graphs, but instead the sum of intersecting nodes multiplied by the corresponding imformation accretion value. Misinformation and remaining uncertainty are always normalized (micro-average) considering all targets in the ground truth. As in the formulas below.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/f63d32ab-30eb-49d7-8b60-c369d0693a29" width="350">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7cd83ec6-191f-4a35-926d-26d16fea0aab" width="350">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/f63d32ab-30eb-49d7-8b60-c369d0693a29" width="350">
+  <img alt="mi" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7cd83ec6-191f-4a35-926d-26d16fea0aab" width="350">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/2740887a-97a5-4cc7-9f23-a4004537be49" width="350">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5a55a3cb-550a-43c1-be69-bb7fd12c4ae7" width="350">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2740887a-97a5-4cc7-9f23-a4004537be49" width="350">
+  <img alt="ru" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5a55a3cb-550a-43c1-be69-bb7fd12c4ae7" width="350">
 </picture>
 
 Information accretion can be calculated as described in
@@ -108,8 +108,8 @@ A nicer explanation is also provided in a [Kaggle discussion thread](https://www
 The example below shows the effect of the two different propagation startegy for the first example figure of this page. `max` propagation on the left, and `fill` on the right. Notably in this specific case, the fill propagation gives a higher F-max.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/221c2aad-03b8-4ecc-b858-f6c33cab8b28" width="800">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
+  <img alt="propagation_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/221c2aad-03b8-4ecc-b858-f6c33cab8b28" width="800">
 </picture>
 
 **Normalization and roots**
@@ -117,8 +117,8 @@ The example below shows the effect of the two different propagation startegy for
 The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the figure above. On the right, the same plot show the effect of removing the roots from the ontology (and therefore excluding them from both the ground truth and the prediction).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/5308abc5-c0a7-4854-95a4-3f1f76742cc1" width="1100">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8fa4eeb3-8d9f-4950-9b99-d42018ba1da4" width="1100">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5308abc5-c0a7-4854-95a4-3f1f76742cc1" width="1100">
+  <img alt="normalization_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8fa4eeb3-8d9f-4950-9b99-d42018ba1da4" width="1100">
 </picture>
 
 **Threshold step**
@@ -126,8 +126,8 @@ The example below shows the effect on the precision recall curves and max F-scor
 The example below show the effect of changing the threshold step (`th_step`) parameter for the evaluation. The evaluation has been performed on predictions of about 1,000 targets from previous CAFA challenges.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/b633b793-9b5b-4f2a-b8a4-8d1b090fb93b" width="1170">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/eb08ca26-e494-4858-884a-963f53882c94" width="1170">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b633b793-9b5b-4f2a-b8a4-8d1b090fb93b" width="1170">
+  <img alt="threshold_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/eb08ca26-e494-4858-884a-963f53882c94" width="1170">
 </picture>
 
 
@@ -136,9 +136,10 @@ The example below show the effect of changing the threshold step (`th_step`) par
 The example below shows the effect of applying the `cumulate` falg in `plot.ipunb` Jupyter Notebook for generating the precision-recall curves. This option is necessary to generate curves identical to those available in CAFA evaluation. Data for this example are taken from the evaluation of prediction methods trained to predict the subset of Gene Ontology terms available in the [DisProt database](https:\\disprot.org).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/b50841b7-9162-4d5c-9b4e-cd111d122a31" width="770">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/0cc9de9e-fa9a-480c-924f-4751f9052e0e" width="770">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b50841b7-9162-4d5c-9b4e-cd111d122a31" width="770">
+  <img alt="monotonic_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/0cc9de9e-fa9a-480c-924f-4751f9052e0e" width="770">
 </picture>
+
 
 ## Critical Assessment of protein Function Annotation (CAFA)
 
