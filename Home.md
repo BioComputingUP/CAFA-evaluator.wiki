@@ -48,16 +48,16 @@ Two propagation strategies are available:
 
 In some cases the propagation strategy can affect the final evaluation and is not possible to predict which one gives higher scores without knowing the data.
 
-### Evaluation
+## Evaluation
 
-**Confusion matrix**
+### Confusion matrix
 
 After the ground truth and prediction matrices are propagated, for each target is calculated the intersection and the difference between the predicted and ground truth sub-graph for a given target. Therefore is possible to calculate a sort of confusion matrix where the 
 true positives (TP) correspond to the intersaction, the false positives (FP) are ontology nodes predicted but not in the ground truth and the false negatives (FN) are those in the ground truth but not predicted. In CAFA FN and FP are referred as remaining uncertainty (ru), misinformation (mi).
 
 Note that TN are not considered since usually the ontology graph is huge compared to the terms associated to a target and evaluation metrices using TN are not meaningful in this context.
 
-**Normalization**
+### Normalization
 
 The CAFA-evaluator package provides different normalization strategies to provide an evaluation at the dataset level (micro-average). 
 
@@ -86,7 +86,7 @@ In the example below, target no. 2 is in the ground truth but it is not predicte
 </picture>
 </p>
 
-**Information accretion and weighted evaluation**
+### Information accretion and weighted evaluation
 
 When the information accretion (IA) file is provided, the CAFA-evaluator tools also provides weighted evaluation for the precision, recall, misinformation and remaining uncertainty measures. This is provided by weighting nodes in the graph based on thei information accretion before calculating the confusion matrix. For example, for a given target the TP is not simply the number of intersecting nodes between the prediction and ground truth sub-graphs, but instead the sum of intersecting nodes multiplied by the corresponding imformation accretion value. Misinformation and remaining uncertainty are always normalized (micro-average) considering all targets in the ground truth. As in the formulas below.
 
@@ -109,9 +109,9 @@ Information accretion can be calculated as described in
 
 A nicer explanation is also provided in a [Kaggle discussion thread](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/405237).
 
-### Examples
+## Examples
 
-**Propagation** 
+### Propagation
 
 The example below shows the effect of the two different propagation startegy for the first example figure of this page. `max` propagation on the left, and `fill` on the right. Notably in this specific case, the fill propagation gives a higher F-max.
 
@@ -120,7 +120,7 @@ The example below shows the effect of the two different propagation startegy for
   <img alt="propagation_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/221c2aad-03b8-4ecc-b858-f6c33cab8b28" width="800">
 </picture>
 
-**Normalization and roots**
+### Normalization and roots
 
 The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the figure above. On the right, the same plot show the effect of removing the roots from the ontology (and therefore excluding them from both the ground truth and the prediction).
 
@@ -129,7 +129,7 @@ The example below shows the effect on the precision recall curves and max F-scor
   <img alt="normalization_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8fa4eeb3-8d9f-4950-9b99-d42018ba1da4" width="1100">
 </picture>
 
-**Threshold step**
+### Number of thresholds (tau)
 
 The example below show the effect of changing the threshold step (`th_step`) parameter for the evaluation. The evaluation has been performed on predictions of about 1,000 targets from previous CAFA challenges.
 
@@ -139,7 +139,7 @@ The example below show the effect of changing the threshold step (`th_step`) par
 </picture>
 
 
-**Monotonic curves**
+### Monotonic curves
 
 The example below shows the effect of applying the `cumulate` falg in `plot.ipunb` Jupyter Notebook for generating the precision-recall curves. This option is necessary to generate curves identical to those available in CAFA evaluation. Data for this example are taken from the evaluation of prediction methods trained to predict the subset of Gene Ontology terms available in the [DisProt database](https:\\disprot.org).
 
