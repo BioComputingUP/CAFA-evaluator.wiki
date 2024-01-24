@@ -38,10 +38,12 @@ Two propagation strategies are available:
   - `max` scores are propagated considering always the max.
   - `fill` prediction scores are propagated without overwriting the scores assigned to the parents.
 
+<p align="center" width="100%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7b04bced-968f-4fd3-984a-9b51445f64fd" width="800">
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f" width="800">
 </picture>
+</p>
 
 
 In some cases the propagation strategy can affect the final evaluation and is not possible to predict which one gives higher scores without knowing the data.
@@ -61,6 +63,7 @@ The CAFA-evaluator package provides different normalization strategies to provid
 
 In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1037-6) normalization is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
 
+<p align="center" width="100%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3f398fae-cd65-435e-8249-906d7a53fb18" width="320">
   <img alt="precision" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/e1fa5248-0bbb-4173-b6e1-d4e485cd28c4" width="320">
@@ -72,18 +75,22 @@ In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/03bc5d85-258e-4545-ad6a-4008096b81bf" width="320">
   <img alt="recall" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3ca21112-1ffc-49c2-88a9-fcfaa5c12ebf" width="320">
 </picture>
+</p>
 
 In the example below, target no. 2 is in the ground truth but it is not predicted. In the `cafa` and `gt` normalization modes the recall is normalized by the number of targets in the ground truth and therefore the method is penalized, while the `pred` normalization consider only targets for which there is a prediction at a given score.
 
+<p align="center" width="100%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="800">
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d7c9ae69-df65-442d-8209-9bc426ed503a" width="800">
 </picture>
+</p>
 
 **Information accretion and weighted evaluation**
 
 When the information accretion (IA) file is provided, the CAFA-evaluator tools also provides weighted evaluation for the precision, recall, misinformation and remaining uncertainty measures. This is provided by weighting nodes in the graph based on thei information accretion before calculating the confusion matrix. For example, for a given target the TP is not simply the number of intersecting nodes between the prediction and ground truth sub-graphs, but instead the sum of intersecting nodes multiplied by the corresponding imformation accretion value. Misinformation and remaining uncertainty are always normalized (micro-average) considering all targets in the ground truth. As in the formulas below.
 
+<p align="center" width="100%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/f63d32ab-30eb-49d7-8b60-c369d0693a29" width="350">
   <img alt="mi" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7cd83ec6-191f-4a35-926d-26d16fea0aab" width="350">
@@ -95,6 +102,7 @@ When the information accretion (IA) file is provided, the CAFA-evaluator tools a
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2740887a-97a5-4cc7-9f23-a4004537be49" width="350">
   <img alt="ru" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5a55a3cb-550a-43c1-be69-bb7fd12c4ae7" width="350">
 </picture>
+</p>
 
 Information accretion can be calculated as described in
 [Wyatt and Radivojac, Bioinformatics, 2013](https://pubmed.ncbi.nlm.nih.gov/23813009/).
