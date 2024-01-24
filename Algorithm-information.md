@@ -57,15 +57,15 @@ The CAFA-evaluator package provides different normalization strategies to provid
 In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1037-6) normalization is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
 
 <p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3f398fae-cd65-435e-8249-906d7a53fb18" width="300">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3f398fae-cd65-435e-8249-906d7a53fb18" width="320">
 <br><br>
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/03bc5d85-258e-4545-ad6a-4008096b81bf" width="300">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/03bc5d85-258e-4545-ad6a-4008096b81bf" width="320">
 </p>
 
 In the example below, target no. 2 is in the ground truth but it is not predicted. In the `cafa` and `gt` normalization modes the recall is normalized by the number of targets in the ground truth and therefore the method is penalized, while the `pred` normalization consider only targets for which there is a prediction at a given score.
 
 <p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="700">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="800">
 </p>
 
 
@@ -74,9 +74,9 @@ In the example below, target no. 2 is in the ground truth but it is not predicte
 When the information accretion (IA) file is provided, the CAFA-evaluator tools also provides weighted evaluation for the precision, recall, misinformation and remaining uncertainty measures. This is provided by weighting nodes in the graph based on thei information accretion before calculating the confusion matrix. For example, for a given target the TP is not simply the number of intersecting nodes between the prediction and ground truth sub-graphs, but instead the sum of intersecting nodes multiplied by the corresponding imformation accretion value. Misinformation and remaining uncertainty are always normalized (micro-average) considering all targets in the ground truth. As in the formulas below.
 
 <p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2740887a-97a5-4cc7-9f23-a4004537be49" width="300">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2740887a-97a5-4cc7-9f23-a4004537be49" width="350">
 <br><br>
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/f63d32ab-30eb-49d7-8b60-c369d0693a29" width="300">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/f63d32ab-30eb-49d7-8b60-c369d0693a29" width="350">
 </p>
 
 Information accretion can be calculated as described in
