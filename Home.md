@@ -39,8 +39,8 @@ Two propagation strategies are available:
   - `fill` prediction scores are propagated without overwriting the scores assigned to the parents.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/7b04bced-968f-4fd3-984a-9b51445f64fd" width="400">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/7b04bced-968f-4fd3-984a-9b51445f64fd" width="800">
+  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f" width="800">
 </picture>
 
 
@@ -66,7 +66,7 @@ In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/e1fa5248-0bbb-4173-b6e1-d4e485cd28c4" width="320">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/03bc5d85-258e-4545-ad6a-4008096b81bf" width="320">
@@ -89,7 +89,7 @@ When the information accretion (IA) file is provided, the CAFA-evaluator tools a
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7cd83ec6-191f-4a35-926d-26d16fea0aab" width="350">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/2740887a-97a5-4cc7-9f23-a4004537be49" width="350">
@@ -109,9 +109,8 @@ The example below shows the effect of the two different propagation startegy for
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
-  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/" width="800">
+  <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/221c2aad-03b8-4ecc-b858-f6c33cab8b28" width="800">
 </picture>
-
 
 **Normalization and roots**
 
