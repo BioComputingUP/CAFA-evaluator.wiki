@@ -42,7 +42,7 @@ Two propagation strategies are available:
 ### Evaluation
 
 <p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/ede7d67a-e12d-4ba2-addb-70b5b2bb40d1" width="700">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="700">
 </p>
 
 
