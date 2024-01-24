@@ -84,11 +84,26 @@ Information accretion can be calculated as described in
 
 A nicer explanation is also provided in a [Kaggle discussion thread](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/405237).
 
-## Evaluation examples
+**Examples**
 
-  * Normalization
-  * Roots
-  * Thresholds granularity
+The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the figure above. On the right, the same plot show the effect of removing the roots from the ontology (and therefore excluding them from both the ground truth and the prediction).
+
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5308abc5-c0a7-4854-95a4-3f1f76742cc1" width="1100">
+</p>
+
+The example below shows the effect of the two different propagation startegy for the first example figure of this page. `max` propagation on the left, and `fill` on the right. Notably in this specific case, the fill propagation gives a higher F-max.
+
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
+</p>
+
+The example below show the effect of changing the threshold step (`th_step`) parameter for the evaluation. The evaluation has been performed on predictions from previous CAFA challenges.
+
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b633b793-9b5b-4f2a-b8a4-8d1b090fb93b" width="1200">
+</p>
+
   * Monotonic curves
 
 ## Critical Assessment of protein Function Annotation (CAFA)
