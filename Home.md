@@ -39,21 +39,53 @@ Two propagation strategies are available:
     <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7b04bced-968f-4fd3-984a-9b51445f64fd" width="700">
 </p>
 
+In some cases the propagation strategy can affect the final evaluation and is not possible to predict which one gives higher scores without knowing the data.
+
 ### Evaluation
+
+**Confusion matrix**
+
+After the ground truth and prediction matrices are propagated, for each target is calculated the intersection and the difference between the predicted and ground truth sub-graph for a given target. Therefore is possible to calculate a sort of confusion matrix where the 
+true positives (TP) correspond to the intersaction, the false positives (FP) are ontology nodes predicted but not in the ground truth and the false negatives (FN) are those in the ground truth but not predicted. In CAFA FN and FP are referred as remaining uncertainty (ru), misinformation (mi).
+
+Note that TN are not considered since usually the ontology graph is huge compared to the terms associated to a target and evaluation metrices using TN are not meaningful in this context.
+
+**Normalization**
+
+The CAFA-evaluator package provides different normalization strategies to provide an evaluation at the dataset level (micro-average). 
+
+In CAFA normalizatio is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
+
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3f398fae-cd65-435e-8249-906d7a53fb18" width="300">
+<br><br>
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/03bc5d85-258e-4545-ad6a-4008096b81bf" width="300">
+</p>
+
+In the example below, target no. 2 is in the ground truth but it is not predicted. In the `cafa` and `gt` normalization modes the recall is normalized by the number of targets in the ground truth and therefore the method is penalized, while the `pred` normalization consider only targets for which there is a prediction at a given score.
 
 <p align="center" width="100%">
     <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/1de5194f-9c81-4471-8db4-bf672a1a5bf5" width="700">
 </p>
 
 
+**Information accretion and weighted evaluation**
+
+
+## Evaluation examples
+
+  * Normalization
+  * Roots
+  * Thresholds granularity
+  * Monotonic curves
 
 ## Critical Assessment of protein Function Annotation (CAFA)
 
 ### Provious CAFA challanges
 In order to replicate CAFA results, you can simply adapt the input files. 
-  - *No/partial knowledge* can be reproduced by filtering/splitting the **ground truth file** 
+  - *No/partial knowledge* can be reproduced by filtering/splitting the `ground truth file` 
   - In order to exclude specific terms from the analyses, 
-e.g. generic "binding" terms, you can directly modify the input **ontology file** 
+e.g. generic "binding" terms, you can directly modify the input `ontology file` 
 
 ### CAFA5 / Kaggle
 Owing to its reliability and accuracy, the organizers have selected CAFA-evaluator as the official evaluation software
@@ -66,20 +98,6 @@ In the example above the method prediction file should be inside the `prediction
 evaluated against the `test_terms.tsv` file (not available to participants) containing the ground truth.
 
 
-
-
-### Ontology and topological sorting
-
-
-
-   * Ground truth and predictions
-   * Information accretion
-## Evaluation
-   * Normalization
-   * Roots
-   * Score propagation
-   * Thresholds granularity
-   * Monotonic curves
 
 
 
