@@ -22,7 +22,7 @@ removed from the ontology.
 (N = number of ground truth targets; M = number of ontology terms of a single aspect)
 for each aspect in the ground truth file.
 
-- An array of the same size (rows `&le; N`), but containing floats (the prediction scores) instead of booleans, 
+- An array of the same size (rows &le; N), but containing floats (the prediction scores) instead of booleans, 
 is stored for each prediction file. Prediction files are processed one by one and the matrix gets reassigned.
 
 ### Propagation and topological sorting
@@ -40,6 +40,10 @@ Two propagation strategies are available:
 </p>
 
 ### Evaluation
+
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/ede7d67a-e12d-4ba2-addb-70b5b2bb40d1" width="700">
+</p>
 
 
 
