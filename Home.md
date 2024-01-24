@@ -16,7 +16,7 @@ removed from the ontology.
 
 `Prediction folder` - Prediction files inside the prediction folder are filtered considering only those targets included in the ground truth and only those terms included in the ontology file. If the ground truth contains only annotations from one aspect (e.g. "molecular function"), the evaluation is provided only for that aspect.
 
-## Internal representation and memory usage
+### Internal representation and memory usage
 
 - The algorithm stores in memory a Numpy boolean `N x M` array 
 (N = number of ground truth targets; M = number of ontology terms of a single aspect)
@@ -25,13 +25,21 @@ for each aspect in the ground truth file.
 - An array of the same size (rows `&le; N`), but containing floats (the prediction scores) instead of booleans, 
 is stored for each prediction file. Prediction files are processed one by one and the matrix gets reassigned.
 
-## Propagation and topological sorting
+### Propagation and topological sorting
 
 Both the predictions and the ground truth annotations are always propagated up to the ontology root(s). 
-Two strategies are available: i) prediction scores are propagated without overwriting the scores 
-assigned to the parents; ii) scores are propagated considering always the max.
+The tologically sorted list of nodes allows to optimize the propagation process by scanning the prediction and ground
+truth matrices only once based on the indexed provided in the sorting vector.
 
+Two propagation strategies are available:
+  - `max` scores are propagated considering always the max.
+  - `fill` prediction scores are propagated without overwriting the scores assigned to the parents.
 
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7b04bced-968f-4fd3-984a-9b51445f64fd" width="700">
+</p>
+
+### Evaluation
 
 
 
