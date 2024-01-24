@@ -21,9 +21,9 @@ removed from the ontology.
 - The algorithm stores in memory a Numpy boolean `N x M` array 
 (N = number of ground truth targets; M = number of ontology terms of a single aspect)
 for each aspect in the ground truth file.
-
 - An array of the same size (rows &le; N), but containing floats (the prediction scores) instead of booleans, 
 is stored for each prediction file. Prediction files are processed one by one and the matrix gets reassigned.
+- When running the code in parallel consider the ground truth matrix gets cloned in every thread. Be careful if you are short in memory.
 
 ### Propagation and topological sorting
 
@@ -54,7 +54,7 @@ Note that TN are not considered since usually the ontology graph is huge compare
 
 The CAFA-evaluator package provides different normalization strategies to provide an evaluation at the dataset level (micro-average). 
 
-In CAFA normalizatio is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
+In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1037-6) normalization is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
 
 <p align="center" width="100%">
     <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/3f398fae-cd65-435e-8249-906d7a53fb18" width="300">
@@ -71,6 +71,18 @@ In the example below, target no. 2 is in the ground truth but it is not predicte
 
 **Information accretion and weighted evaluation**
 
+When the information accretion (IA) file is provided, the CAFA-evaluator tools also provides weighted evaluation for the precision, recall, misinformation and remaining uncertainty measures. This is provided by weighting nodes in the graph based on thei information accretion before calculating the confusion matrix. For example, for a given target the TP is not simply the number of intersecting nodes between the prediction and ground truth sub-graphs, but instead the sum of intersecting nodes multiplied by the corresponding imformation accretion value. Misinformation and remaining uncertainty are always normalized (micro-average) considering all targets in the ground truth. As in the formulas below.
+
+<p align="center" width="100%">
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2740887a-97a5-4cc7-9f23-a4004537be49" width="300">
+<br><br>
+    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/f63d32ab-30eb-49d7-8b60-c369d0693a29" width="300">
+</p>
+
+Information accretion can be calculated as described in
+[Wyatt and Radivojac, Bioinformatics, 2013](https://pubmed.ncbi.nlm.nih.gov/23813009/).
+
+A nicer explanation is also provided in a [Kaggle discussion thread](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/405237).
 
 ## Evaluation examples
 
