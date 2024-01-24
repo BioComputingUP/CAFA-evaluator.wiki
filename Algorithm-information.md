@@ -1,7 +1,12 @@
 The word `aspect`, `namespace` and `sub-ontology` are used interchangeably in the following documentation.
 
 ## Workflow
-![Workflow_black](https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2d917580-0406-4c20-8572-aae37e3105b2)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2d917580-0406-4c20-8572-aae37e3105b2">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/68996bd6-5cd8-47ae-9073-ff8b9804a986">
+  <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/68996bd6-5cd8-47ae-9073-ff8b9804a986">
+</picture>
 
 
 ### Parsing
@@ -84,27 +89,32 @@ Information accretion can be calculated as described in
 
 A nicer explanation is also provided in a [Kaggle discussion thread](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/405237).
 
-**Examples**
+### Examples
 
-The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the figure above. On the right, the same plot show the effect of removing the roots from the ontology (and therefore excluding them from both the ground truth and the prediction).
-
-<p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5308abc5-c0a7-4854-95a4-3f1f76742cc1" width="1100">
-</p>
+**Propagation** 
 
 The example below shows the effect of the two different propagation startegy for the first example figure of this page. `max` propagation on the left, and `fill` on the right. Notably in this specific case, the fill propagation gives a higher F-max.
 
-<p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
-</p>
+<img src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
 
-The example below show the effect of changing the threshold step (`th_step`) parameter for the evaluation. The evaluation has been performed on predictions from previous CAFA challenges.
+**Normalization and roots**
 
-<p align="center" width="100%">
-    <img align="center" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b633b793-9b5b-4f2a-b8a4-8d1b090fb93b" width="1200">
-</p>
+The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the figure above. On the right, the same plot show the effect of removing the roots from the ontology (and therefore excluding them from both the ground truth and the prediction).
 
-  * Monotonic curves
+<img src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5308abc5-c0a7-4854-95a4-3f1f76742cc1" width="1100">
+
+**Threshold step**
+
+The example below show the effect of changing the threshold step (`th_step`) parameter for the evaluation. The evaluation has been performed on predictions of about 1,000 targets from previous CAFA challenges.
+
+<img src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b633b793-9b5b-4f2a-b8a4-8d1b090fb93b" width="1170">
+
+**Monotonic curves**
+
+The example below shows the effect of applying the `cumulate` falg in `plot.ipunb` Jupyter Notebook for generating the precision-recall curves. This option is necessary to generate curves identical to those available in CAFA evaluation. Data for this example are taken from the evaluation of prediction methods trained to predict the subset of Gene Ontology terms available in the [DisProt database](https:\\disprot.org).
+  
+<img src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b50841b7-9162-4d5c-9b4e-cd111d122a31" width="770">
+
 
 ## Critical Assessment of protein Function Annotation (CAFA)
 
