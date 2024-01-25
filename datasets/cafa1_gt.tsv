@@ -1,0 +1,1876 @@
+T23071	GO:0004872	CLC4E_MOUSE	10090	receptor activity
+T17131	GO:0004879	NCUG1_HUMAN	9606	ligand-dependent nuclear receptor activity
+T23074	GO:0001618	CLC5A_MOUSE	10090	viral receptor activity
+T11946	GO:0005089	ARHGA_HUMAN	9606	Rho guanyl-nucleotide exchange factor activity
+T11947	GO:0005089	ARHGF_HUMAN	9606	Rho guanyl-nucleotide exchange factor activity
+T19400	GO:0030676	SPT13_HUMAN	9606	Rac guanyl-nucleotide exchange factor activity
+T35470	GO:0008601	ENSA_XENLA	8355	protein phosphatase type 2A regulator activity
+T19677	GO:0005097	TBD2A_HUMAN	9606	Rab GTPase activator activity
+T23853	GO:0001671	DJC10_MOUSE	10090	ATPase activator activity
+T22172	GO:0043027	BIR1A_MOUSE	10090	caspase inhibitor activity
+T18058	GO:0019855	PHP14_HUMAN	9606	calcium channel inhibitor activity
+T34473	GO:0005488	UTER_RAT	10116	binding
+T05380	GO:0051539	CYSI_ECOLI	83333	4 iron, 4 sulfur cluster binding
+T02778	GO:0051539	SPL_BACSU	1423	4 iron, 4 sulfur cluster binding
+T07443	GO:0051539	YJEK_ECOLI	83333	4 iron, 4 sulfur cluster binding
+T06039	GO:0051537	PAAE_ECOLI	83333	2 iron, 2 sulfur cluster binding
+T06983	GO:0043546	YEDY_ECOLI	83333	molybdopterin cofactor binding
+T05219	GO:0048038	AMO_ECOLI	83333	quinone binding
+T06081	GO:0046872	PHOQ_ECOLI	83333	metal ion binding
+T02778	GO:0046872	SPL_BACSU	1423	metal ion binding
+T05198	GO:0030145	ADEC_ECOLI	83333	manganese ion binding
+T37758	GO:0008270	APO1_ARATH	3702	zinc ion binding
+T24117	GO:0008270	ENPP2_MOUSE	10090	zinc ion binding
+T31853	GO:0008270	ENPP2_RAT	10116	zinc ion binding
+T06053	GO:0008270	PDXA_ECOLI	83333	zinc ion binding
+T06188	GO:0008270	PYRC_ECOLI	83333	zinc ion binding
+T19747	GO:0008270	TES_HUMAN	9606	zinc ion binding
+T06400	GO:0008270	TGT_ECOLI	83333	zinc ion binding
+T06830	GO:0008270	YDAE_ECOLI	83333	zinc ion binding
+T05219	GO:0005507	AMO_ECOLI	83333	copper ion binding
+T05380	GO:0020037	CYSI_ECOLI	83333	heme binding
+T05219	GO:0005509	AMO_ECOLI	83333	calcium ion binding
+T12423	GO:0005509	CABYR_HUMAN	9606	calcium ion binding
+T24117	GO:0005509	ENPP2_MOUSE	10090	calcium ion binding
+T31853	GO:0005509	ENPP2_RAT	10116	calcium ion binding
+T06247	GO:0005509	RIHB_ECOLI	83333	calcium ion binding
+T06053	GO:0000287	PDXA_ECOLI	83333	magnesium ion binding
+T18309	GO:0000287	PRDC1_HUMAN	9606	magnesium ion binding
+T05332	GO:0031404	CLCA_ECOLI	83333	chloride ion binding
+T14443	GO:0043022	ETUD1_HUMAN	9606	ribosome binding
+T32156	GO:0042562	GPER_RAT	10116	hormone binding
+T20353	GO:0070728	UBR1_HUMAN	9606	leucine binding
+T20354	GO:0070728	UBR2_HUMAN	9606	leucine binding
+T05297	GO:0030170	BIOA_ECOLI	83333	pyridoxal phosphate binding
+T05388	GO:0030170	DCOR_ECOLI	83333	pyridoxal phosphate binding
+T05915	GO:0030170	METC_ECOLI	83333	pyridoxal phosphate binding
+T06033	GO:0030976	OXC_ECOLI	83333	thiamin pyrophosphate binding
+T11731	GO:0008431	AFAM_HUMAN	9606	vitamin E binding
+T22166	GO:0005543	BI2L2_MOUSE	10090	phospholipid binding
+T19293	GO:0035091	SNX13_HUMAN	9606	phosphoinositide binding
+T19296	GO:0035091	SNX16_HUMAN	9606	phosphoinositide binding
+T19305	GO:0035091	SNX5_HUMAN	9606	phosphoinositide binding
+T16027	GO:0080025	KI16B_HUMAN	9606	phosphatidylinositol-3,5-bisphosphate binding
+T16027	GO:0043325	KI16B_HUMAN	9606	phosphatidylinositol-3,4-bisphosphate binding
+T16027	GO:0032266	KI16B_HUMAN	9606	phosphatidylinositol-3-phosphate binding
+T21074	GO:0032266	ZFY26_HUMAN	9606	phosphatidylinositol-3-phosphate binding
+T16027	GO:0005547	KI16B_HUMAN	9606	phosphatidylinositol-3,4,5-trisphosphate binding
+T30119	GO:0005546	TWF2_MOUSE	10090	phosphatidylinositol-4,5-bisphosphate binding
+T19291	GO:0005545	SNX10_HUMAN	9606	phosphatidylinositol binding
+T34048	GO:0005544	SYT5_RAT	10116	calcium-dependent phospholipid binding
+T17031	GO:0005504	MYP2_HUMAN	9606	fatty acid binding
+T32156	GO:0005496	GPER_RAT	10116	steroid binding
+T17031	GO:0015485	MYP2_HUMAN	9606	cholesterol binding
+T05879	GO:0048031	MALT_ECOLI	83333	trisaccharide binding
+T14166	GO:0003682	DNJC2_HUMAN	9606	chromatin binding
+T25180	GO:0003682	HNRPG_MOUSE	10090	chromatin binding
+T16720	GO:0003682	MBD5_HUMAN	9606	chromatin binding
+T16721	GO:0003682	MBD6_HUMAN	9606	chromatin binding
+T26672	GO:0003682	MTG16_MOUSE	10090	chromatin binding
+T18041	GO:0003682	PHF13_HUMAN	9606	chromatin binding
+T19718	GO:0003682	TDRD3_HUMAN	9606	chromatin binding
+T20044	GO:0003682	TOX3_HUMAN	9606	chromatin binding
+T20515	GO:0003682	WAC_HUMAN	9606	chromatin binding
+T24031	GO:0008135	EF2K_MOUSE	10090	translation factor activity, nucleic acid binding
+T37758	GO:0003723	APO1_ARATH	3702	RNA binding
+T41081	GO:0003723	PP438_ARATH	3702	RNA binding
+T27815	GO:0003723	PSA6_MOUSE	10090	RNA binding
+T18170	GO:0035198	PNPT1_HUMAN	9606	miRNA binding
+T18079	GO:0034584	PIWL2_HUMAN	9606	piRNA binding
+T18710	GO:0008097	RM18_HUMAN	9606	5S rRNA binding
+T16794	GO:0017091	MEX3D_HUMAN	9606	AU-rich element binding
+T14276	GO:0003729	DYRL1_HUMAN	9606	mRNA binding
+T28019	GO:0003729	RBM38_MOUSE	10090	mRNA binding
+T22484	GO:0003727	CBX6_MOUSE	10090	single-stranded RNA binding
+T22485	GO:0003727	CBX7_MOUSE	10090	single-stranded RNA binding
+T18170	GO:0034046	PNPT1_HUMAN	9606	poly(G) RNA binding
+T18170	GO:0008266	PNPT1_HUMAN	9606	poly(U) RNA binding
+T07241	GO:0003677	YGIV_ECOLI	83333	DNA binding
+T17131	GO:0044212	NCUG1_HUMAN	9606	DNA regulatory region binding
+T21397	GO:0044212	ZN746_HUMAN	9606	DNA regulatory region binding
+T21722	GO:0003690	AIM2_MOUSE	10090	double-stranded DNA binding
+T23716	GO:0003690	DDX58_MOUSE	10090	double-stranded DNA binding
+T25368	GO:0003690	IFI5A_MOUSE	10090	double-stranded DNA binding
+T15372	GO:0043565	GZF1_HUMAN	9606	sequence-specific DNA binding
+T32737	GO:0043565	MBB1A_RAT	10116	sequence-specific DNA binding
+T28692	GO:0043565	SCX_MOUSE	10090	sequence-specific DNA binding
+T28692	GO:0070888	SCX_MOUSE	10090	E-box binding
+T20044	GO:0034056	TOX3_HUMAN	9606	estrogen response element binding
+T05930	GO:0003700	MLRA_ECOLI	83333	transcription factor activity
+T17131	GO:0003700	NCUG1_HUMAN	9606	transcription factor activity
+T41611	GO:0003700	SHN2_ARATH	3702	transcription factor activity
+T41612	GO:0003700	SHN3_ARATH	3702	transcription factor activity
+T07241	GO:0003700	YGIV_ECOLI	83333	transcription factor activity
+T12896	GO:0001883	CF130_HUMAN	9606	purine nucleoside binding
+T16385	GO:0008201	LIPH_HUMAN	9606	heparin binding
+T16386	GO:0008201	LIPI_HUMAN	9606	heparin binding
+T11617	GO:0005515	5NT3L_HUMAN	9606	protein binding
+T11033	GO:0005515	ACPS_STRPN	1313	protein binding
+T11720	GO:0005515	ADNP2_HUMAN	9606	protein binding
+T21715	GO:0005515	AHI1_MOUSE	10090	protein binding
+T21722	GO:0005515	AIM2_MOUSE	10090	protein binding
+T11050	GO:0005515	APT_STRPN	1313	protein binding
+T11947	GO:0005515	ARHGF_HUMAN	9606	protein binding
+T11958	GO:0005515	ARL14_HUMAN	9606	protein binding
+T11053	GO:0005515	AROA_STRPN	1313	protein binding
+T11056	GO:0005515	AROD_STRPN	1313	protein binding
+T11988	GO:0005515	ARP5_HUMAN	9606	protein binding
+T11990	GO:0005515	ARP8_HUMAN	9606	protein binding
+T12036	GO:0005515	AT10B_HUMAN	9606	protein binding
+T12038	GO:0005515	AT11A_HUMAN	9606	protein binding
+T31030	GO:0005515	ATAD1_RAT	10116	protein binding
+T22021	GO:0005515	ATAD2_MOUSE	10090	protein binding
+T12065	GO:0005515	ATG2A_HUMAN	9606	protein binding
+T22105	GO:0005515	B9D1_MOUSE	10090	protein binding
+T22121	GO:0005515	BANK1_MOUSE	10090	protein binding
+T22222	GO:0005515	BT1A1_MOUSE	10090	protein binding
+T22267	GO:0005515	C2D2A_MOUSE	10090	protein binding
+T38093	GO:0005515	C3H16_ARATH	3702	protein binding
+T22270	GO:0005515	C4BPA_MOUSE	10090	protein binding
+T12551	GO:0005515	CBX6_HUMAN	9606	protein binding
+T12645	GO:0005515	CC50A_HUMAN	9606	protein binding
+T12646	GO:0005515	CC50B_HUMAN	9606	protein binding
+T22570	GO:0005515	CCD22_MOUSE	10090	protein binding
+T38235	GO:0005515	CCF1_ARATH	3702	protein binding
+T38236	GO:0005515	CCF2_ARATH	3702	protein binding
+T31259	GO:0005515	CCG5_RAT	10116	protein binding
+T38239	GO:0005515	CCMF_ARATH	3702	protein binding
+T12765	GO:0005515	CD1A_HUMAN	9606	protein binding
+T11075	GO:0005515	CH60_STRPN	1313	protein binding
+T05323	GO:0005515	CHEW_ECOLI	83333	protein binding
+T13032	GO:0005515	CHM4B_HUMAN	9606	protein binding
+T13122	GO:0005515	CINP_HUMAN	9606	protein binding
+T13195	GO:0005515	CK046_HUMAN	9606	protein binding
+T23071	GO:0005515	CLC4E_MOUSE	10090	protein binding
+T23074	GO:0005515	CLC5A_MOUSE	10090	protein binding
+T13425	GO:0005515	CNIH2_HUMAN	9606	protein binding
+T01404	GO:0005515	COXX1_BACSU	1423	protein binding
+T23354	GO:0005515	CPNE1_MOUSE	10090	protein binding
+T23357	GO:0005515	CPNE4_MOUSE	10090	protein binding
+T38453	GO:0005515	CSK23_ARATH	3702	protein binding
+T13739	GO:0005515	CT029_HUMAN	9606	protein binding
+T01432	GO:0005515	CTAA_BACSU	1423	protein binding
+T11097	GO:0005515	DAPA_STRPN	1313	protein binding
+T01518	GO:0005515	DHE2_BACSU	1423	protein binding
+T11106	GO:0005515	DHPS_STRPN	1313	protein binding
+T14100	GO:0005515	DI3L1_HUMAN	9606	protein binding
+T23954	GO:0005515	DSCR6_MOUSE	10090	protein binding
+T05435	GO:0005515	ECOT_ECOLI	83333	protein binding
+T24023	GO:0005515	EDC4_MOUSE	10090	protein binding
+T38928	GO:0005515	ELCL_ARATH	3702	protein binding
+T31861	GO:0005515	EPHA5_RAT	10116	protein binding
+T24135	GO:0005515	EPHA8_MOUSE	10090	protein binding
+T38971	GO:0005515	ERF69_ARATH	3702	protein binding
+T38972	GO:0005515	ERF70_ARATH	3702	protein binding
+T24203	GO:0005515	EVC_MOUSE	10090	protein binding
+T14821	GO:0005515	FBF1_HUMAN	9606	protein binding
+T24492	GO:0005515	FBX22_MOUSE	10090	protein binding
+T24532	GO:0005515	FCRLA_MOUSE	10090	protein binding
+T05524	GO:0005515	FIMC_ECOLI	83333	protein binding
+T24570	GO:0005515	FIP1_MOUSE	10090	protein binding
+T05546	GO:0005515	FLGM_ECOLI	83333	protein binding
+T05550	GO:0005515	FLIA_ECOLI	83333	protein binding
+T05557	GO:0005515	FLIM_ECOLI	83333	protein binding
+T05558	GO:0005515	FLIN_ECOLI	83333	protein binding
+T14934	GO:0005515	FNIP1_HUMAN	9606	protein binding
+T05586	GO:0005515	FTSL_ECOLI	83333	protein binding
+T14995	GO:0005515	FXL12_HUMAN	9606	protein binding
+T14997	GO:0005515	FXL14_HUMAN	9606	protein binding
+T15008	GO:0005515	FYCO1_HUMAN	9606	protein binding
+T11152	GO:0005515	GATA_STRPN	1313	protein binding
+T24747	GO:0005515	GCOM1_MOUSE	10090	protein binding
+T32081	GO:0005515	GFI1_RAT	10116	protein binding
+T01786	GO:0005515	GLTC_BACSU	1423	protein binding
+T15212	GO:0005515	GNL3L_HUMAN	9606	protein binding
+T15295	GO:0005515	GPTC8_HUMAN	9606	protein binding
+T25009	GO:0005515	GSTM1_MOUSE	10090	protein binding
+T35768	GO:0005515	H32_XENLA	8355	protein binding
+T35771	GO:0005515	H4_XENLA	8355	protein binding
+T25128	GO:0005515	HELZ_MOUSE	10090	protein binding
+T25180	GO:0005515	HNRPG_MOUSE	10090	protein binding
+T05686	GO:0005515	HOLC_ECOLI	83333	protein binding
+T05687	GO:0005515	HOLD_ECOLI	83333	protein binding
+T15562	GO:0005515	HSP7E_HUMAN	9606	protein binding
+T11186	GO:0005515	IF3_STRPN	1313	protein binding
+T15687	GO:0005515	IGFL1_HUMAN	9606	protein binding
+T25388	GO:0005515	IGFL_MOUSE	10090	protein binding
+T25409	GO:0005515	IKBB_MOUSE	10090	protein binding
+T25441	GO:0005515	IMA1_MOUSE	10090	protein binding
+T25442	GO:0005515	IMMT_MOUSE	10090	protein binding
+T15738	GO:0005515	IN80E_HUMAN	9606	protein binding
+T25505	GO:0005515	IQUB_MOUSE	10090	protein binding
+T15872	GO:0005515	K1109_HUMAN	9606	protein binding
+T11193	GO:0005515	KAD_STRPN	1313	protein binding
+T15962	GO:0005515	KBTB6_HUMAN	9606	protein binding
+T15963	GO:0005515	KBTB7_HUMAN	9606	protein binding
+T25790	GO:0005515	KI13A_MOUSE	10090	protein binding
+T16047	GO:0005515	KIF24_HUMAN	9606	protein binding
+T25804	GO:0005515	KIF27_MOUSE	10090	protein binding
+T16050	GO:0005515	KIF7_HUMAN	9606	protein binding
+T16286	GO:0005515	LAP4B_HUMAN	9606	protein binding
+T26013	GO:0005515	LBN_MOUSE	10090	protein binding
+T11218	GO:0005515	MALR_STRPN	1313	protein binding
+T26360	GO:0005515	MASTR_MOUSE	10090	protein binding
+T05892	GO:0005515	MCP2_ECOLI	83333	protein binding
+T11220	GO:0005515	MECA_STRPN	1313	protein binding
+T16838	GO:0005515	MILK1_HUMAN	9606	protein binding
+T05940	GO:0005515	MOBA_ECOLI	83333	protein binding
+T26672	GO:0005515	MTG16_MOUSE	10090	protein binding
+T11246	GO:0005515	MUTX_STRPN	1313	protein binding
+T26875	GO:0005515	NEK8_MOUSE	10090	protein binding
+T26990	GO:0005515	NPHP4_MOUSE	10090	protein binding
+T17615	GO:0005515	OR2LD_HUMAN	9606	protein binding
+T17862	GO:0005515	PA1_HUMAN	9606	protein binding
+T17883	GO:0005515	PALM3_HUMAN	9606	protein binding
+T27305	GO:0005515	PALMD_MOUSE	10090	protein binding
+T17925	GO:0005515	PCD17_HUMAN	9606	protein binding
+T17959	GO:0005515	PCGF3_HUMAN	9606	protein binding
+T27534	GO:0005515	PIM3_MOUSE	10090	protein binding
+T27545	GO:0005515	PK1L1_MOUSE	10090	protein binding
+T18099	GO:0005515	PKHG6_HUMAN	9606	protein binding
+T18170	GO:0005515	PNPT1_HUMAN	9606	protein binding
+T18294	GO:0005515	PRAM_HUMAN	9606	protein binding
+T18409	GO:0005515	PTN23_HUMAN	9606	protein binding
+T11304	GO:0005515	PURA_STRPN	1313	protein binding
+T11315	GO:0005515	PYRR_STRPN	1313	protein binding
+T27953	GO:0005515	RABX5_MOUSE	10090	protein binding
+T18486	GO:0005515	RAI2_HUMAN	9606	protein binding
+T27973	GO:0005515	RASD1_MOUSE	10090	protein binding
+T18494	GO:0005515	RASF4_HUMAN	9606	protein binding
+T18496	GO:0005515	RASF6_HUMAN	9606	protein binding
+T18533	GO:0005515	RBP56_HUMAN	9606	protein binding
+T11325	GO:0005515	REX_STRPN	1313	protein binding
+T28206	GO:0005515	RL23A_MOUSE	10090	protein binding
+T28207	GO:0005515	RL26_MOUSE	10090	protein binding
+T18707	GO:0005515	RM13_HUMAN	9606	protein binding
+T18711	GO:0005515	RM20_HUMAN	9606	protein binding
+T18716	GO:0005515	RM28_HUMAN	9606	protein binding
+T18729	GO:0005515	RM48_HUMAN	9606	protein binding
+T18730	GO:0005515	RM49_HUMAN	9606	protein binding
+T18732	GO:0005515	RM51_HUMAN	9606	protein binding
+T18740	GO:0005515	RMI1_HUMAN	9606	protein binding
+T18752	GO:0005515	RN146_HUMAN	9606	protein binding
+T18770	GO:0005515	RN187_HUMAN	9606	protein binding
+T28282	GO:0005515	RN19A_MOUSE	10090	protein binding
+T18810	GO:0005515	ROP1L_HUMAN	9606	protein binding
+T18825	GO:0005515	RPGR1_HUMAN	9606	protein binding
+T28391	GO:0005515	RRS1_MOUSE	10090	protein binding
+T28555	GO:0005515	S39A7_MOUSE	10090	protein binding
+T28599	GO:0005515	SAHH2_MOUSE	10090	protein binding
+T28614	GO:0005515	SAP18_MOUSE	10090	protein binding
+T28693	GO:0005515	SCYL2_MOUSE	10090	protein binding
+T19100	GO:0005515	SENP5_HUMAN	9606	protein binding
+T36929	GO:0005515	SEP2A_XENLA	8355	protein binding
+T19183	GO:0005515	SHQ1_HUMAN	9606	protein binding
+T28871	GO:0005515	SIN1_MOUSE	10090	protein binding
+T11405	GO:0005515	SODM_STRPN	1313	protein binding
+T29022	GO:0005515	SORL_MOUSE	10090	protein binding
+T29031	GO:0005515	SP130_MOUSE	10090	protein binding
+T02736	GO:0005515	SP2SA_BACSU	1423	protein binding
+T02737	GO:0005515	SP2SB_BACSU	1423	protein binding
+T29065	GO:0005515	SPD2A_MOUSE	10090	protein binding
+T19400	GO:0005515	SPT13_HUMAN	9606	protein binding
+T19408	GO:0005515	SPTCS_HUMAN	9606	protein binding
+T19419	GO:0005515	SR140_HUMAN	9606	protein binding
+T29157	GO:0005515	SSBP3_MOUSE	10090	protein binding
+T19459	GO:0005515	STALP_HUMAN	9606	protein binding
+T29215	GO:0005515	STK33_MOUSE	10090	protein binding
+T37077	GO:0005515	SUH_XENLA	8355	protein binding
+T11412	GO:0005515	SULD_STRPN	1313	protein binding
+T19510	GO:0005515	SYBU_HUMAN	9606	protein binding
+T11416	GO:0005515	SYE_STRPN	1313	protein binding
+T11425	GO:0005515	SYN_STRPN	1313	protein binding
+T11427	GO:0005515	SYR_STRPN	1313	protein binding
+T11429	GO:0005515	SYT_STRPN	1313	protein binding
+T19648	GO:0005515	TBC15_HUMAN	9606	protein binding
+T19678	GO:0005515	TBD2B_HUMAN	9606	protein binding
+T19706	GO:0005515	TCPR1_HUMAN	9606	protein binding
+T19707	GO:0005515	TCPR2_HUMAN	9606	protein binding
+T29507	GO:0005515	TECT2_MOUSE	10090	protein binding
+T29508	GO:0005515	TECT3_MOUSE	10090	protein binding
+T29579	GO:0005515	THSD4_MOUSE	10090	protein binding
+T37204	GO:0005515	TICRR_XENLA	8355	protein binding
+T19946	GO:0005515	TMCC2_HUMAN	9606	protein binding
+T30028	GO:0005515	TSP2_MOUSE	10090	protein binding
+T30036	GO:0005515	TSSK2_MOUSE	10090	protein binding
+T20184	GO:0005515	TSYL5_HUMAN	9606	protein binding
+T11463	GO:0005515	TYSY_STRPN	1313	protein binding
+T30149	GO:0005515	U2AF4_MOUSE	10090	protein binding
+T20337	GO:0005515	UBP34_HUMAN	9606	protein binding
+T30258	GO:0005515	UCK2_MOUSE	10090	protein binding
+T20386	GO:0005515	ULK2_HUMAN	9606	protein binding
+T20387	GO:0005515	ULK3_HUMAN	9606	protein binding
+T41929	GO:0005515	VP281_ARATH	3702	protein binding
+T41930	GO:0005515	VP282_ARATH	3702	protein binding
+T41931	GO:0005515	VP322_ARATH	3702	protein binding
+T41932	GO:0005515	VP371_ARATH	3702	protein binding
+T41936	GO:0005515	VPS25_ARATH	3702	protein binding
+T41938	GO:0005515	VPS2A_ARATH	3702	protein binding
+T41939	GO:0005515	VPS2B_ARATH	3702	protein binding
+T41941	GO:0005515	VPS36_ARATH	3702	protein binding
+T20499	GO:0005515	VTM2L_HUMAN	9606	protein binding
+T20521	GO:0005515	WBP2_HUMAN	9606	protein binding
+T20581	GO:0005515	WDTC1_HUMAN	9606	protein binding
+T30453	GO:0005515	WEE1_MOUSE	10090	protein binding
+T11481	GO:0005515	XERDL_STRPN	1313	protein binding
+T11482	GO:0005515	XERS_STRPN	1313	protein binding
+T03588	GO:0005515	YHDK_BACSU	1423	protein binding
+T03589	GO:0005515	YHDL_BACSU	1423	protein binding
+T20897	GO:0005515	YTDC1_HUMAN	9606	protein binding
+T21001	GO:0005515	ZC3H1_HUMAN	9606	protein binding
+T21004	GO:0005515	ZC3HA_HUMAN	9606	protein binding
+T21005	GO:0005515	ZC3HD_HUMAN	9606	protein binding
+T21006	GO:0005515	ZC3HE_HUMAN	9606	protein binding
+T21010	GO:0005515	ZCCHV_HUMAN	9606	protein binding
+T21074	GO:0005515	ZFY26_HUMAN	9606	protein binding
+T21075	GO:0005515	ZFY27_HUMAN	9606	protein binding
+T21233	GO:0005515	ZN488_HUMAN	9606	protein binding
+T21324	GO:0005515	ZN622_HUMAN	9606	protein binding
+T21337	GO:0005515	ZN646_HUMAN	9606	protein binding
+T36714	GO:0070491	RCOR2_XENLA	8355	transcription repressor binding
+T31595	GO:0070064	CSK_RAT	10116	proline-rich region binding
+T20044	GO:0051219	TOX3_HUMAN	9606	phosphoprotein binding
+T12142	GO:0046982	BC11A_HUMAN	9606	protein heterodimerization activity
+T32228	GO:0046982	HA2B_RAT	10116	protein heterodimerization activity
+T32236	GO:0046982	HB2B_RAT	10116	protein heterodimerization activity
+T16899	GO:0046982	MPP7_HUMAN	9606	protein heterodimerization activity
+T19066	GO:0046982	SCX_HUMAN	9606	protein heterodimerization activity
+T28692	GO:0046982	SCX_MOUSE	10090	protein heterodimerization activity
+T29294	GO:0046982	SYT10_MOUSE	10090	protein heterodimerization activity
+T19761	GO:0046982	TFDP3_HUMAN	9606	protein heterodimerization activity
+T15834	GO:0045294	JUB_HUMAN	9606	alpha-catenin binding
+T26459	GO:0070051	MFAP2_MOUSE	10090	fibrinogen binding
+T27328	GO:0032795	PAR2_MOUSE	10090	heterotrimeric G-protein binding
+T14166	GO:0043130	DNJC2_HUMAN	9606	ubiquitin binding
+T19186	GO:0031593	SHRPN_HUMAN	9606	polyubiquitin binding
+T27328	GO:0031681	PAR2_MOUSE	10090	G-protein beta-subunit binding
+T31299	GO:0030332	CDK12_RAT	10116	cyclin binding
+T22719	GO:0030332	CDK13_MOUSE	10090	cyclin binding
+T34048	GO:0030276	SYT5_RAT	10116	clathrin binding
+T19541	GO:0030276	SYT6_HUMAN	9606	clathrin binding
+T34049	GO:0030276	SYT8_RAT	10116	clathrin binding
+T31639	GO:0016495	CX3C1_RAT	10116	C-X3-C chemokine receptor activity
+T16899	GO:0019904	MPP7_HUMAN	9606	protein domain specific binding
+T33127	GO:0019904	ODFP1_RAT	10116	protein domain specific binding
+T17032	GO:0017124	MYPN_HUMAN	9606	SH3 domain binding
+T12423	GO:0019899	CABYR_HUMAN	9606	enzyme binding
+T14100	GO:0019899	DI3L1_HUMAN	9606	enzyme binding
+T25778	GO:0019899	KDM4C_MOUSE	10090	enzyme binding
+T33531	GO:0019899	RENR_RAT	10116	enzyme binding
+T34505	GO:0019899	VMAT1_RAT	10116	enzyme binding
+T23853	GO:0051117	DJC10_MOUSE	10090	ATPase binding
+T14463	GO:0017137	EXPH5_HUMAN	9606	Rab GTPase binding
+T17025	GO:0017137	MYO5B_HUMAN	9606	Rab GTPase binding
+T27573	GO:0043274	PLA2R_MOUSE	10090	phospholipase binding
+T20407	GO:0042826	URFB1_HUMAN	9606	histone deacetylase binding
+T21397	GO:0031625	ZN746_HUMAN	9606	ubiquitin protein ligase binding
+T30767	GO:0031625	ZN746_MOUSE	10090	ubiquitin protein ligase binding
+T31595	GO:0019903	CSK_RAT	10116	protein phosphatase binding
+T35470	GO:0051721	ENSA_XENLA	8355	protein phosphatase 2A binding
+T29405	GO:0019900	TAXB1_MOUSE	10090	kinase binding
+T14183	GO:0019901	DOK7_HUMAN	9606	protein kinase binding
+T35470	GO:0019901	ENSA_XENLA	8355	protein kinase binding
+T26070	GO:0019901	LIME1_MOUSE	10090	protein kinase binding
+T36568	GO:0019901	PLK1_XENLA	8355	protein kinase binding
+T30011	GO:0019901	TSKS_MOUSE	10090	protein kinase binding
+T14166	GO:0030544	DNJC2_HUMAN	9606	Hsp70 protein binding
+T38486	GO:0042802	CYNS_ARATH	3702	identical protein binding
+T36443	GO:0042802	OLFL3_XENLA	8355	identical protein binding
+T06112	GO:0042802	PPID_ECOLI	83333	identical protein binding
+T18493	GO:0042802	RASF3_HUMAN	9606	identical protein binding
+T06201	GO:0042802	RAVA_ECOLI	83333	identical protein binding
+T19296	GO:0042802	SNX16_HUMAN	9606	identical protein binding
+T20407	GO:0042802	URFB1_HUMAN	9606	identical protein binding
+T05211	GO:0042803	AGP_ECOLI	83333	protein homodimerization activity
+T12142	GO:0042803	BC11A_HUMAN	9606	protein homodimerization activity
+T16366	GO:0042803	LHPP_HUMAN	9606	protein homodimerization activity
+T27388	GO:0042803	PDE2A_MOUSE	10090	protein homodimerization activity
+T18132	GO:0042803	PLD6_HUMAN	9606	protein homodimerization activity
+T18309	GO:0042803	PRDC1_HUMAN	9606	protein homodimerization activity
+T06381	GO:0042803	SYH_ECOLI	83333	protein homodimerization activity
+T29294	GO:0042803	SYT10_MOUSE	10090	protein homodimerization activity
+T29575	GO:0042803	THRSP_MOUSE	10090	protein homodimerization activity
+T20044	GO:0042803	TOX3_HUMAN	9606	protein homodimerization activity
+T07229	GO:0042803	YGHU_ECOLI	83333	protein homodimerization activity
+T17051	GO:0008134	NAAA_HUMAN	9606	transcription factor binding
+T19121	GO:0051059	SETD6_HUMAN	9606	NF-kappaB binding
+T19066	GO:0043425	SCX_HUMAN	9606	bHLH transcription factor binding
+T28692	GO:0043425	SCX_MOUSE	10090	bHLH transcription factor binding
+T19718	GO:0003713	TDRD3_HUMAN	9606	transcription coactivator activity
+T17032	GO:0051419	MYPN_HUMAN	9606	nebulin binding
+T17032	GO:0051371	MYPN_HUMAN	9606	muscle alpha-actinin binding
+T29287	GO:0051371	SYNP2_MOUSE	10090	muscle alpha-actinin binding
+T11875	GO:0031432	ANR23_HUMAN	9606	titin binding
+T11946	GO:0019894	ARHGA_HUMAN	9606	kinesin binding
+T22106	GO:0043015	B9D2_MOUSE	10090	gamma-tubulin binding
+T14115	GO:0043015	DIXC1_HUMAN	9606	gamma-tubulin binding
+T22395	GO:0008017	CAN6_MOUSE	10090	microtubule binding
+T30119	GO:0003785	TWF2_MOUSE	10090	actin monomer binding
+T24031	GO:0005516	EF2K_MOUSE	10090	calmodulin binding
+T18083	GO:0034237	PJA2_HUMAN	9606	protein kinase A regulatory subunit binding
+T18083	GO:0034236	PJA2_HUMAN	9606	protein kinase A catalytic subunit binding
+T19677	GO:0045296	TBD2A_HUMAN	9606	cadherin binding
+T19067	GO:0005102	SCYL2_HUMAN	9606	receptor binding
+T26070	GO:0070851	LIME1_MOUSE	10090	growth factor receptor binding
+T25778	GO:0050681	KDM4C_MOUSE	10090	androgen receptor binding
+T32390	GO:0035259	IPO13_RAT	10116	glucocorticoid receptor binding
+T28832	GO:0035255	SHAN2_MOUSE	10090	ionotropic glutamate receptor binding
+T30248	GO:0033130	UBX2A_MOUSE	10090	acetylcholine receptor binding
+T27716	GO:0008083	PR2C4_MOUSE	10090	growth factor activity
+T14339	GO:0030971	ELMO2_HUMAN	9606	receptor tyrosine kinase binding
+T19315	GO:0030971	SOCS5_HUMAN	9606	receptor tyrosine kinase binding
+T27716	GO:0005179	PR2C4_MOUSE	10090	hormone activity
+T32181	GO:0005158	GRB10_RAT	10116	insulin receptor binding
+T21846	GO:0046875	ANS1A_MOUSE	10090	ephrin receptor binding
+T11901	GO:0046875	ANS1B_HUMAN	9606	ephrin receptor binding
+T24047	GO:0046875	EFNA3_MOUSE	10090	ephrin receptor binding
+T28851	GO:0046875	SI1L1_MOUSE	10090	ephrin receptor binding
+T22630	GO:0031732	CCL19_MOUSE	10090	CCR7 chemokine receptor binding
+T22629	GO:0031727	CCL12_MOUSE	10090	CCR2 chemokine receptor binding
+T22636	GO:0031727	CCL7_MOUSE	10090	CCR2 chemokine receptor binding
+T22630	GO:0008009	CCL19_MOUSE	10090	chemokine activity
+T23853	GO:0051087	DJC10_MOUSE	10090	chaperone binding
+T14166	GO:0042393	DNJC2_HUMAN	9606	histone binding
+T22485	GO:0035064	CBX7_MOUSE	10090	methylated histone residue binding
+T19718	GO:0035064	TDRD3_HUMAN	9606	methylated histone residue binding
+T27580	GO:0005521	PLCB1_MOUSE	10090	lamin binding
+T26459	GO:0001968	MFAP2_MOUSE	10090	fibronectin binding
+T27328	GO:0001965	PAR2_MOUSE	10090	G-protein alpha-subunit binding
+T31757	GO:0001948	DNJA2_RAT	10116	glycoprotein binding
+T11752	GO:0002163	AGR3_HUMAN	9606	alpha-dystroglycan binding
+T34048	GO:0019905	SYT5_RAT	10116	syntaxin binding
+T19541	GO:0019905	SYT6_HUMAN	9606	syntaxin binding
+T06053	GO:0051287	PDXA_ECOLI	83333	NAD or NADH binding
+T06054	GO:0051287	PDXB_ECOLI	83333	NAD or NADH binding
+T01621	GO:0050661	FABL_BACSU	1423	NADP or NADPH binding
+T05897	GO:0050660	MDAB_ECOLI	83333	FAD binding
+T06039	GO:0050660	PAAE_ECOLI	83333	FAD binding
+T09040	GO:0050660	RURE_PSEAE	287	FAD binding
+T07671	GO:0050660	YQJH_ECOLI	83333	FAD binding
+T06033	GO:0043531	OXC_ECOLI	83333	ADP binding
+T27388	GO:0030552	PDE2A_MOUSE	10090	cAMP binding
+T05275	GO:0005524	ATOS_ECOLI	83333	ATP binding
+T05280	GO:0005524	BASS_ECOLI	83333	ATP binding
+T27388	GO:0030553	PDE2A_MOUSE	10090	cGMP binding
+T05587	GO:0005525	FTSY_ECOLI	83333	GTP binding
+T06055	GO:0010181	PDXH_ECOLI	83333	FMN binding
+T06189	GO:0010181	PYRD_ECOLI	83333	FMN binding
+T05858	GO:0042954	LOLC_ECOLI	83333	lipoprotein transporter activity
+T05859	GO:0042954	LOLD_ECOLI	83333	lipoprotein transporter activity
+T05860	GO:0042954	LOLE_ECOLI	83333	lipoprotein transporter activity
+T06973	GO:0022857	YEDA_ECOLI	83333	transmembrane transporter activity
+T40405	GO:0046715	NIP71_ARATH	3702	boron transmembrane transporter activity
+T06184	GO:0015207	PURP_ECOLI	83333	adenine transmembrane transporter activity
+T06801	GO:0015106	YCHM_ECOLI	83333	bicarbonate transmembrane transporter activity
+T40433	GO:0015086	NRAM6_ARATH	3702	cadmium ion transmembrane transporter activity
+T05326	GO:0015343	CIRA_ECOLI	83333	siderophore-iron transmembrane transporter activity
+T05571	GO:0015499	FOCA_ECOLI	83333	formate transmembrane transporter activity
+T05326	GO:0042912	CIRA_ECOLI	83333	colicin transmembrane transporter activity
+T05189	GO:0015291	ABGT_ECOLI	83333	secondary active transmembrane transporter activity
+T05332	GO:0015299	CLCA_ECOLI	83333	solute:hydrogen antiporter activity
+T06184	GO:0015295	PURP_ECOLI	83333	solute:hydrogen symporter activity
+T06482	GO:0015526	UHPT_ECOLI	83333	hexose-phosphate:inorganic phosphate antiporter activity
+T05595	GO:0015517	GALP_ECOLI	83333	galactose:hydrogen symporter activity
+T34505	GO:0015222	VMAT1_RAT	10116	serotonin transmembrane transporter activity
+T28550	GO:0015194	S38A7_MOUSE	10090	L-serine transmembrane transporter activity
+T28550	GO:0015180	S38A7_MOUSE	10090	L-alanine transmembrane transporter activity
+T28550	GO:0015190	S38A7_MOUSE	10090	L-leucine transmembrane transporter activity
+T28550	GO:0015186	S38A7_MOUSE	10090	L-glutamine transmembrane transporter activity
+T28550	GO:0015182	S38A7_MOUSE	10090	L-asparagine transmembrane transporter activity
+T28550	GO:0005290	S38A7_MOUSE	10090	L-histidine transmembrane transporter activity
+T28550	GO:0015183	S38A7_MOUSE	10090	L-aspartate transmembrane transporter activity
+T28550	GO:0005313	S38A7_MOUSE	10090	L-glutamate transmembrane transporter activity
+T28580	GO:0005298	S6A15_MOUSE	10090	proline:sodium symporter activity
+T28550	GO:0015191	S38A7_MOUSE	10090	L-methionine transmembrane transporter activity
+T42646	GO:0033229	YCT1_YEAST	4932	cysteine transmembrane transporter activity
+T21627	GO:0015252	ACCN5_MOUSE	10090	hydrogen ion channel activity
+T15994	GO:0005267	KCNKD_HUMAN	9606	potassium channel activity
+T28671	GO:0005248	SCN4A_MOUSE	10090	voltage-gated sodium channel activity
+T29887	GO:0005245	TPC2_MOUSE	10090	voltage-gated calcium channel activity
+T19798	GO:0015266	TIM22_HUMAN	9606	protein channel activity
+T05431	GO:0015562	EAMA_ECOLI	83333	efflux transmembrane transporter activity
+T06426	GO:0015562	TQSA_ECOLI	83333	efflux transmembrane transporter activity
+T05189	GO:0015558	ABGT_ECOLI	83333	p-aminobenzoyl-glutamate uptake transmembrane transporter activity
+T06317	GO:0015638	SBMA_ECOLI	83333	microcin uptake permease activity
+T28495	GO:0015403	S19A3_MOUSE	10090	thiamin uptake transmembrane transporter activity
+T05308	GO:0015226	CAIT_ECOLI	83333	carnitine transporter activity
+T26595	GO:0032947	MP2K2_MOUSE	10090	protein complex scaffold
+T16899	GO:0032947	MPP7_HUMAN	9606	protein complex scaffold
+T02778	GO:0070283	SPL_BACSU	1423	radical SAM enzyme activity
+T14997	GO:0004842	FXL14_HUMAN	9606	ubiquitin-protein ligase activity
+T25134	GO:0004842	HERC4_MOUSE	10090	ubiquitin-protein ligase activity
+T18083	GO:0004842	PJA2_HUMAN	9606	ubiquitin-protein ligase activity
+T18541	GO:0004842	RC3H1_HUMAN	9606	ubiquitin-protein ligase activity
+T28261	GO:0004842	RN125_MOUSE	10090	ubiquitin-protein ligase activity
+T18752	GO:0004842	RN146_HUMAN	9606	ubiquitin-protein ligase activity
+T18757	GO:0004842	RN152_HUMAN	9606	ubiquitin-protein ligase activity
+T18770	GO:0004842	RN187_HUMAN	9606	ubiquitin-protein ligase activity
+T06381	GO:0004821	SYH_ECOLI	83333	histidine-tRNA ligase activity
+T06065	GO:0008801	PGMB_ECOLI	83333	beta-phosphoglucomutase activity
+T08980	GO:0008830	RMLC_PSEAE	287	dTDP-4-dehydrorhamnose 3,5-epimerase activity
+T05214	GO:0008784	ALR1_ECOLI	83333	alanine racemase activity
+T05880	GO:0080146	MALY_ECOLI	83333	L-Cysteine desulfhydrase activity
+T05915	GO:0080146	METC_ECOLI	83333	L-Cysteine desulfhydrase activity
+T05915	GO:0004121	METC_ECOLI	83333	cystathionine beta-lyase activity
+T05242	GO:0004056	ARLY_ECOLI	83333	argininosuccinate lyase activity
+T38486	GO:0008824	CYNS_ARATH	3702	cyanate hydratase activity
+T06033	GO:0008949	OXC_ECOLI	83333	oxalyl-CoA decarboxylase activity
+T05388	GO:0004586	DCOR_ECOLI	83333	ornithine decarboxylase activity
+T06356	GO:0004014	SPED_ECOLI	83333	adenosylmethionine decarboxylase activity
+T02778	GO:0003913	SPL_BACSU	1423	DNA photolyase activity
+T12896	GO:0019213	CF130_HUMAN	9606	deacetylase activity
+T16647	GO:0019213	MACD1_HUMAN	9606	deacetylase activity
+T16648	GO:0019213	MACD2_HUMAN	9606	deacetylase activity
+T26840	GO:0019213	NDST3_MOUSE	10090	deacetylase activity
+T26841	GO:0019213	NDST4_MOUSE	10090	deacetylase activity
+T06007	GO:0016818	NUDL_ECOLI	83333	hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+T16366	GO:0004427	LHPP_HUMAN	9606	inorganic diphosphatase activity
+T25790	GO:0003777	KI13A_MOUSE	10090	microtubule motor activity
+T16050	GO:0003777	KIF7_HUMAN	9606	microtubule motor activity
+T16027	GO:0008574	KI16B_HUMAN	9606	plus-end-directed microtubule motor activity
+T14443	GO:0003924	ETUD1_HUMAN	9606	GTPase activity
+T05587	GO:0003924	FTSY_ECOLI	83333	GTPase activity
+T11632	GO:0004126	ABC3A_HUMAN	9606	cytidine deaminase activity
+T11635	GO:0004126	ABC3H_HUMAN	9606	cytidine deaminase activity
+T05198	GO:0000034	ADEC_ECOLI	83333	adenine deaminase activity
+T17558	GO:0017168	OPLA_HUMAN	9606	5-oxoprolinase (ATP-hydrolyzing) activity
+T06188	GO:0004151	PYRC_ECOLI	83333	dihydroorotase activity
+T06296	GO:0016811	RUTB_ECOLI	83333	hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
+T19927	GO:0047409	TM86B_HUMAN	9606	alkenylglycerophosphoethanolamine hydrolase activity
+T19927	GO:0047408	TM86B_HUMAN	9606	alkenylglycerophosphocholine hydrolase activity
+T06247	GO:0045437	RIHB_ECOLI	83333	uridine nucleosidase activity
+T05956	GO:0008263	MUG_ECOLI	83333	pyrimidine-specific mismatch base pair DNA N-glycosylase activity
+T06462	GO:0004555	TREF_ECOLI	83333	alpha,alpha-trehalase activity
+T06357	GO:0008893	SPOT_ECOLI	83333	guanosine-3',5'-bis(diphosphate) 3'-diphosphatase activity
+T05481	GO:0042132	F16PA_ECOLI	83333	fructose 1,6-bisphosphate 1-phosphatase activity
+T05211	GO:0008877	AGP_ECOLI	83333	glucose-1-phosphatase activity
+T06032	GO:0004805	OTSB_ECOLI	83333	trehalose-phosphatase activity
+T05211	GO:0016158	AGP_ECOLI	83333	3-phytase activity
+T18058	GO:0008969	PHP14_HUMAN	9606	phosphohistidine phosphatase activity
+T06066	GO:0008962	PGPA_ECOLI	83333	phosphatidylglycerophosphatase activity
+T07691	GO:0050483	YRFG_ECOLI	83333	IMP 5'-nucleotidase activity
+T07691	GO:0050484	YRFG_ECOLI	83333	GMP 5'-nucleotidase activity
+T18220	GO:0008195	PPC1A_HUMAN	9606	phosphatidate phosphatase activity
+T18221	GO:0008195	PPC1B_HUMAN	9606	phosphatidate phosphatase activity
+T06481	GO:0004721	UHPB_ECOLI	83333	phosphoprotein phosphatase activity
+T40827	GO:0004722	PP15_ARATH	3702	protein serine/threonine phosphatase activity
+T40838	GO:0004722	PP16_ARATH	3702	protein serine/threonine phosphatase activity
+T40858	GO:0004722	PP18_ARATH	3702	protein serine/threonine phosphatase activity
+T40869	GO:0004722	PP19_ARATH	3702	protein serine/threonine phosphatase activity
+T33355	GO:0004722	PPM1E_RAT	10116	protein serine/threonine phosphatase activity
+T07120	GO:0071111	YFGF_ECOLI	83333	cyclic-guanylate-specific phosphodiesterase activity
+T27388	GO:0004118	PDE2A_MOUSE	10090	cGMP-stimulated cyclic-nucleotide phosphodiesterase activity
+T06042	GO:0016289	PAAI_ECOLI	83333	CoA hydrolase activity
+T20337	GO:0004221	UBP34_HUMAN	9606	ubiquitin thiolesterase activity
+T16385	GO:0004620	LIPH_HUMAN	9606	phospholipase activity
+T16386	GO:0004620	LIPI_HUMAN	9606	phospholipase activity
+T27580	GO:0004435	PLCB1_MOUSE	10090	phosphoinositide phospholipase C activity
+T14100	GO:0000175	DI3L1_HUMAN	9606	3'-5'-exoribonuclease activity
+T18170	GO:0000175	PNPT1_HUMAN	9606	3'-5'-exoribonuclease activity
+T21607	GO:0047372	ABHD6_MOUSE	10090	acylglycerol lipase activity
+T24443	GO:0047372	FAAH1_MOUSE	10090	acylglycerol lipase activity
+T40710	GO:0030599	PME41_ARATH	3702	pectinesterase activity
+T24117	GO:0004622	ENPP2_MOUSE	10090	lysophospholipase activity
+T31853	GO:0004622	ENPP2_RAT	10116	lysophospholipase activity
+T06568	GO:0004045	YAEJ_ECOLI	83333	aminoacyl-tRNA hydrolase activity
+T19101	GO:0016929	SENP6_HUMAN	9606	SUMO-specific protease activity
+T12093	GO:0004843	ATX3L_HUMAN	9606	ubiquitin-specific protease activity
+T15832	GO:0004843	JOS2_HUMAN	9606	ubiquitin-specific protease activity
+T20332	GO:0004843	UBP19_HUMAN	9606	ubiquitin-specific protease activity
+T20337	GO:0004843	UBP34_HUMAN	9606	ubiquitin-specific protease activity
+T05404	GO:0004252	DEGQ_ECOLI	83333	serine-type endopeptidase activity
+T18634	GO:0004252	RHBL2_HUMAN	9606	serine-type endopeptidase activity
+T20337	GO:0004197	UBP34_HUMAN	9606	cysteine-type endopeptidase activity
+T06193	GO:0051075	QUEA_ECOLI	83333	S-adenosylmethionine:tRNA ribosyltransferase-isomerase activity
+T01985	GO:0016992	LIPA_BACSU	1423	lipoate synthase activity
+T05452	GO:0008668	ENTE_ECOLI	83333	(2,3-dihydroxybenzoyl)adenylate synthase activity
+T18170	GO:0004654	PNPT1_HUMAN	9606	polyribonucleotide nucleotidyltransferase activity
+T06213	GO:0008728	RELA_ECOLI	83333	GTP diphosphokinase activity
+T05728	GO:0046316	IDNK_ECOLI	83333	gluconokinase activity
+T32500	GO:0033862	KCY_RAT	10116	UMP kinase activity
+T15947	GO:0004127	KAD7_HUMAN	9606	cytidylate kinase activity
+T15947	GO:0004017	KAD7_HUMAN	9606	adenylate kinase activity
+T05837	GO:0004413	KHSE_ECOLI	83333	homoserine kinase activity
+T06076	GO:0033863	PHNN_ECOLI	83333	ribose 1,5-bisphosphate phosphokinase activity
+T05614	GO:0004340	GLK_ECOLI	83333	glucokinase activity
+T05739	GO:0008906	INGK_ECOLI	83333	inosine kinase activity
+T15323	GO:0050254	GRK7_HUMAN	9606	rhodopsin kinase activity
+T15750	GO:0004714	INSRR_HUMAN	9606	transmembrane receptor protein tyrosine kinase activity
+T24135	GO:0005004	EPHA8_MOUSE	10090	GPI-linked ephrin receptor activity
+T17878	GO:0004708	PAK3_HUMAN	9606	MAP kinase kinase activity
+T37692	GO:0004674	AFC3_ARATH	3702	protein serine/threonine kinase activity
+T36568	GO:0004674	PLK1_XENLA	8355	protein serine/threonine kinase activity
+T29210	GO:0004674	STK16_MOUSE	10090	protein serine/threonine kinase activity
+T29215	GO:0004674	STK33_MOUSE	10090	protein serine/threonine kinase activity
+T30036	GO:0004674	TSSK2_MOUSE	10090	protein serine/threonine kinase activity
+T20386	GO:0004674	ULK2_HUMAN	9606	protein serine/threonine kinase activity
+T20387	GO:0004674	ULK3_HUMAN	9606	protein serine/threonine kinase activity
+T41950	GO:0004674	WAKLB_ARATH	3702	protein serine/threonine kinase activity
+T24031	GO:0004686	EF2K_MOUSE	10090	elongation factor-2 kinase activity
+T05275	GO:0000155	ATOS_ECOLI	83333	two-component sensor activity
+T05280	GO:0000155	BASS_ECOLI	83333	two-component sensor activity
+T05345	GO:0000155	CPXA_ECOLI	83333	two-component sensor activity
+T05351	GO:0000155	CREC_ECOLI	83333	two-component sensor activity
+T05369	GO:0000155	CUSS_ECOLI	83333	two-component sensor activity
+T05970	GO:0000155	NARQ_ECOLI	83333	two-component sensor activity
+T06081	GO:0000155	PHOQ_ECOLI	83333	two-component sensor activity
+T06204	GO:0000155	RCSC_ECOLI	83333	two-component sensor activity
+T06481	GO:0000155	UHPB_ECOLI	83333	two-component sensor activity
+T07757	GO:0000155	ZRAS_ECOLI	83333	two-component sensor activity
+T40634	GO:0016308	PI5K6_ARATH	3702	1-phosphatidylinositol-4-phosphate 5-kinase activity
+T05297	GO:0004015	BIOA_ECOLI	83333	adenosylmethionine-8-amino-7-oxononanoate transaminase activity
+T02300	GO:0002094	PCRB_BACSU	1423	polyprenyltransferase activity
+T07067	GO:0004364	YFCF_ECOLI	83333	glutathione transferase activity
+T06400	GO:0008479	TGT_ECOLI	83333	queuine tRNA-ribosyltransferase activity
+T19199	GO:0008373	SIA7C_HUMAN	9606	sialyltransferase activity
+T28855	GO:0003836	SIA4A_MOUSE	10090	beta-galactoside alpha-2,3-sialyltransferase activity
+T28856	GO:0003836	SIA4B_MOUSE	10090	beta-galactoside alpha-2,3-sialyltransferase activity
+T28857	GO:0003836	SIA4C_MOUSE	10090	beta-galactoside alpha-2,3-sialyltransferase activity
+T28864	GO:0003836	SIAT6_MOUSE	10090	beta-galactoside alpha-2,3-sialyltransferase activity
+T28861	GO:0001665	SIA7E_MOUSE	10090	alpha-N-acetylgalactosaminide alpha-2,6-sialyltransferase activity
+T25091	GO:0050501	HAS1_MOUSE	10090	hyaluronan synthase activity
+T25093	GO:0050501	HAS3_MOUSE	10090	hyaluronan synthase activity
+T38196	GO:0003843	CALS7_ARATH	3702	1,3-beta-glucan synthase activity
+T30266	GO:0015020	UD16_MOUSE	10090	glucuronosyltransferase activity
+T24745	GO:0047225	GCNT3_MOUSE	10090	acetylgalactosaminyl-O-glycosyl-glycoprotein beta-1,6-N-acetylglucosaminyltransferase activity
+T15136	GO:0003840	GGT3_HUMAN	9606	gamma-glutamyltransferase activity
+T15137	GO:0003840	GGT6_HUMAN	9606	gamma-glutamyltransferase activity
+T15138	GO:0003840	GGT7_HUMAN	9606	gamma-glutamyltransferase activity
+T15139	GO:0003840	GGTA1_HUMAN	9606	gamma-glutamyltransferase activity
+T15140	GO:0003840	GGTL1_HUMAN	9606	gamma-glutamyltransferase activity
+T15141	GO:0003840	GGTL2_HUMAN	9606	gamma-glutamyltransferase activity
+T15142	GO:0003840	GGTL3_HUMAN	9606	gamma-glutamyltransferase activity
+T40114	GO:0050291	LAG13_ARATH	3702	sphingosine N-acyltransferase activity
+T42164	GO:0050291	Y3544_ARATH	3702	sphingosine N-acyltransferase activity
+T45852	GO:0003985	THIL1_DICDI	44689	acetyl-CoA C-acetyltransferase activity
+T17088	GO:0017188	NAT8L_HUMAN	9606	aspartate N-acetyltransferase activity
+T26816	GO:0017188	NAT8L_MOUSE	10090	aspartate N-acetyltransferase activity
+T31842	GO:0009922	ELOV5_RAT	10116	fatty acid elongase activity
+T31843	GO:0009922	ELOV6_RAT	10116	fatty acid elongase activity
+T05723	GO:0016743	HYPF_ECOLI	83333	carboxyl- or carbamoyltransferase activity
+T40751	GO:0008757	PMTD_ARATH	3702	S-adenosylmethionine-dependent methyltransferase activity
+T17151	GO:0070037	NEP1_HUMAN	9606	rRNA (pseudouridine) methyltransferase activity
+T06087	GO:0004719	PIMT_ECOLI	83333	protein-L-isoaspartate (D-aspartate) O-methyltransferase activity
+T19121	GO:0016279	SETD6_HUMAN	9606	protein-lysine N-methyltransferase activity
+T28953	GO:0018024	SMYD3_MOUSE	10090	histone-lysine N-methyltransferase activity
+T28952	GO:0046975	SMYD2_MOUSE	10090	histone methyltransferase activity (H3-K36 specific)
+T41956	GO:0004383	WAKLJ_ARATH	3702	guanylate cyclase activity
+T06292	GO:0003963	RTCA_ECOLI	83333	RNA-3'-phosphate cyclase activity
+T09040	GO:0015046	RURE_PSEAE	287	rubredoxin reductase activity
+T07671	GO:0016723	YQJH_ECOLI	83333	oxidoreductase activity, oxidizing metal ions, NAD or NADP as acceptor
+T17853	GO:0019797	P3H2_HUMAN	9606	procollagen-proline 3-dioxygenase activity
+T22140	GO:0003834	BCDO1_MOUSE	10090	beta-carotene 15,15'-monooxygenase activity
+T05228	GO:0016682	APPB_ECOLI	83333	oxidoreductase activity, acting on diphenols and related substances as donors, oxygen as acceptor
+T05229	GO:0016682	APPC_ECOLI	83333	oxidoreductase activity, acting on diphenols and related substances as donors, oxygen as acceptor
+T06983	GO:0016667	YEDY_ECOLI	83333	oxidoreductase activity, acting on sulfur group of donors
+T23853	GO:0015036	DJC10_MOUSE	10090	disulfide oxidoreductase activity
+T07229	GO:0015036	YGHU_ECOLI	83333	disulfide oxidoreductase activity
+T06300	GO:0042602	RUTF_ECOLI	83333	flavin reductase activity
+T05916	GO:0004489	METF_ECOLI	83333	methylenetetrahydrofolate reductase (NADPH) activity
+T14276	GO:0004146	DYRL1_HUMAN	9606	dihydrofolate reductase activity
+T05219	GO:0008131	AMO_ECOLI	83333	amine oxidase activity
+T06055	GO:0004733	PDXH_ECOLI	83333	pyridoxamine-phosphate oxidase activity
+T18404	GO:0047522	PTGR2_HUMAN	9606	15-oxoprostaglandin 13-oxidase activity
+T01620	GO:0004318	FABI_BACSU	1423	enoyl-[acyl-carrier-protein] reductase (NADH) activity
+T01621	GO:0004318	FABL_BACSU	1423	enoyl-[acyl-carrier-protein] reductase (NADH) activity
+T05287	GO:0008802	BETB_ECOLI	83333	betaine-aldehyde dehydrogenase activity
+T06053	GO:0050570	PDXA_ECOLI	83333	4-hydroxythreonine-4-phosphate dehydrogenase activity
+T14025	GO:0050038	DCXR_HUMAN	9606	L-xylulose reductase (NADP+) activity
+T31685	GO:0050038	DCXR_RAT	10116	L-xylulose reductase (NADP+) activity
+T06880	GO:0035527	YDFG_ECOLI	83333	3-hydroxypropionate dehydrogenase (NADP+) activity
+T06054	GO:0033711	PDXB_ECOLI	83333	4-phosphoerythronate dehydrogenase activity
+T06880	GO:0031132	YDFG_ECOLI	83333	serine 3-dehydrogenase activity
+T05729	GO:0008874	IDNO_ECOLI	83333	gluconate 5-dehydrogenase activity
+T39910	GO:0008106	GRDH1_ARATH	3702	alcohol dehydrogenase (NADP+) activity
+T41599	GO:0008106	SDR2_ARATH	3702	alcohol dehydrogenase (NADP+) activity
+T30904	GO:0004022	ADHX_RAT	10116	alcohol dehydrogenase (NAD) activity
+T05897	GO:0008753	MDAB_ECOLI	83333	NADPH dehydrogenase (quinone) activity
+T23345	GO:0018685	CP4CA_MOUSE	10090	alkane 1-monooxygenase activity
+T05228	GO:0009055	APPB_ECOLI	83333	electron carrier activity
+T05229	GO:0009055	APPC_ECOLI	83333	electron carrier activity
+T42684	GO:0043085	YD133_YEAST	4932	positive regulation of catalytic activity
+T05993	GO:0051353	NRDH_ECOLI	83333	positive regulation of oxidoreductase activity
+T05462	GO:0051349	EUTA_ECOLI	83333	positive regulation of lyase activity
+T18058	GO:0051350	PHP14_HUMAN	9606	negative regulation of lyase activity
+T37807	GO:0008361	ASF1A_ARATH	3702	regulation of cell size
+T27281	GO:0042632	PA2GX_MOUSE	10090	cholesterol homeostasis
+T23445	GO:0042593	CRTC2_MOUSE	10090	glucose homeostasis
+T06426	GO:0009372	TQSA_ECOLI	83333	quorum sensing
+T06204	GO:0044010	RCSC_ECOLI	83333	single-species biofilm formation
+T06493	GO:0044010	USPE_ECOLI	83333	single-species biofilm formation
+T37618	GO:0010148	AB22G_ARATH	3702	transpiration
+T06487	GO:0015857	URAA_ECOLI	83333	uracil transport
+T11731	GO:0051180	AFAM_HUMAN	9606	vitamin transport
+T33779	GO:0032328	S6A17_RAT	10116	alanine transport
+T18944	GO:0015808	S36A4_HUMAN	9606	L-alanine transport
+T18944	GO:0015824	S36A4_HUMAN	9606	proline transport
+T33779	GO:0015824	S6A17_RAT	10116	proline transport
+T33779	GO:0015816	S6A17_RAT	10116	glycine transport
+T28580	GO:0015820	S6A15_MOUSE	10090	leucine transport
+T33779	GO:0015820	S6A17_RAT	10116	leucine transport
+T18944	GO:0015827	S36A4_HUMAN	9606	tryptophan transport
+T05431	GO:0033228	EAMA_ECOLI	83333	cysteine export
+T39919	GO:0009926	GRS17_ARATH	3702	auxin polar transport
+T06482	GO:0015760	UHPT_ECOLI	83333	glucose-6-phosphate transport
+T05332	GO:0015706	CLCA_ECOLI	83333	nitrate transport
+T28550	GO:0006814	S38A7_MOUSE	10090	sodium ion transport
+T21078	GO:0015031	ZG16_HUMAN	9606	protein transport
+T05443	GO:0046677	EMRK_ECOLI	83333	response to antibiotic
+T05444	GO:0046677	EMRY_ECOLI	83333	response to antibiotic
+T06065	GO:0046677	PGMB_ECOLI	83333	response to antibiotic
+T06232	GO:0046677	RFBX_ECOLI	83333	response to antibiotic
+T06555	GO:0046677	YADC_ECOLI	83333	response to antibiotic
+T06653	GO:0046677	YBCM_ECOLI	83333	response to antibiotic
+T07342	GO:0046677	YIBA_ECOLI	83333	response to antibiotic
+T07503	GO:0046677	YKFM_ECOLI	83333	response to antibiotic
+T34473	GO:0010193	UTER_RAT	10116	response to ozone
+T05570	GO:0071731	FNR_ECOLI	83333	response to nitric oxide
+T34473	GO:0034021	UTER_RAT	10116	response to silicon dioxide
+T06394	GO:0046690	TEHB_ECOLI	83333	response to tellurium ion
+T41529	GO:0010045	SAP10_ARATH	3702	response to nickel ion
+T41529	GO:0010043	SAP10_ARATH	3702	response to zinc ion
+T41529	GO:0010042	SAP10_ARATH	3702	response to manganese ion
+T05280	GO:0010041	BASS_ECOLI	83333	response to iron(III) ion
+T34473	GO:0034097	UTER_RAT	10116	response to cytokine stimulus
+T41956	GO:0009751	WAKLJ_ARATH	3702	response to salicylic acid stimulus
+T34473	GO:0009410	UTER_RAT	10116	response to xenobiotic stimulus
+T34473	GO:0042493	UTER_RAT	10116	response to drug
+T06317	GO:0042885	SBMA_ECOLI	83333	microcin B17 transport
+T28678	GO:0014823	SCO2_MOUSE	10090	response to activity
+T33294	GO:0009725	PITX2_RAT	10116	response to hormone stimulus
+T31697	GO:0033574	DEFB1_RAT	10116	response to testosterone stimulus
+T34473	GO:0051384	UTER_RAT	10116	response to glucocorticoid stimulus
+T41986	GO:0009961	WRK20_ARATH	3702	response to 1-aminocyclopropane-1-carboxylic acid
+T40710	GO:0009741	PME41_ARATH	3702	response to brassinosteroid stimulus
+T40633	GO:0009737	PHYK2_ARATH	3702	response to abscisic acid stimulus
+T41956	GO:0009620	WAKLJ_ARATH	3702	response to fungus
+T41956	GO:0009617	WAKLJ_ARATH	3702	response to bacterium
+T17883	GO:0032496	PALM3_HUMAN	9606	response to lipopolysaccharide
+T34473	GO:0032496	UTER_RAT	10116	response to lipopolysaccharide
+T33294	GO:0033189	PITX2_RAT	10116	response to vitamin A
+T41986	GO:0009611	WRK20_ARATH	3702	response to wounding
+T37618	GO:0009414	AB22G_ARATH	3702	response to water deprivation
+T38907	GO:0009414	EDL3_ARATH	3702	response to water deprivation
+T40710	GO:0009409	PME41_ARATH	3702	response to cold
+T39919	GO:0009408	GRS17_ARATH	3702	response to heat
+T27835	GO:0009408	PSIP1_MOUSE	10090	response to heat
+T41343	GO:0009408	RECAM_ARATH	3702	response to heat
+T06134	GO:0009271	PSPG_ECOLI	83333	phage shock
+T39742	GO:0006979	GATLA_ARATH	3702	response to oxidative stress
+T27835	GO:0006979	PSIP1_MOUSE	10090	response to oxidative stress
+T41366	GO:0006979	RFS2_ARATH	3702	response to oxidative stress
+T41367	GO:0006979	RFS4_ARATH	3702	response to oxidative stress
+T42136	GO:0006979	Y2706_ARATH	3702	response to oxidative stress
+T07067	GO:0042542	YFCF_ECOLI	83333	response to hydrogen peroxide
+T05287	GO:0006970	BETB_ECOLI	83333	response to osmotic stress
+T06032	GO:0006970	OTSB_ECOLI	83333	response to osmotic stress
+T38486	GO:0009651	CYNS_ARATH	3702	response to salt stress
+T38907	GO:0009651	EDL3_ARATH	3702	response to salt stress
+T44597	GO:0006971	HD_DICDI	44689	hypotonic response
+T41956	GO:0006952	WAKLJ_ARATH	3702	defense response
+T24721	GO:0042832	GBP2_MOUSE	10090	defense response to protozoan
+T22629	GO:0006954	CCL12_MOUSE	10090	inflammatory response
+T22655	GO:0006954	CCRL2_MOUSE	10090	inflammatory response
+T31697	GO:0002526	DEFB1_RAT	10116	acute inflammatory response
+T37831	GO:0050832	ATG8A_ARATH	3702	defense response to fungus
+T38360	GO:0050832	COBL5_ARATH	3702	defense response to fungus
+T41998	GO:0050832	WRK51_ARATH	3702	defense response to fungus
+T38115	GO:0042742	C3H4_ARATH	3702	defense response to bacterium
+T38189	GO:0042742	CAF1K_ARATH	3702	defense response to bacterium
+T41998	GO:0042742	WRK51_ARATH	3702	defense response to bacterium
+T24721	GO:0050830	GBP2_MOUSE	10090	defense response to Gram-positive bacterium
+T02831	GO:0050830	SUNA_BACSU	1423	defense response to Gram-positive bacterium
+T18139	GO:0002357	PLK5_HUMAN	9606	defense response to tumor cell
+T27600	GO:0002357	PLK5_MOUSE	10090	defense response to tumor cell
+T19121	GO:0050727	SETD6_HUMAN	9606	regulation of inflammatory response
+T32015	GO:0051223	FNDC1_RAT	10116	regulation of protein transport
+T28599	GO:0010765	SAHH2_MOUSE	10090	positive regulation of sodium ion transport
+T27281	GO:0090238	PA2GX_MOUSE	10090	positive regulation of arachidonic acid secretion
+T27388	GO:0050729	PDE2A_MOUSE	10090	positive regulation of inflammatory response
+T39629	GO:0007623	FIMB1_ARATH	3702	circadian rhythm
+T05323	GO:0006935	CHEW_ECOLI	83333	chemotaxis
+T44597	GO:0043327	HD_DICDI	44689	chemotaxis to cAMP
+T26715	GO:0060021	MUSC_MOUSE	10090	palate development
+T29025	GO:0060023	SOX11_MOUSE	10090	soft palate development
+T29025	GO:0060022	SOX11_MOUSE	10090	hard palate development
+T30904	GO:0007568	ADHX_RAT	10116	aging
+T29157	GO:0060323	SSBP3_MOUSE	10090	head morphogenesis
+T28692	GO:0060325	SCX_MOUSE	10090	face morphogenesis
+T27252	GO:0070257	P2RY2_MOUSE	10090	positive regulation of mucus secretion
+T11864	GO:0002543	ANO6_HUMAN	9606	activation of blood coagulation via clotting cascade
+T28692	GO:0001894	SCX_MOUSE	10090	tissue homeostasis
+T31595	GO:0045779	CSK_RAT	10116	negative regulation of bone resorption
+T31595	GO:0010989	CSK_RAT	10116	negative regulation of low-density lipoprotein particle clearance
+T38196	GO:0010233	CALS7_ARATH	3702	phloem transport
+T19267	GO:0060173	SMOC1_HUMAN	9606	limb development
+T29025	GO:0060174	SOX11_MOUSE	10090	limb bud formation
+T26715	GO:0060539	MUSC_MOUSE	10090	diaphragm development
+T23954	GO:0007507	DSCR6_MOUSE	10090	heart development
+T19352	GO:0007507	SPD2B_HUMAN	9606	heart development
+T28692	GO:0003188	SCX_MOUSE	10090	heart valve formation
+T19684	GO:0003180	TBX20_HUMAN	9606	aortic valve morphogenesis
+T24728	GO:0090102	GBRB3_MOUSE	10090	cochlea development
+T15089	GO:0001654	GDF3_HUMAN	9606	eye development
+T19267	GO:0001654	SMOC1_HUMAN	9606	eye development
+T19352	GO:0001654	SPD2B_HUMAN	9606	eye development
+T28052	GO:0043010	RCN1_MOUSE	10090	camera-type eye development
+T29025	GO:0061029	SOX11_MOUSE	10090	eyelid development in camera-type eye
+T26408	GO:0060041	MDM1_MOUSE	10090	retina development in camera-type eye
+T26990	GO:0060041	NPHP4_MOUSE	10090	retina development in camera-type eye
+T27391	GO:0060041	PDE6A_MOUSE	10090	retina development in camera-type eye
+T27440	GO:0060041	PFD5_MOUSE	10090	retina development in camera-type eye
+T28058	GO:0060041	RD3_MOUSE	10090	retina development in camera-type eye
+T26715	GO:0014707	MUSC_MOUSE	10090	branchiomeric skeletal muscle development
+T38491	GO:0010088	DAR2_ARATH	3702	phloem development
+T35577	GO:0007498	FGF2_XENLA	8355	mesoderm development
+T24657	GO:0001942	FUZZY_MOUSE	10090	hair follicle development
+T24657	GO:0001736	FUZZY_MOUSE	10090	establishment of planar polarity
+T29025	GO:0002089	SOX11_MOUSE	10090	lens morphogenesis in camera-type eye
+T33294	GO:0042475	PITX2_RAT	10116	odontogenesis of dentine-containing tooth
+T34450	GO:0031100	UD13_RAT	10116	organ regeneration
+T29025	GO:0060412	SOX11_MOUSE	10090	ventricular septum morphogenesis
+T19684	GO:0060413	TBX20_HUMAN	9606	atrial septum morphogenesis
+T29025	GO:0003211	SOX11_MOUSE	10090	cardiac ventricle formation
+T29025	GO:0003151	SOX11_MOUSE	10090	outflow tract morphogenesis
+T19684	GO:0003148	TBX20_HUMAN	9606	outflow tract septum morphogenesis
+T27865	GO:0001946	PTN14_MOUSE	10090	lymphangiogenesis
+T19684	GO:0060577	TBX20_HUMAN	9606	pulmonary vein morphogenesis
+T22629	GO:0001525	CCL12_MOUSE	10090	angiogenesis
+T14429	GO:0001525	ESM1_HUMAN	9606	angiogenesis
+T27752	GO:0001525	PRKX_MOUSE	10090	angiogenesis
+T11718	GO:0045766	ADM2_HUMAN	9606	positive regulation of angiogenesis
+T31467	GO:0045766	CLTR2_RAT	10116	positive regulation of angiogenesis
+T31639	GO:0045766	CX3C1_RAT	10116	positive regulation of angiogenesis
+T24759	GO:0045766	GDF2_MOUSE	10090	positive regulation of angiogenesis
+T30028	GO:0016525	TSP2_MOUSE	10090	negative regulation of angiogenesis
+T19784	GO:0030878	THYG_HUMAN	9606	thyroid gland development
+T38491	GO:0048364	DAR2_ARATH	3702	root development
+T40134	GO:0060776	LBD37_ARATH	3702	simple leaf morphogenesis
+T29025	GO:0048485	SOX11_MOUSE	10090	sympathetic nervous system development
+T24728	GO:0060384	GBRB3_MOUSE	10090	innervation
+T29157	GO:0021501	SSBP3_MOUSE	10090	prechordal plate formation
+T27877	GO:0021510	PTPRS_MOUSE	10090	spinal cord development
+T29025	GO:0021510	SOX11_MOUSE	10090	spinal cord development
+T29026	GO:0021510	SOX12_MOUSE	10090	spinal cord development
+T31595	GO:0007420	CSK_RAT	10116	brain development
+T27877	GO:0021549	PTPRS_MOUSE	10090	cerebellum development
+T27877	GO:0022038	PTPRS_MOUSE	10090	corpus callosum development
+T27580	GO:0021987	PLCB1_MOUSE	10090	cerebral cortex development
+T27877	GO:0021987	PTPRS_MOUSE	10090	cerebral cortex development
+T27877	GO:0021766	PTPRS_MOUSE	10090	hippocampus development
+T29245	GO:0001822	SULF1_MOUSE	10090	kidney development
+T29246	GO:0001822	SULF2_MOUSE	10090	kidney development
+T37161	GO:0072013	TCF21_XENLA	8355	glomus development
+T15089	GO:0001501	GDF3_HUMAN	9606	skeletal system development
+T28222	GO:0001501	RL38_MOUSE	10090	skeletal system development
+T19352	GO:0060348	SPD2B_HUMAN	9606	bone development
+T29245	GO:0060348	SULF1_MOUSE	10090	bone development
+T29246	GO:0060348	SULF2_MOUSE	10090	bone development
+T29025	GO:0045778	SOX11_MOUSE	10090	positive regulation of ossification
+T15467	GO:0051216	HES5_HUMAN	9606	cartilage development
+T28692	GO:0061036	SCX_MOUSE	10090	positive regulation of cartilage development
+T19324	GO:0061036	SOX6_HUMAN	9606	positive regulation of cartilage development
+T28692	GO:0001958	SCX_MOUSE	10090	endochondral ossification
+T37631	GO:0042335	AB32G_ARATH	3702	cuticle development
+T29025	GO:0060425	SOX11_MOUSE	10090	lung morphogenesis
+T41195	GO:0009845	PPR93_ARATH	3702	seed germination
+T38907	GO:0010029	EDL3_ARATH	3702	regulation of seed germination
+T41249	GO:0010029	PUB19_ARATH	3702	regulation of seed germination
+T27545	GO:0003127	PK1L1_MOUSE	10090	detection of nodal flow
+T27545	GO:0070986	PK1L1_MOUSE	10090	left/right axis specification
+T39914	GO:0009790	GRP2B_ARATH	3702	embryonic development
+T27928	GO:0009790	RAB14_MOUSE	10090	embryonic development
+T29025	GO:0061053	SOX11_MOUSE	10090	somite development
+T28692	GO:0061056	SCX_MOUSE	10090	sclerotome development
+T24657	GO:0010172	FUZZY_MOUSE	10090	embryonic body morphogenesis
+T28692	GO:0001707	SCX_MOUSE	10090	mesoderm formation
+T37153	GO:0048370	TBX20_XENLA	8355	lateral mesoderm formation
+T37153	GO:0001706	TBX20_XENLA	8355	endoderm formation
+T29025	GO:0048557	SOX11_MOUSE	10090	embryonic digestive tract morphogenesis
+T25919	GO:0045992	KS6A6_MOUSE	10090	negative regulation of embryonic development
+T27580	GO:0040019	PLCB1_MOUSE	10090	positive regulation of embryonic development
+T23954	GO:0060037	DSCR6_MOUSE	10090	pharyngeal system development
+T28692	GO:0048706	SCX_MOUSE	10090	embryonic skeletal system development
+T24657	GO:0048704	FUZZY_MOUSE	10090	embryonic skeletal system morphogenesis
+T29025	GO:0048704	SOX11_MOUSE	10090	embryonic skeletal system morphogenesis
+T29157	GO:0021547	SSBP3_MOUSE	10090	midbrain-hindbrain boundary initiation
+T29025	GO:0001841	SOX11_MOUSE	10090	neural tube formation
+T24657	GO:0001843	FUZZY_MOUSE	10090	neural tube closure
+T25350	GO:0001701	IF2B_MOUSE	10090	in utero embryonic development
+T28052	GO:0001701	RCN1_MOUSE	10090	in utero embryonic development
+T28678	GO:0001701	SCO2_MOUSE	10090	in utero embryonic development
+T25185	GO:0001824	HORM1_MOUSE	10090	blastocyst development
+T37153	GO:0000578	TBX20_XENLA	8355	embryonic axis specification
+T24745	GO:0050892	GCNT3_MOUSE	10090	intestinal absorption
+T27580	GO:0007613	PLCB1_MOUSE	10090	memory
+T33297	GO:0007616	PJA2_RAT	10116	long-term memory
+T24728	GO:0007605	GBRB3_MOUSE	10090	sensory perception of sound
+T29824	GO:0007605	TMPS3_MOUSE	10090	sensory perception of sound
+T28080	GO:0045777	RENI2_MOUSE	10090	positive regulation of blood pressure
+T25647	GO:0002035	K1B26_MOUSE	10090	brain renin-angiotensin system
+T27328	GO:0045909	PAR2_MOUSE	10090	positive regulation of vasodilation
+T28670	GO:0010460	SCN3B_MOUSE	10090	positive regulation of heart rate
+T28678	GO:0003012	SCO2_MOUSE	10090	muscle system process
+T34434	GO:0014732	UBP19_RAT	10116	skeletal muscle atrophy
+T29887	GO:0006939	TPC2_MOUSE	10090	smooth muscle contraction
+T26837	GO:0010574	NDRG2_MOUSE	10090	regulation of vascular endothelial growth factor production
+T22630	GO:0032760	CCL19_MOUSE	10090	positive regulation of tumor necrosis factor production
+T15636	GO:0032747	I17RA_HUMAN	9606	positive regulation of interleukin-23 production
+T22630	GO:0032735	CCL19_MOUSE	10090	positive regulation of interleukin-12 production
+T27580	GO:0032735	PLCB1_MOUSE	10090	positive regulation of interleukin-12 production
+T30602	GO:0032481	ZCCHV_MOUSE	10090	positive regulation of type I interferon production
+T26837	GO:0001818	NDRG2_MOUSE	10090	negative regulation of cytokine production
+T31595	GO:0032715	CSK_RAT	10116	negative regulation of interleukin-6 production
+T23131	GO:0032695	CML1_MOUSE	10090	negative regulation of interleukin-12 production
+T24759	GO:0001569	GDF2_MOUSE	10090	patterning of blood vessels
+T27008	GO:0001569	NRARP_MOUSE	10090	patterning of blood vessels
+T17883	GO:0008063	PALM3_HUMAN	9606	Toll signaling pathway
+T26013	GO:0007224	LBN_MOUSE	10090	smoothened signaling pathway
+T29507	GO:0007224	TECT2_MOUSE	10090	smoothened signaling pathway
+T24657	GO:0008589	FUZZY_MOUSE	10090	regulation of smoothened signaling pathway
+T15467	GO:0007219	HES5_HUMAN	9606	Notch signaling pathway
+T27580	GO:0007215	PLCB1_MOUSE	10090	glutamate signaling pathway
+T27580	GO:0008277	PLCB1_MOUSE	10090	regulation of G-protein coupled receptor protein signaling pathway
+T27580	GO:0007213	PLCB1_MOUSE	10090	muscarinic acetylcholine receptor signaling pathway
+T28692	GO:0030509	SCX_MOUSE	10090	BMP signaling pathway
+T21370	GO:0017015	ZN703_HUMAN	9606	regulation of transforming growth factor beta receptor signaling pathway
+T21846	GO:0048013	ANS1A_MOUSE	10090	ephrin receptor signaling pathway
+T24047	GO:0048013	EFNA3_MOUSE	10090	ephrin receptor signaling pathway
+T28851	GO:0048013	SI1L1_MOUSE	10090	ephrin receptor signaling pathway
+T27580	GO:0048009	PLCB1_MOUSE	10090	insulin-like growth factor receptor signaling pathway
+T27928	GO:0008543	RAB14_MOUSE	10090	fibroblast growth factor receptor signaling pathway
+T35577	GO:0060825	FGF2_XENLA	8355	fibroblast growth factor receptor signaling pathway involved in neural plate anterior/posterior pattern formation
+T16027	GO:0007173	KI16B_HUMAN	9606	epidermal growth factor receptor signaling pathway
+T18638	GO:0042058	RHDF1_HUMAN	9606	regulation of epidermal growth factor receptor signaling pathway
+T24721	GO:0051856	GBP2_MOUSE	10090	adhesion to symbiont
+T06295	GO:0019740	RUTA_ECOLI	83333	nitrogen utilization
+T06296	GO:0019740	RUTB_ECOLI	83333	nitrogen utilization
+T06297	GO:0019740	RUTC_ECOLI	83333	nitrogen utilization
+T06298	GO:0019740	RUTD_ECOLI	83333	nitrogen utilization
+T06300	GO:0019740	RUTF_ECOLI	83333	nitrogen utilization
+T28328	GO:0045494	RP1L1_MOUSE	10090	photoreceptor cell maintenance
+T29157	GO:0006461	SSBP3_MOUSE	10090	protein complex assembly
+T23214	GO:0070208	CO6A4_MOUSE	10090	protein heterotrimerization
+T18170	GO:0070207	PNPT1_HUMAN	9606	protein homotrimerization
+T14025	GO:0051289	DCXR_HUMAN	9606	protein homotetramerization
+T31685	GO:0051289	DCXR_RAT	10116	protein homotetramerization
+T01620	GO:0051289	FABI_BACSU	1423	protein homotetramerization
+T01621	GO:0051289	FABL_BACSU	1423	protein homotetramerization
+T15834	GO:0031334	JUB_HUMAN	9606	positive regulation of protein complex assembly
+T16899	GO:0031334	MPP7_HUMAN	9606	positive regulation of protein complex assembly
+T12142	GO:0032463	BC11A_HUMAN	9606	negative regulation of protein homooligomerization
+T43298	GO:0035445	YM8M_YEAST	4932	boron transmembrane transport
+T31639	GO:0071222	CX3C1_RAT	10116	cellular response to lipopolysaccharide
+T24721	GO:0071222	GBP2_MOUSE	10090	cellular response to lipopolysaccharide
+T27388	GO:0071222	PDE2A_MOUSE	10090	cellular response to lipopolysaccharide
+T27615	GO:0071222	PLS4_MOUSE	10090	cellular response to lipopolysaccharide
+T20184	GO:0071480	TSYL5_HUMAN	9606	cellular response to gamma radiation
+T15750	GO:0071469	INSRR_HUMAN	9606	cellular response to alkalinity
+T27388	GO:0071260	PDE2A_MOUSE	10090	cellular response to mechanical stimulus
+T28692	GO:0071260	SCX_MOUSE	10090	cellular response to mechanical stimulus
+T11632	GO:0071466	ABC3A_HUMAN	9606	cellular response to xenobiotic stimulus
+T37788	GO:0071456	ARI12_ARATH	3702	cellular response to hypoxia
+T38921	GO:0071456	EGC1_ARATH	3702	cellular response to hypoxia
+T39673	GO:0071456	FLOT1_ARATH	3702	cellular response to hypoxia
+T32015	GO:0071456	FNDC1_RAT	10116	cellular response to hypoxia
+T40594	GO:0071456	PER4_ARATH	3702	cellular response to hypoxia
+T40600	GO:0071456	PER5_ARATH	3702	cellular response to hypoxia
+T07120	GO:0071454	YFGF_ECOLI	83333	cellular response to anoxia
+T26072	GO:0071310	LIN41_MOUSE	10090	cellular response to organic substance
+T27961	GO:0071407	RAE1L_MOUSE	10090	cellular response to organic cyclic substance
+T41998	GO:0009867	WRK51_ARATH	3702	jasmonic acid mediated signaling pathway
+T18139	GO:0071363	PLK5_HUMAN	9606	cellular response to growth factor stimulus
+T31639	GO:0071560	CX3C1_RAT	10116	cellular response to transforming growth factor beta stimulus
+T28692	GO:0071560	SCX_MOUSE	10090	cellular response to transforming growth factor beta stimulus
+T19324	GO:0071560	SOX6_HUMAN	9606	cellular response to transforming growth factor beta stimulus
+T30602	GO:0071360	ZCCHV_MOUSE	10090	cellular response to exogenous dsRNA
+T31370	GO:0071356	CH3L1_RAT	10116	cellular response to tumor necrosis factor
+T31370	GO:0071347	CH3L1_RAT	10116	cellular response to interleukin-1
+T21722	GO:0035458	AIM2_MOUSE	10090	cellular response to interferon-beta
+T24721	GO:0035458	GBP2_MOUSE	10090	cellular response to interferon-beta
+T25363	GO:0035458	IFI2_MOUSE	10090	cellular response to interferon-beta
+T25364	GO:0035458	IFI3_MOUSE	10090	cellular response to interferon-beta
+T25368	GO:0035458	IFI5A_MOUSE	10090	cellular response to interferon-beta
+T25373	GO:0035458	IFIX_MOUSE	10090	cellular response to interferon-beta
+T18170	GO:0035458	PNPT1_HUMAN	9606	cellular response to interferon-beta
+T22172	GO:0071391	BIR1A_MOUSE	10090	cellular response to estrogen stimulus
+T22173	GO:0071391	BIR1B_MOUSE	10090	cellular response to estrogen stimulus
+T22175	GO:0071391	BIR1F_MOUSE	10090	cellular response to estrogen stimulus
+T32228	GO:0071385	HA2B_RAT	10116	cellular response to glucocorticoid stimulus
+T32236	GO:0071385	HB2B_RAT	10116	cellular response to glucocorticoid stimulus
+T32353	GO:0071385	IL17_RAT	10116	cellular response to glucocorticoid stimulus
+T31595	GO:0071375	CSK_RAT	10116	cellular response to peptide hormone stimulus
+T32181	GO:0008286	GRB10_RAT	10116	insulin receptor signaling pathway
+T27580	GO:0008286	PLCB1_MOUSE	10090	insulin receptor signaling pathway
+T37982	GO:0071369	BGL42_ARATH	3702	cellular response to ethylene stimulus
+T38147	GO:0071369	C71B5_ARATH	3702	cellular response to ethylene stimulus
+T38907	GO:0009738	EDL3_ARATH	3702	abscisic acid mediated signaling pathway
+T40390	GO:0009738	NFYC4_ARATH	3702	abscisic acid mediated signaling pathway
+T37982	GO:0071732	BGL42_ARATH	3702	cellular response to nitric oxide
+T38147	GO:0071732	C71B5_ARATH	3702	cellular response to nitric oxide
+T05970	GO:0071250	NARQ_ECOLI	83333	cellular response to nitrite
+T05970	GO:0071249	NARQ_ECOLI	83333	cellular response to nitrate
+T16947	GO:0071294	MT1A_HUMAN	9606	cellular response to zinc ion
+T16948	GO:0071294	MT1B_HUMAN	9606	cellular response to zinc ion
+T16949	GO:0071294	MT1E_HUMAN	9606	cellular response to zinc ion
+T16951	GO:0071294	MT1L_HUMAN	9606	cellular response to zinc ion
+T07757	GO:0071294	ZRAS_ECOLI	83333	cellular response to zinc ion
+T05369	GO:0071292	CUSS_ECOLI	83333	cellular response to silver ion
+T07671	GO:0071289	YQJH_ECOLI	83333	cellular response to nickel ion
+T34505	GO:0071285	VMAT1_RAT	10116	cellular response to lithium ion
+T07757	GO:0071284	ZRAS_ECOLI	83333	cellular response to lead ion
+T37982	GO:0071281	BGL42_ARATH	3702	cellular response to iron ion
+T38147	GO:0071281	C71B5_ARATH	3702	cellular response to iron ion
+T05369	GO:0071280	CUSS_ECOLI	83333	cellular response to copper ion
+T16310	GO:0071277	LCE1D_HUMAN	9606	cellular response to calcium ion
+T16947	GO:0071276	MT1A_HUMAN	9606	cellular response to cadmium ion
+T16949	GO:0071276	MT1E_HUMAN	9606	cellular response to cadmium ion
+T16950	GO:0071276	MT1F_HUMAN	9606	cellular response to cadmium ion
+T23236	GO:0071230	COGA1_MOUSE	10090	cellular response to amino acid stimulus
+T26547	GO:0071230	MMP3_MOUSE	10090	cellular response to amino acid stimulus
+T20353	GO:0071233	UBR1_HUMAN	9606	cellular response to leucine
+T20354	GO:0071233	UBR2_HUMAN	9606	cellular response to leucine
+T06493	GO:0034644	USPE_ECOLI	83333	cellular response to UV
+T06134	GO:0033554	PSPG_ECOLI	83333	cellular response to stress
+T06204	GO:0071470	RCSC_ECOLI	83333	cellular response to osmotic stress
+T06462	GO:0071474	TREF_ECOLI	83333	cellular hyperosmotic response
+T41529	GO:0071472	SAP10_ARATH	3702	cellular response to salt stress
+T01620	GO:0070417	FABI_BACSU	1423	cellular response to cold
+T41529	GO:0070417	SAP10_ARATH	3702	cellular response to cold
+T20332	GO:0034976	UBP19_HUMAN	9606	response to endoplasmic reticulum stress
+T41529	GO:0034605	SAP10_ARATH	3702	cellular response to heat
+T41988	GO:0070370	WRK26_ARATH	3702	cellular heat acclimation
+T18170	GO:0034599	PNPT1_HUMAN	9606	cellular response to oxidative stress
+T06493	GO:0070301	USPE_ECOLI	83333	cellular response to hydrogen peroxide
+T07120	GO:0070301	YFGF_ECOLI	83333	cellular response to hydrogen peroxide
+T05443	GO:0006974	EMRK_ECOLI	83333	response to DNA damage stimulus
+T05444	GO:0006974	EMRY_ECOLI	83333	response to DNA damage stimulus
+T06065	GO:0006974	PGMB_ECOLI	83333	response to DNA damage stimulus
+T27600	GO:0006974	PLK5_MOUSE	10090	response to DNA damage stimulus
+T06232	GO:0006974	RFBX_ECOLI	83333	response to DNA damage stimulus
+T19761	GO:0006974	TFDP3_HUMAN	9606	response to DNA damage stimulus
+T20515	GO:0006974	WAC_HUMAN	9606	response to DNA damage stimulus
+T06555	GO:0006974	YADC_ECOLI	83333	response to DNA damage stimulus
+T06653	GO:0006974	YBCM_ECOLI	83333	response to DNA damage stimulus
+T07342	GO:0006974	YIBA_ECOLI	83333	response to DNA damage stimulus
+T07503	GO:0006974	YKFM_ECOLI	83333	response to DNA damage stimulus
+T20979	GO:0006974	ZBT40_HUMAN	9606	response to DNA damage stimulus
+T12645	GO:0033365	CC50A_HUMAN	9606	protein localization in organelle
+T24492	GO:0006913	FBX22_MOUSE	10090	nucleocytoplasmic transport
+T19293	GO:0006886	SNX13_HUMAN	9606	intracellular protein transport
+T41752	GO:0045036	TOC90_ARATH	3702	protein targeting to chloroplast
+T19296	GO:0006622	SNX16_HUMAN	9606	protein targeting to lysosome
+T05587	GO:0006614	FTSY_ECOLI	83333	SRP-dependent cotranslational protein targeting to membrane
+T28599	GO:0006611	SAHH2_MOUSE	10090	protein export from nucleus
+T32390	GO:0002147	IPO13_RAT	10116	glucocorticoid receptor nuclear translocation
+T29213	GO:0051645	STK25_MOUSE	10090	Golgi localization
+T19670	GO:0051684	TBCC1_HUMAN	9606	maintenance of Golgi location
+T19670	GO:0051661	TBCC1_HUMAN	9606	maintenance of centrosome location
+T37807	GO:0051301	ASF1A_ARATH	3702	cell division
+T21074	GO:0000910	ZFY26_HUMAN	9606	cytokinesis
+T26070	GO:0042345	LIME1_MOUSE	10090	regulation of NF-kappaB import into nucleus
+T12645	GO:0070863	CC50A_HUMAN	9606	positive regulation of protein exit from endoplasmic reticulum
+T12646	GO:0070863	CC50B_HUMAN	9606	positive regulation of protein exit from endoplasmic reticulum
+T16028	GO:0051302	KI18B_HUMAN	9606	regulation of cell division
+T28599	GO:0032412	SAHH2_MOUSE	10090	regulation of ion transmembrane transporter activity
+T24747	GO:0035556	GCOM1_MOUSE	10090	intracellular signal transduction
+T06205	GO:0035556	RCSF_ECOLI	83333	intracellular signal transduction
+T31861	GO:0019933	EPHA5_RAT	10116	cAMP-mediated signaling
+T27388	GO:0019933	PDE2A_MOUSE	10090	cAMP-mediated signaling
+T26070	GO:0014066	LIME1_MOUSE	10090	regulation of phosphoinositide 3-kinase cascade
+T18083	GO:0010738	PJA2_HUMAN	9606	regulation of protein kinase A signaling cascade
+T33297	GO:0010738	PJA2_RAT	10116	regulation of protein kinase A signaling cascade
+T26070	GO:0043122	LIME1_MOUSE	10090	regulation of I-kappaB kinase/NF-kappaB cascade
+T17212	GO:0023041	NLGN1_HUMAN	9606	neuronal signal transduction
+T14220	GO:0060333	DRB5_HUMAN	9606	interferon-gamma-mediated signaling pathway
+T21644	GO:0033211	ACSL1_MOUSE	10090	adiponectin-mediated signaling pathway
+T11938	GO:0022604	ARC_HUMAN	9606	regulation of cell morphogenesis
+T12447	GO:0022604	CAMP1_HUMAN	9606	regulation of cell morphogenesis
+T14900	GO:0022604	FITM2_HUMAN	9606	regulation of cell morphogenesis
+T14919	GO:0022604	FMNL2_HUMAN	9606	regulation of cell morphogenesis
+T16290	GO:0022604	LARP4_HUMAN	9606	regulation of cell morphogenesis
+T17995	GO:0022604	PDZD8_HUMAN	9606	regulation of cell morphogenesis
+T20618	GO:0022604	WTIP_HUMAN	9606	regulation of cell morphogenesis
+T21107	GO:0022604	ZN135_HUMAN	9606	regulation of cell morphogenesis
+T12218	GO:0008360	BRWD3_HUMAN	9606	regulation of cell shape
+T13822	GO:0008360	CU002_HUMAN	9606	regulation of cell shape
+T14713	GO:0008360	FA40B_HUMAN	9606	regulation of cell shape
+T14920	GO:0008360	FMNL3_HUMAN	9606	regulation of cell shape
+T19670	GO:0008360	TBCC1_HUMAN	9606	regulation of cell shape
+T44597	GO:0030154	HD_DICDI	44689	cell differentiation
+T29025	GO:0060563	SOX11_MOUSE	10090	neuroepithelial cell differentiation
+T22630	GO:0048469	CCL19_MOUSE	10090	cell maturation
+T29025	GO:0014032	SOX11_MOUSE	10090	neural crest cell development
+T27580	GO:0045444	PLCB1_MOUSE	10090	fat cell differentiation
+T24505	GO:0042692	FBX40_MOUSE	10090	muscle cell differentiation
+T19151	GO:0055001	SGCZ_HUMAN	9606	muscle cell development
+T24492	GO:0010830	FBX22_MOUSE	10090	regulation of myotube differentiation
+T36691	GO:0010830	RB24A_XENLA	8355	regulation of myotube differentiation
+T28019	GO:0010830	RBM38_MOUSE	10090	regulation of myotube differentiation
+T21370	GO:0060644	ZN703_HUMAN	9606	mammary gland epithelial cell differentiation
+T24953	GO:0060487	GPSM2_MOUSE	10090	lung epithelial cell differentiation
+T25466	GO:0060487	INSC_MOUSE	10090	lung epithelial cell differentiation
+T24759	GO:0030182	GDF2_MOUSE	10090	neuron differentiation
+T33294	GO:0030182	PITX2_RAT	10116	neuron differentiation
+T15798	GO:0048935	ISL2_HUMAN	9606	peripheral nervous system neuron development
+T21846	GO:0016322	ANS1A_MOUSE	10090	neuron remodeling
+T24135	GO:0016322	EPHA8_MOUSE	10090	neuron remodeling
+T28328	GO:0042461	RP1L1_MOUSE	10090	photoreceptor cell development
+T24728	GO:0060119	GBRB3_MOUSE	10090	inner ear receptor cell development
+T29025	GO:0003357	SOX11_MOUSE	10090	noradrenergic neuron differentiation
+T35577	GO:0021533	FGF2_XENLA	8355	cell differentiation in hindbrain
+T31595	GO:0048709	CSK_RAT	10116	oligodendrocyte differentiation
+T37807	GO:0010091	ASF1A_ARATH	3702	trichome branching
+T28692	GO:0002062	SCX_MOUSE	10090	chondrocyte differentiation
+T24566	GO:0001649	FIGL1_MOUSE	10090	osteoblast differentiation
+T24759	GO:0001649	GDF2_MOUSE	10090	osteoblast differentiation
+T19267	GO:0045667	SMOC1_HUMAN	9606	regulation of osteoblast differentiation
+T23074	GO:0002076	CLC5A_MOUSE	10090	osteoblast development
+T24759	GO:0001570	GDF2_MOUSE	10090	vasculogenesis
+T23531	GO:0045665	CTDS1_MOUSE	10090	negative regulation of neuron differentiation
+T30378	GO:0035019	VPS72_MOUSE	10090	somatic stem cell maintenance
+T23531	GO:0050768	CTDS1_MOUSE	10090	negative regulation of neurogenesis
+T36243	GO:0050768	MTG8R_XENLA	8355	negative regulation of neurogenesis
+T26360	GO:0010831	MASTR_MOUSE	10090	positive regulation of myotube differentiation
+T27580	GO:0045663	PLCB1_MOUSE	10090	positive regulation of myoblast differentiation
+T29025	GO:0045666	SOX11_MOUSE	10090	positive regulation of neuron differentiation
+T19324	GO:0032332	SOX6_HUMAN	9606	positive regulation of chondrocyte differentiation
+T24759	GO:0045603	GDF2_MOUSE	10090	positive regulation of endothelial cell differentiation
+T36687	GO:0050769	RARA_XENLA	8355	positive regulation of neurogenesis
+T29025	GO:0050769	SOX11_MOUSE	10090	positive regulation of neurogenesis
+T17878	GO:0050808	PAK3_HUMAN	9606	synapse organization
+T29579	GO:0048251	THSD4_MOUSE	10090	elastic fiber assembly
+T28692	GO:0030199	SCX_MOUSE	10090	collagen fibril organization
+T19352	GO:0022617	SPD2B_HUMAN	9606	extracellular matrix disassembly
+T29026	GO:0065004	SOX12_MOUSE	10090	protein-DNA complex assembly
+T12674	GO:0070286	CCD39_HUMAN	9606	axonemal dynein complex assembly
+T12675	GO:0070286	CCD40_HUMAN	9606	axonemal dynein complex assembly
+T28678	GO:0008535	SCO2_MOUSE	10090	respiratory chain complex IV assembly
+T31595	GO:0034332	CSK_RAT	10116	adherens junction organization
+T14821	GO:0043297	FBF1_HUMAN	9606	apical junction assembly
+T16899	GO:0070830	MPP7_HUMAN	9606	tight junction assembly
+T39013	GO:0009306	FA18_ARATH	3702	protein secretion
+T14463	GO:0050714	EXPH5_HUMAN	9606	positive regulation of protein secretion
+T19547	GO:0050714	SYTL4_HUMAN	9606	positive regulation of protein secretion
+T18638	GO:0050709	RHDF1_HUMAN	9606	negative regulation of protein secretion
+T28136	GO:0050709	RHDF2_MOUSE	10090	negative regulation of protein secretion
+T23071	GO:0050715	CLC4E_MOUSE	10090	positive regulation of cytokine secretion
+T23074	GO:0050715	CLC5A_MOUSE	10090	positive regulation of cytokine secretion
+T13304	GO:0050715	CLC9A_HUMAN	9606	positive regulation of cytokine secretion
+T22223	GO:0050710	BT2A2_MOUSE	10090	negative regulation of cytokine secretion
+T22630	GO:0050718	CCL19_MOUSE	10090	positive regulation of interleukin-1 beta secretion
+T44597	GO:0007109	HD_DICDI	44689	cytokinesis, completion of separation
+T11632	GO:0010529	ABC3A_HUMAN	9606	negative regulation of transposition
+T11633	GO:0010529	ABC3B_HUMAN	9606	negative regulation of transposition
+T11634	GO:0010529	ABC3D_HUMAN	9606	negative regulation of transposition
+T11635	GO:0010529	ABC3H_HUMAN	9606	negative regulation of transposition
+T21601	GO:0010529	ABEC3_MOUSE	10090	negative regulation of transposition
+T18409	GO:0060271	PTN23_HUMAN	9606	cilium morphogenesis
+T06328	GO:0043711	SFMD_ECOLI	83333	pilus organization
+T30119	GO:0032532	TWF2_MOUSE	10090	regulation of microvillus length
+T21075	GO:0031175	ZFY27_HUMAN	9606	neuron projection development
+T30453	GO:0048812	WEE1_MOUSE	10090	neuron projection morphogenesis
+T27001	GO:0060385	NPTX1_MOUSE	10090	axonogenesis involved in innervation
+T36687	GO:0021955	RARA_XENLA	8355	central nervous system neuron axonogenesis
+T31861	GO:0060997	EPHA5_RAT	10116	dendritic spine morphogenesis
+T17878	GO:0060997	PAK3_HUMAN	9606	dendritic spine morphogenesis
+T12142	GO:0050773	BC11A_HUMAN	9606	regulation of dendrite development
+T28851	GO:0050770	SI1L1_MOUSE	10090	regulation of axonogenesis
+T29213	GO:0050772	STK25_MOUSE	10090	positive regulation of axonogenesis
+T12142	GO:0010976	BC11A_HUMAN	9606	positive regulation of neuron projection development
+T18139	GO:0010976	PLK5_HUMAN	9606	positive regulation of neuron projection development
+T27600	GO:0010976	PLK5_MOUSE	10090	positive regulation of neuron projection development
+T22630	GO:0060491	CCL19_MOUSE	10090	regulation of cell projection assembly
+T22106	GO:0042384	B9D2_MOUSE	10090	cilium assembly
+T24657	GO:0042384	FUZZY_MOUSE	10090	cilium assembly
+T25804	GO:0042384	KIF27_MOUSE	10090	cilium assembly
+T29507	GO:0042384	TECT2_MOUSE	10090	cilium assembly
+T20539	GO:0042384	WDR35_HUMAN	9606	cilium assembly
+T30416	GO:0042384	WDR35_MOUSE	10090	cilium assembly
+T27328	GO:0031274	PAR2_MOUSE	10090	positive regulation of pseudopodium assembly
+T19400	GO:0046847	SPT13_HUMAN	9606	filopodium assembly
+T19400	GO:0030032	SPT13_HUMAN	9606	lamellipodium assembly
+T19183	GO:0022618	SHQ1_HUMAN	9606	ribonucleoprotein complex assembly
+T28670	GO:0060371	SCN3B_MOUSE	10090	regulation of atrial cardiomyocyte membrane depolarization
+T11729	GO:0051901	AF1Q_HUMAN	9606	positive regulation of mitochondrial depolarization
+T24759	GO:0006879	GDF2_MOUSE	10090	cellular iron ion homeostasis
+T22083	GO:0051453	B3A3_MOUSE	10090	regulation of intracellular pH
+T20052	GO:0006874	TPC2_HUMAN	9606	cellular calcium ion homeostasis
+T27328	GO:0007204	PAR2_MOUSE	10090	elevation of cytosolic calcium ion concentration
+T29887	GO:0051209	TPC2_MOUSE	10090	release of sequestered calcium ion into cytosol
+T26070	GO:0051279	LIME1_MOUSE	10090	regulation of release of sequestered calcium ion into cytosol
+T19151	GO:0046716	SGCZ_HUMAN	9606	muscle cell homeostasis
+T22166	GO:0016044	BI2L2_MOUSE	10090	cellular membrane organization
+T13032	GO:0016044	CHM4B_HUMAN	9606	cellular membrane organization
+T19151	GO:0016044	SGCZ_HUMAN	9606	cellular membrane organization
+T20462	GO:0016044	VP37A_HUMAN	9606	cellular membrane organization
+T20463	GO:0016044	VP37B_HUMAN	9606	cellular membrane organization
+T20464	GO:0016044	VP37C_HUMAN	9606	cellular membrane organization
+T20465	GO:0016044	VP37D_HUMAN	9606	cellular membrane organization
+T20479	GO:0016044	VPS25_HUMAN	9606	cellular membrane organization
+T20481	GO:0016044	VPS36_HUMAN	9606	cellular membrane organization
+T21397	GO:0070997	ZN746_HUMAN	9606	neuron death
+T21397	GO:0010941	ZN746_HUMAN	9606	regulation of cell death
+T29025	GO:0060548	SOX11_MOUSE	10090	negative regulation of cell death
+T31467	GO:0010942	CLTR2_RAT	10116	positive regulation of cell death
+T18757	GO:0006915	RN152_HUMAN	9606	apoptosis
+T15881	GO:0042981	K1324_HUMAN	9606	regulation of apoptosis
+T24728	GO:0043526	GBRB3_MOUSE	10090	neuroprotection
+T24566	GO:0043066	FIGL1_MOUSE	10090	negative regulation of apoptosis
+T25572	GO:0043066	JTB_MOUSE	10090	negative regulation of apoptosis
+T28692	GO:0043066	SCX_MOUSE	10090	negative regulation of apoptosis
+T29157	GO:0043066	SSBP3_MOUSE	10090	negative regulation of apoptosis
+T29341	GO:0043066	T22D1_MOUSE	10090	negative regulation of apoptosis
+T20044	GO:0043524	TOX3_HUMAN	9606	negative regulation of neuron apoptosis
+T22172	GO:0006916	BIR1A_MOUSE	10090	anti-apoptosis
+T23074	GO:0006916	CLC5A_MOUSE	10090	anti-apoptosis
+T20044	GO:0045768	TOX3_HUMAN	9606	positive regulation of anti-apoptosis
+T11729	GO:0043065	AF1Q_HUMAN	9606	positive regulation of apoptosis
+T29341	GO:0043065	T22D1_MOUSE	10090	positive regulation of apoptosis
+T21324	GO:0008631	ZN622_HUMAN	9606	induction of apoptosis by oxidative stress
+T24600	GO:0008630	FNIP2_MOUSE	10090	DNA damage response, signal transduction resulting in induction of apoptosis
+T32015	GO:0010666	FNDC1_RAT	10116	positive regulation of cardiac muscle cell apoptosis
+T18139	GO:0006927	PLK5_HUMAN	9606	transformed cell apoptosis
+T27600	GO:0006927	PLK5_MOUSE	10090	transformed cell apoptosis
+T29213	GO:0007163	STK25_MOUSE	10090	establishment or maintenance of cell polarity
+T25796	GO:0030010	KI26B_MOUSE	10090	establishment of cell polarity
+T16899	GO:0030010	MPP7_HUMAN	9606	establishment of cell polarity
+T30453	GO:0030010	WEE1_MOUSE	10090	establishment of cell polarity
+T42011	GO:0030010	WRKY2_ARATH	3702	establishment of cell polarity
+T14821	GO:0090162	FBF1_HUMAN	9606	establishment of epithelial cell polarity
+T24492	GO:0009267	FBX22_MOUSE	10090	cellular response to starvation
+T06081	GO:0010350	PHOQ_ECOLI	83333	cellular response to magnesium starvation
+T11946	GO:0022011	ARHGA_HUMAN	9606	myelination in the peripheral nervous system
+T26605	GO:0032287	MPP5_MOUSE	10090	myelin maintenance in the peripheral nervous system
+T20387	GO:0045879	ULK3_HUMAN	9606	negative regulation of smoothened signaling pathway
+T17273	GO:0045746	NRARP_HUMAN	9606	negative regulation of Notch signaling pathway
+T27008	GO:0045746	NRARP_MOUSE	10090	negative regulation of Notch signaling pathway
+T29245	GO:0040037	SULF1_MOUSE	10090	negative regulation of fibroblast growth factor receptor signaling pathway
+T29246	GO:0040037	SULF2_MOUSE	10090	negative regulation of fibroblast growth factor receptor signaling pathway
+T20353	GO:0032007	UBR1_HUMAN	9606	negative regulation of TOR signaling pathway
+T20354	GO:0032007	UBR2_HUMAN	9606	negative regulation of TOR signaling pathway
+T32152	GO:0090090	GPC3_RAT	10116	negative regulation of Wnt receptor signaling pathway through beta-catenin
+T19067	GO:0090090	SCYL2_HUMAN	9606	negative regulation of Wnt receptor signaling pathway through beta-catenin
+T31595	GO:0070373	CSK_RAT	10116	negative regulation of ERK1 and ERK2 cascade
+T25919	GO:0070373	KS6A6_MOUSE	10090	negative regulation of ERK1 and ERK2 cascade
+T26837	GO:0070373	NDRG2_MOUSE	10090	negative regulation of ERK1 and ERK2 cascade
+T24759	GO:0030513	GDF2_MOUSE	10090	positive regulation of BMP signaling pathway
+T29025	GO:0030513	SOX11_MOUSE	10090	positive regulation of BMP signaling pathway
+T27328	GO:0035025	PAR2_MOUSE	10090	positive regulation of Rho protein signal transduction
+T24203	GO:0045880	EVC_MOUSE	10090	positive regulation of smoothened signaling pathway
+T20387	GO:0045880	ULK3_HUMAN	9606	positive regulation of smoothened signaling pathway
+T32156	GO:0045742	GPER_RAT	10116	positive regulation of epidermal growth factor receptor signaling pathway
+T29025	GO:0035332	SOX11_MOUSE	10090	positive regulation of hippo signaling pathway
+T14115	GO:0090263	DIXC1_HUMAN	9606	positive regulation of Wnt receptor signaling pathway through beta-catenin
+T17273	GO:0090263	NRARP_HUMAN	9606	positive regulation of Wnt receptor signaling pathway through beta-catenin
+T18752	GO:0090263	RN146_HUMAN	9606	positive regulation of Wnt receptor signaling pathway through beta-catenin
+T37016	GO:0090263	SOX5_XENLA	8355	positive regulation of Wnt receptor signaling pathway through beta-catenin
+T20337	GO:0090263	UBP34_HUMAN	9606	positive regulation of Wnt receptor signaling pathway through beta-catenin
+T27328	GO:0014068	PAR2_MOUSE	10090	positive regulation of phosphoinositide 3-kinase cascade
+T20184	GO:0051897	TSYL5_HUMAN	9606	positive regulation of protein kinase B signaling cascade
+T24135	GO:0043410	EPHA8_MOUSE	10090	positive regulation of MAPKKK cascade
+T31467	GO:0070374	CLTR2_RAT	10116	positive regulation of ERK1 and ERK2 cascade
+T32156	GO:0070374	GPER_RAT	10116	positive regulation of ERK1 and ERK2 cascade
+T27328	GO:0070374	PAR2_MOUSE	10090	positive regulation of ERK1 and ERK2 cascade
+T21324	GO:0046330	ZN622_HUMAN	9606	positive regulation of JNK cascade
+T19186	GO:0043123	SHRPN_HUMAN	9606	positive regulation of I-kappaB kinase/NF-kappaB cascade
+T19186	GO:0010803	SHRPN_HUMAN	9606	regulation of tumor necrosis factor-mediated signaling pathway
+T17883	GO:0001960	PALM3_HUMAN	9606	negative regulation of cytokine-mediated signaling pathway
+T15428	GO:0007268	HCN1_HUMAN	9606	synaptic transmission
+T15429	GO:0007268	HCN3_HUMAN	9606	synaptic transmission
+T15980	GO:0007268	KCNA7_HUMAN	9606	synaptic transmission
+T15982	GO:0007268	KCND1_HUMAN	9606	synaptic transmission
+T15986	GO:0007268	KCNG1_HUMAN	9606	synaptic transmission
+T15988	GO:0007268	KCNH5_HUMAN	9606	synaptic transmission
+T15989	GO:0007268	KCNH6_HUMAN	9606	synaptic transmission
+T15990	GO:0007268	KCNH8_HUMAN	9606	synaptic transmission
+T15991	GO:0007268	KCNK2_HUMAN	9606	synaptic transmission
+T15992	GO:0007268	KCNK9_HUMAN	9606	synaptic transmission
+T15994	GO:0007268	KCNKD_HUMAN	9606	synaptic transmission
+T15997	GO:0007268	KCNN3_HUMAN	9606	synaptic transmission
+T15998	GO:0007268	KCNS2_HUMAN	9606	synaptic transmission
+T16002	GO:0007268	KCNV2_HUMAN	9606	synaptic transmission
+T21607	GO:0060292	ABHD6_MOUSE	10090	long term synaptic depression
+T21790	GO:0031915	ANC2_MOUSE	10090	positive regulation of synaptic plasticity
+T23352	GO:0031915	CPLX2_MOUSE	10090	positive regulation of synaptic plasticity
+T21790	GO:0090129	ANC2_MOUSE	10090	positive regulation of synapse maturation
+T34505	GO:0051610	VMAT1_RAT	10116	serotonin uptake
+T26816	GO:0051586	NAT8L_MOUSE	10090	positive regulation of dopamine uptake
+T34505	GO:0051612	VMAT1_RAT	10116	negative regulation of serotonin uptake
+T13812	GO:0033205	CTRO_HUMAN	9606	cell cycle cytokinesis
+T27580	GO:0051318	PLCB1_MOUSE	10090	G1 phase
+T25186	GO:0007126	HORM2_MOUSE	10090	meiosis
+T27592	GO:0007126	PLD6_MOUSE	10090	meiosis
+T30454	GO:0007143	WEE2_MOUSE	10090	female meiosis
+T28056	GO:0007128	RD21L_MOUSE	10090	meiotic prophase I
+T30454	GO:0007128	WEE2_MOUSE	10090	meiotic prophase I
+T30454	GO:0007137	WEE2_MOUSE	10090	meiotic metaphase II
+T24566	GO:0051726	FIGL1_MOUSE	10090	regulation of cell cycle
+T39919	GO:0051726	GRS17_ARATH	3702	regulation of cell cycle
+T21370	GO:0051726	ZN703_HUMAN	9606	regulation of cell cycle
+T34434	GO:0090068	UBP19_RAT	10116	positive regulation of cell cycle process
+T30454	GO:0060631	WEE2_MOUSE	10090	regulation of meiosis I
+T20515	GO:0000075	WAC_HUMAN	9606	cell cycle checkpoint
+T25185	GO:0051598	HORM1_MOUSE	10090	meiotic recombination checkpoint
+T18139	GO:0031572	PLK5_HUMAN	9606	G2/M transition DNA damage checkpoint
+T35470	GO:0000086	ENSA_XENLA	8355	G2/M transition of mitotic cell cycle
+T17152	GO:0000086	NEST_HUMAN	9606	G2/M transition of mitotic cell cycle
+T27580	GO:0000086	PLCB1_MOUSE	10090	G2/M transition of mitotic cell cycle
+T36568	GO:0000086	PLK1_XENLA	8355	G2/M transition of mitotic cell cycle
+T33454	GO:0000082	PUR6_RAT	10116	G1/S transition of mitotic cell cycle
+T19761	GO:0000082	TFDP3_HUMAN	9606	G1/S transition of mitotic cell cycle
+T37807	GO:0031567	ASF1A_ARATH	3702	cell size control checkpoint
+T14443	GO:0042256	ETUD1_HUMAN	9606	mature ribosome assembly
+T35470	GO:0007067	ENSA_XENLA	8355	mitosis
+T24617	GO:0034389	FPRP_MOUSE	10090	lipid particle organization
+T37758	GO:0009658	APO1_ARATH	3702	chloroplast organization
+T19291	GO:0007032	SNX10_HUMAN	9606	endosome organization
+T34217	GO:0007031	TM135_RAT	10116	peroxisome organization
+T39013	GO:0007030	FA18_ARATH	3702	Golgi organization
+T16802	GO:0008053	MFN1_HUMAN	9606	mitochondrial fusion
+T18132	GO:0008053	PLD6_HUMAN	9606	mitochondrial fusion
+T11729	GO:0090200	AF1Q_HUMAN	9606	positive regulation of release of cytochrome c from mitochondria
+T19798	GO:0045039	TIM22_HUMAN	9606	protein import into mitochondrial inner membrane
+T41343	GO:0000002	RECAM_ARATH	3702	mitochondrial genome maintenance
+T11938	GO:0007010	ARC_HUMAN	9606	cytoskeleton organization
+T12218	GO:0007010	BRWD3_HUMAN	9606	cytoskeleton organization
+T12447	GO:0007010	CAMP1_HUMAN	9606	cytoskeleton organization
+T13822	GO:0007010	CU002_HUMAN	9606	cytoskeleton organization
+T14713	GO:0007010	FA40B_HUMAN	9606	cytoskeleton organization
+T14900	GO:0007010	FITM2_HUMAN	9606	cytoskeleton organization
+T16290	GO:0007010	LARP4_HUMAN	9606	cytoskeleton organization
+T17995	GO:0007010	PDZD8_HUMAN	9606	cytoskeleton organization
+T20618	GO:0007010	WTIP_HUMAN	9606	cytoskeleton organization
+T21107	GO:0007010	ZN135_HUMAN	9606	cytoskeleton organization
+T22395	GO:0051493	CAN6_MOUSE	10090	regulation of cytoskeleton organization
+T15750	GO:0031532	INSRR_HUMAN	9606	actin cytoskeleton reorganization
+T44597	GO:0043520	HD_DICDI	44689	regulation of myosin II filament assembly
+T17032	GO:0045214	MYPN_HUMAN	9606	sarcomere organization
+T14919	GO:0030866	FMNL2_HUMAN	9606	cortical actin cytoskeleton organization
+T37676	GO:0030041	ADF9_ARATH	3702	actin filament polymerization
+T17878	GO:0030833	PAK3_HUMAN	9606	regulation of actin filament polymerization
+T30119	GO:0030837	TWF2_MOUSE	10090	negative regulation of actin filament polymerization
+T30119	GO:0042989	TWF2_MOUSE	10090	sequestering of actin monomers
+T30119	GO:0051016	TWF2_MOUSE	10090	barbed-end actin filament capping
+T11946	GO:0051496	ARHGA_HUMAN	9606	positive regulation of stress fiber assembly
+T24133	GO:0051496	EPHA1_MOUSE	10090	positive regulation of stress fiber assembly
+T30453	GO:0000226	WEE1_MOUSE	10090	microtubule cytoskeleton organization
+T24953	GO:0000132	GPSM2_MOUSE	10090	establishment of mitotic spindle orientation
+T25466	GO:0000132	INSC_MOUSE	10090	establishment of mitotic spindle orientation
+T11946	GO:0051298	ARHGA_HUMAN	9606	centrosome duplication
+T19101	GO:0090169	SENP6_HUMAN	9606	regulation of spindle assembly
+T11946	GO:0090307	ARHGA_HUMAN	9606	spindle assembly involved in mitosis
+T22395	GO:0001578	CAN6_MOUSE	10090	microtubule bundle formation
+T25185	GO:0007130	HORM1_MOUSE	10090	synaptonemal complex assembly
+T24641	GO:0033044	FSHR_MOUSE	10090	regulation of chromosome organization
+T19101	GO:0090234	SENP6_HUMAN	9606	regulation of kinetochore assembly
+T25152	GO:0030261	HILS1_MOUSE	10090	chromosome condensation
+T27616	GO:0030317	PLTP_MOUSE	10090	sperm motility
+T11938	GO:0016477	ARC_HUMAN	9606	cell migration
+T14713	GO:0016477	FA40B_HUMAN	9606	cell migration
+T14920	GO:0016477	FMNL3_HUMAN	9606	cell migration
+T18638	GO:0016477	RHDF1_HUMAN	9606	cell migration
+T19400	GO:0016477	SPT13_HUMAN	9606	cell migration
+T14339	GO:0060326	ELMO2_HUMAN	9606	cell chemotaxis
+T19400	GO:0030334	SPT13_HUMAN	9606	regulation of cell migration
+T19670	GO:0030334	TBCC1_HUMAN	9606	regulation of cell migration
+T21607	GO:0030336	ABHD6_MOUSE	10090	negative regulation of cell migration
+T31639	GO:0030336	CX3C1_RAT	10116	negative regulation of cell migration
+T21846	GO:0006929	ANS1A_MOUSE	10090	substrate-bound cell migration
+T24135	GO:0006929	EPHA8_MOUSE	10090	substrate-bound cell migration
+T14817	GO:0010631	FAT2_HUMAN	9606	epithelial cell migration
+T12423	GO:0001539	CABYR_HUMAN	9606	ciliary or flagellar motility
+T18810	GO:0001539	ROP1L_HUMAN	9606	ciliary or flagellar motility
+T12674	GO:0060286	CCD39_HUMAN	9606	flagellar cell motility
+T12675	GO:0060286	CCD40_HUMAN	9606	flagellar cell motility
+T22581	GO:0060286	CCD40_MOUSE	10090	flagellar cell motility
+T06493	GO:0060286	USPE_ECOLI	83333	flagellar cell motility
+T07140	GO:0060286	YFIR_ECOLI	83333	flagellar cell motility
+T12674	GO:0060285	CCD39_HUMAN	9606	ciliary cell motility
+T12675	GO:0060285	CCD40_HUMAN	9606	ciliary cell motility
+T22581	GO:0060285	CCD40_MOUSE	10090	ciliary cell motility
+T24135	GO:0007411	EPHA8_MOUSE	10090	axon guidance
+T12674	GO:0060287	CCD39_HUMAN	9606	cilium movement involved in determination of left/right asymmetry
+T12675	GO:0060287	CCD40_HUMAN	9606	cilium movement involved in determination of left/right asymmetry
+T22581	GO:0060287	CCD40_MOUSE	10090	cilium movement involved in determination of left/right asymmetry
+T27580	GO:0007155	PLCB1_MOUSE	10090	cell adhesion
+T06326	GO:0007155	SFMA_ECOLI	83333	cell adhesion
+T06329	GO:0007155	SFMF_ECOLI	83333	cell adhesion
+T06330	GO:0007155	SFMH_ECOLI	83333	cell adhesion
+T06562	GO:0007155	YADM_ECOLI	83333	cell adhesion
+T06563	GO:0007155	YADN_ECOLI	83333	cell adhesion
+T07018	GO:0007155	YEHD_ECOLI	83333	cell adhesion
+T07075	GO:0007155	YFCP_ECOLI	83333	cell adhesion
+T07076	GO:0007155	YFCQ_ECOLI	83333	cell adhesion
+T07077	GO:0007155	YFCR_ECOLI	83333	cell adhesion
+T07080	GO:0007155	YFCV_ECOLI	83333	cell adhesion
+T07674	GO:0007155	YRAH_ECOLI	83333	cell adhesion
+T06555	GO:0043709	YADC_ECOLI	83333	cell adhesion involved in single-species biofilm formation
+T06560	GO:0043709	YADK_ECOLI	83333	cell adhesion involved in single-species biofilm formation
+T06758	GO:0043709	YCBU_ECOLI	83333	cell adhesion involved in single-species biofilm formation
+T06759	GO:0043709	YCBV_ECOLI	83333	cell adhesion involved in single-species biofilm formation
+T07015	GO:0043709	YEHA_ECOLI	83333	cell adhesion involved in single-species biofilm formation
+T07677	GO:0043709	YRAK_ECOLI	83333	cell adhesion involved in single-species biofilm formation
+T24135	GO:0033628	EPHA8_MOUSE	10090	regulation of cell adhesion mediated by integrin
+T27008	GO:0022407	NRARP_MOUSE	10090	regulation of cell-cell adhesion
+T25796	GO:0022409	KI26B_MOUSE	10090	positive regulation of cell-cell adhesion
+T44597	GO:0016339	HD_DICDI	44689	calcium-dependent cell-cell adhesion
+T31967	GO:0007156	FAT2_RAT	10116	homophilic cell adhesion
+T17025	GO:0016192	MYO5B_HUMAN	9606	vesicle-mediated transport
+T25790	GO:0043001	KI13A_MOUSE	10090	Golgi to plasma membrane protein transport
+T13032	GO:0016197	CHM4B_HUMAN	9606	endosome transport
+T20462	GO:0016197	VP37A_HUMAN	9606	endosome transport
+T20463	GO:0016197	VP37B_HUMAN	9606	endosome transport
+T20464	GO:0016197	VP37C_HUMAN	9606	endosome transport
+T20465	GO:0016197	VP37D_HUMAN	9606	endosome transport
+T20479	GO:0016197	VPS25_HUMAN	9606	endosome transport
+T20481	GO:0016197	VPS36_HUMAN	9606	endosome transport
+T16027	GO:0045022	KI16B_HUMAN	9606	early endosome to late endosome transport
+T19296	GO:0045022	SNX16_HUMAN	9606	early endosome to late endosome transport
+T19067	GO:0008333	SCYL2_HUMAN	9606	endosome to lysosome transport
+T19296	GO:0008333	SNX16_HUMAN	9606	endosome to lysosome transport
+T27928	GO:0006895	RAB14_MOUSE	10090	Golgi to endosome transport
+T31595	GO:0050765	CSK_RAT	10116	negative regulation of phagocytosis
+T26433	GO:0043654	MEG10_MOUSE	10090	recognition of apoptotic cell
+T27417	GO:0043654	PEAR1_MOUSE	10090	recognition of apoptotic cell
+T19305	GO:0006907	SNX5_HUMAN	9606	pinocytosis
+T13304	GO:0006898	CLC9A_HUMAN	9606	receptor-mediated endocytosis
+T23076	GO:0006898	CLC9A_MOUSE	10090	receptor-mediated endocytosis
+T27573	GO:0006898	PLA2R_MOUSE	10090	receptor-mediated endocytosis
+T22630	GO:0048260	CCL19_MOUSE	10090	positive regulation of receptor-mediated endocytosis
+T14463	GO:0045921	EXPH5_HUMAN	9606	positive regulation of exocytosis
+T18468	GO:0045921	RAB2B_HUMAN	9606	positive regulation of exocytosis
+T19547	GO:0045921	SYTL4_HUMAN	9606	positive regulation of exocytosis
+T29025	GO:0046887	SOX11_MOUSE	10090	positive regulation of hormone secretion
+T34505	GO:0033603	VMAT1_RAT	10116	positive regulation of dopamine secretion
+T25185	GO:0060629	HORM1_MOUSE	10090	regulation of homologous chromosome segregation
+T25185	GO:0051177	HORM1_MOUSE	10090	meiotic sister chromatid cohesion
+T18041	GO:0007076	PHF13_HUMAN	9606	mitotic chromosome condensation
+T18638	GO:0008283	RHDF1_HUMAN	9606	cell proliferation
+T17152	GO:0072089	NEST_HUMAN	9606	stem cell proliferation
+T27328	GO:0070661	PAR2_MOUSE	10090	leukocyte proliferation
+T25572	GO:0042127	JTB_MOUSE	10090	regulation of cell proliferation
+T24566	GO:0033687	FIGL1_MOUSE	10090	osteoblast proliferation
+T29025	GO:0014009	SOX11_MOUSE	10090	glial cell proliferation
+T31595	GO:0008285	CSK_RAT	10116	negative regulation of cell proliferation
+T17853	GO:0008285	P3H2_HUMAN	9606	negative regulation of cell proliferation
+T17854	GO:0008285	P3H3_HUMAN	9606	negative regulation of cell proliferation
+T27600	GO:0008285	PLK5_MOUSE	10090	negative regulation of cell proliferation
+T28952	GO:0008285	SMYD2_MOUSE	10090	negative regulation of cell proliferation
+T19747	GO:0008285	TES_HUMAN	9606	negative regulation of cell proliferation
+T29025	GO:0060253	SOX11_MOUSE	10090	negative regulation of glial cell proliferation
+T26837	GO:0048662	NDRG2_MOUSE	10090	negative regulation of smooth muscle cell proliferation
+T27716	GO:0008284	PR2C4_MOUSE	10090	positive regulation of cell proliferation
+T28281	GO:0008284	RN187_MOUSE	10090	positive regulation of cell proliferation
+T28692	GO:0008284	SCX_MOUSE	10090	positive regulation of cell proliferation
+T29157	GO:0008284	SSBP3_MOUSE	10090	positive regulation of cell proliferation
+T29341	GO:0008284	T22D1_MOUSE	10090	positive regulation of cell proliferation
+T20184	GO:0008284	TSYL5_HUMAN	9606	positive regulation of cell proliferation
+T21370	GO:0033601	ZN703_HUMAN	9606	positive regulation of mammary gland epithelial cell proliferation
+T15467	GO:0048661	HES5_HUMAN	9606	positive regulation of smooth muscle cell proliferation
+T27752	GO:0001935	PRKX_MOUSE	10090	endothelial cell proliferation
+T27008	GO:0002043	NRARP_MOUSE	10090	blood vessel endothelial cell proliferation involved in sprouting angiogenesis
+T24759	GO:0001938	GDF2_MOUSE	10090	positive regulation of endothelial cell proliferation
+T27008	GO:0001938	NRARP_MOUSE	10090	positive regulation of endothelial cell proliferation
+T25796	GO:0072092	KI26B_MOUSE	10090	ureteric bud invasion
+T24203	GO:0003416	EVC_MOUSE	10090	endochondral bone growth
+T27580	GO:0048639	PLCB1_MOUSE	10090	positive regulation of developmental growth
+T18170	GO:0045926	PNPT1_HUMAN	9606	negative regulation of growth
+T38384	GO:0048767	CPR2_ARATH	3702	root hair elongation
+T38465	GO:0048767	CSLB5_ARATH	3702	root hair elongation
+T39006	GO:0048767	EXPA7_ARATH	3702	root hair elongation
+T39013	GO:0009826	FA18_ARATH	3702	unidimensional cell growth
+T29187	GO:0030308	ST7L_MOUSE	10090	negative regulation of cell growth
+T21000	GO:0030308	ZC12D_HUMAN	9606	negative regulation of cell growth
+T12142	GO:0048671	BC11A_HUMAN	9606	negative regulation of collateral sprouting
+T12142	GO:0048672	BC11A_HUMAN	9606	positive regulation of collateral sprouting
+T22629	GO:0002548	CCL12_MOUSE	10090	monocyte chemotaxis
+T22630	GO:0001771	CCL19_MOUSE	10090	formation of immunological synapse
+T23071	GO:0006955	CLC4E_MOUSE	10090	immune response
+T11632	GO:0045087	ABC3A_HUMAN	9606	innate immune response
+T23074	GO:0045087	CLC5A_MOUSE	10090	innate immune response
+T14084	GO:0045087	DHAK_HUMAN	9606	innate immune response
+T24721	GO:0071346	GBP2_MOUSE	10090	cellular response to interferon-gamma
+T24722	GO:0071346	GBP5_MOUSE	10090	cellular response to interferon-gamma
+T33329	GO:0002437	PNMA1_RAT	10116	inflammatory response to antigenic stimulus
+T27328	GO:0002286	PAR2_MOUSE	10090	T cell activation during immune response
+T22630	GO:0042102	CCL19_MOUSE	10090	positive regulation of T cell proliferation
+T22630	GO:0031295	CCL19_MOUSE	10090	T cell costimulation
+T14220	GO:0031295	DRB5_HUMAN	9606	T cell costimulation
+T28613	GO:0002820	SAMN1_MOUSE	10090	negative regulation of adaptive immune response
+T28613	GO:0050869	SAMN1_MOUSE	10090	negative regulation of B cell activation
+T32228	GO:0042130	HA2B_RAT	10116	negative regulation of T cell proliferation
+T32236	GO:0042130	HB2B_RAT	10116	negative regulation of T cell proliferation
+T22223	GO:0046007	BT2A2_MOUSE	10090	negative regulation of activated T cell proliferation
+T22630	GO:0002606	CCL19_MOUSE	10090	positive regulation of dendritic cell antigen processing and presentation
+T26459	GO:0030220	MFAP2_MOUSE	10090	platelet formation
+T27580	GO:0030218	PLCB1_MOUSE	10090	erythrocyte differentiation
+T24771	GO:0045646	GFI1B_MOUSE	10090	regulation of erythrocyte differentiation
+T27008	GO:0045581	NRARP_MOUSE	10090	negative regulation of T cell differentiation
+T22630	GO:0045627	CCL19_MOUSE	10090	positive regulation of T-helper 1 cell differentiation
+T24771	GO:0030854	GFI1B_MOUSE	10090	positive regulation of granulocyte differentiation
+T26070	GO:0050853	LIME1_MOUSE	10090	B cell receptor signaling pathway
+T14220	GO:0050852	DRB5_HUMAN	9606	T cell receptor signaling pathway
+T18058	GO:0050860	PHP14_HUMAN	9606	negative regulation of T cell receptor signaling pathway
+T31595	GO:0060368	CSK_RAT	10116	regulation of Fc receptor mediated stimulatory signaling pathway
+T11632	GO:0051607	ABC3A_HUMAN	9606	defense response to virus
+T27328	GO:0051607	PAR2_MOUSE	10090	defense response to virus
+T24745	GO:0002426	GCNT3_MOUSE	10090	immunoglobulin production in mucosal tissue
+T14025	GO:0005997	DCXR_HUMAN	9606	xylulose metabolic process
+T31685	GO:0005997	DCXR_RAT	10116	xylulose metabolic process
+T05211	GO:0006006	AGP_ECOLI	83333	glucose metabolic process
+T14025	GO:0006006	DCXR_HUMAN	9606	glucose metabolic process
+T31685	GO:0006006	DCXR_RAT	10116	glucose metabolic process
+T24759	GO:0006006	GDF2_MOUSE	10090	glucose metabolic process
+T06032	GO:0070415	OTSB_ECOLI	83333	trehalose metabolism in response to cold stress
+T19927	GO:0046485	TM86B_HUMAN	9606	ether lipid metabolic process
+T19199	GO:0006687	SIA7C_HUMAN	9606	glycosphingolipid metabolic process
+T19199	GO:0006677	SIA7C_HUMAN	9606	glycosylceramide metabolic process
+T37758	GO:0015979	APO1_ARATH	3702	photosynthesis
+T15135	GO:0006805	GGT2_HUMAN	9606	xenobiotic metabolic process
+T17558	GO:0006805	OPLA_HUMAN	9606	xenobiotic metabolic process
+T19352	GO:0006801	SPD2B_HUMAN	9606	superoxide metabolic process
+T18220	GO:0046839	PPC1A_HUMAN	9606	phospholipid dephosphorylation
+T18221	GO:0046839	PPC1B_HUMAN	9606	phospholipid dephosphorylation
+T05499	GO:0009061	FDOH_ECOLI	83333	anaerobic respiration
+T32500	GO:0018963	KCY_RAT	10116	phthalate metabolic process
+T18404	GO:0006693	PTGR2_HUMAN	9606	prostaglandin metabolic process
+T13548	GO:0010430	CP4V2_HUMAN	9606	fatty acid omega-oxidation
+T30266	GO:0019585	UD16_MOUSE	10090	glucuronate metabolic process
+T15139	GO:0006749	GGTA1_HUMAN	9606	glutathione metabolic process
+T15140	GO:0006749	GGTL1_HUMAN	9606	glutathione metabolic process
+T15142	GO:0006749	GGTL3_HUMAN	9606	glutathione metabolic process
+T17853	GO:0032963	P3H2_HUMAN	9606	collagen metabolic process
+T05462	GO:0030091	EUTA_ECOLI	83333	protein repair
+T07443	GO:0043687	YJEK_ECOLI	83333	post-translational protein modification
+T05723	GO:0046944	HYPF_ECOLI	83333	protein amino acid carbamoylation
+T01725	GO:0009249	GCSH_BACSU	1423	protein lipoylation
+T01985	GO:0009249	LIPA_BACSU	1423	protein lipoylation
+T19101	GO:0016926	SENP6_HUMAN	9606	protein desumoylation
+T12093	GO:0016579	ATX3L_HUMAN	9606	protein deubiquitination
+T15832	GO:0016579	JOS2_HUMAN	9606	protein deubiquitination
+T34434	GO:0016579	UBP19_RAT	10116	protein deubiquitination
+T20337	GO:0071108	UBP34_HUMAN	9606	protein K48-linked deubiquitination
+T18058	GO:0006470	PHP14_HUMAN	9606	protein amino acid dephosphorylation
+T28855	GO:0006468	SIA4A_MOUSE	10090	protein amino acid phosphorylation
+T37692	GO:0046777	AFC3_ARATH	3702	protein amino acid autophosphorylation
+T05275	GO:0046777	ATOS_ECOLI	83333	protein amino acid autophosphorylation
+T05279	GO:0046777	BAES_ECOLI	83333	protein amino acid autophosphorylation
+T05345	GO:0046777	CPXA_ECOLI	83333	protein amino acid autophosphorylation
+T31595	GO:0046777	CSK_RAT	10116	protein amino acid autophosphorylation
+T24135	GO:0046777	EPHA8_MOUSE	10090	protein amino acid autophosphorylation
+T15323	GO:0046777	GRK7_HUMAN	9606	protein amino acid autophosphorylation
+T15750	GO:0046777	INSRR_HUMAN	9606	protein amino acid autophosphorylation
+T32381	GO:0046777	INSRR_RAT	10116	protein amino acid autophosphorylation
+T06081	GO:0046777	PHOQ_ECOLI	83333	protein amino acid autophosphorylation
+T06204	GO:0046777	RCSC_ECOLI	83333	protein amino acid autophosphorylation
+T06291	GO:0046777	RSTB_ECOLI	83333	protein amino acid autophosphorylation
+T29210	GO:0046777	STK16_MOUSE	10090	protein amino acid autophosphorylation
+T29215	GO:0046777	STK33_MOUSE	10090	protein amino acid autophosphorylation
+T06481	GO:0046777	UHPB_ECOLI	83333	protein amino acid autophosphorylation
+T20386	GO:0046777	ULK2_HUMAN	9606	protein amino acid autophosphorylation
+T20387	GO:0046777	ULK3_HUMAN	9606	protein amino acid autophosphorylation
+T41950	GO:0046777	WAKLB_ARATH	3702	protein amino acid autophosphorylation
+T07757	GO:0046777	ZRAS_ECOLI	83333	protein amino acid autophosphorylation
+T42728	GO:0016567	YD306_YEAST	4932	protein ubiquitination
+T18752	GO:0070936	RN146_HUMAN	9606	protein K48-linked ubiquitination
+T18757	GO:0070936	RN152_HUMAN	9606	protein K48-linked ubiquitination
+T18770	GO:0070936	RN187_HUMAN	9606	protein K48-linked ubiquitination
+T18752	GO:0051865	RN146_HUMAN	9606	protein autoubiquitination
+T18770	GO:0051865	RN187_HUMAN	9606	protein autoubiquitination
+T20515	GO:0010390	WAC_HUMAN	9606	histone monoubiquitination
+T24492	GO:0000209	FBX22_MOUSE	10090	protein polyubiquitination
+T13719	GO:0010388	CSN7A_HUMAN	9606	cullin deneddylation
+T13720	GO:0010388	CSN7B_HUMAN	9606	cullin deneddylation
+T13721	GO:0010388	CSN8_HUMAN	9606	cullin deneddylation
+T30453	GO:0018108	WEE1_MOUSE	10090	peptidyl-tyrosine phosphorylation
+T17853	GO:0019511	P3H2_HUMAN	9606	peptidyl-proline hydroxylation
+T28952	GO:0018027	SMYD2_MOUSE	10090	peptidyl-lysine dimethylation
+T19121	GO:0018026	SETD6_HUMAN	9606	peptidyl-lysine monomethylation
+T05280	GO:0018106	BASS_ECOLI	83333	peptidyl-histidine phosphorylation
+T06291	GO:0018106	RSTB_ECOLI	83333	peptidyl-histidine phosphorylation
+T06747	GO:0018339	YCAO_ECOLI	83333	peptidyl-L-beta-methylthioaspartic acid biosynthetic process from peptidyl-aspartic acid
+T06698	GO:0006457	YBGP_ECOLI	83333	protein folding
+T14166	GO:0051083	DNJC2_HUMAN	9606	'de novo' cotranslational protein folding
+T15562	GO:0051083	HSP7E_HUMAN	9606	'de novo' cotranslational protein folding
+T05723	GO:0051604	HYPF_ECOLI	83333	protein maturation
+T43169	GO:0006624	YL065_YEAST	4932	vacuolar protein processing
+T40751	GO:0052546	PMTD_ARATH	3702	cell wall pectin metabolic process
+T05313	GO:0030153	CBRC_ECOLI	83333	bacteriocin immunity
+T22140	GO:0001523	BCDO1_MOUSE	10090	retinoid metabolic process
+T40633	GO:0016487	PHYK2_ARATH	3702	farnesol metabolic process
+T33531	GO:0002003	RENR_RAT	10116	angiotensin maturation
+T37758	GO:0010468	APO1_ARATH	3702	regulation of gene expression
+T34434	GO:0031647	UBP19_RAT	10116	regulation of protein stability
+T26070	GO:0043405	LIME1_MOUSE	10090	regulation of MAP kinase activity
+T21324	GO:0033674	ZN622_HUMAN	9606	positive regulation of kinase activity
+T14183	GO:0061098	DOK7_HUMAN	9606	positive regulation of protein tyrosine kinase activity
+T31595	GO:0043406	CSK_RAT	10116	positive regulation of MAP kinase activity
+T31595	GO:0033673	CSK_RAT	10116	negative regulation of kinase activity
+T19315	GO:0007175	SOCS5_HUMAN	9606	negative regulation of epidermal growth factor receptor activity
+T44597	GO:0034047	HD_DICDI	44689	regulation of protein phosphatase type 2A activity
+T30248	GO:0031396	UBX2A_MOUSE	10090	regulation of protein ubiquitination
+T14934	GO:0001932	FNIP1_HUMAN	9606	regulation of protein amino acid phosphorylation
+T22630	GO:0007257	CCL19_MOUSE	10090	activation of JUN kinase activity
+T24031	GO:0031952	EF2K_MOUSE	10090	regulation of protein amino acid autophosphorylation
+T16027	GO:0001919	KI16B_HUMAN	9606	regulation of receptor recycling
+T24135	GO:0043552	EPHA8_MOUSE	10090	positive regulation of phosphoinositide 3-kinase activity
+T32181	GO:0042327	GRB10_RAT	10116	positive regulation of phosphorylation
+T20184	GO:0031398	TSYL5_HUMAN	9606	positive regulation of protein ubiquitination
+T24771	GO:0051574	GFI1B_MOUSE	10090	positive regulation of histone H3-K9 methylation
+T32015	GO:0001934	FNDC1_RAT	10116	positive regulation of protein amino acid phosphorylation
+T27388	GO:0010628	PDE2A_MOUSE	10090	positive regulation of gene expression
+T19067	GO:0002092	SCYL2_HUMAN	9606	positive regulation of receptor internalization
+T22223	GO:0031324	BT2A2_MOUSE	10090	negative regulation of cellular metabolic process
+T24771	GO:0051572	GFI1B_MOUSE	10090	negative regulation of histone H3-K4 methylation
+T28613	GO:0050732	SAMN1_MOUSE	10090	negative regulation of peptidyl-tyrosine phosphorylation
+T15834	GO:0035195	JUB_HUMAN	9606	gene silencing by miRNA
+T20618	GO:0035195	WTIP_HUMAN	9606	gene silencing by miRNA
+T06376	GO:0016226	SUFC_ECOLI	83333	iron-sulfur cluster assembly
+T05452	GO:0009239	ENTE_ECOLI	83333	enterobactin biosynthetic process
+T17558	GO:0006750	OPLA_HUMAN	9606	glutathione biosynthetic process
+T40108	GO:0009809	LAC17_ARATH	3702	lignin biosynthetic process
+T01725	GO:0009107	GCSH_BACSU	1423	lipoate biosynthetic process
+T06053	GO:0042823	PDXA_ECOLI	83333	pyridoxal phosphate biosynthetic process
+T06054	GO:0042823	PDXB_ECOLI	83333	pyridoxal phosphate biosynthetic process
+T06053	GO:0008615	PDXA_ECOLI	83333	pyridoxine biosynthetic process
+T06054	GO:0008615	PDXB_ECOLI	83333	pyridoxine biosynthetic process
+T06055	GO:0008615	PDXH_ECOLI	83333	pyridoxine biosynthetic process
+T06055	GO:0009443	PDXH_ECOLI	83333	pyridoxal 5'-phosphate salvage
+T27616	GO:0010189	PLTP_MOUSE	10090	vitamin E biosynthetic process
+T06076	GO:0006015	PHNN_ECOLI	83333	5-phosphoribose 1-diphosphate biosynthetic process
+T23445	GO:0006094	CRTC2_MOUSE	10090	gluconeogenesis
+T05481	GO:0006094	F16PA_ECOLI	83333	gluconeogenesis
+T28861	GO:0009312	SIA7E_MOUSE	10090	oligosaccharide biosynthetic process
+T06032	GO:0005992	OTSB_ECOLI	83333	trehalose biosynthetic process
+T28855	GO:0006486	SIA4A_MOUSE	10090	protein amino acid glycosylation
+T28856	GO:0006486	SIA4B_MOUSE	10090	protein amino acid glycosylation
+T28857	GO:0006486	SIA4C_MOUSE	10090	protein amino acid glycosylation
+T28864	GO:0006486	SIAT6_MOUSE	10090	protein amino acid glycosylation
+T24031	GO:0006414	EF2K_MOUSE	10090	translational elongation
+T28692	GO:0032967	SCX_MOUSE	10090	positive regulation of collagen biosynthetic process
+T22630	GO:0010560	CCL19_MOUSE	10090	positive regulation of glycoprotein biosynthetic process
+T08980	GO:0045226	RMLC_PSEAE	287	extracellular polysaccharide biosynthetic process
+T06526	GO:0009246	WZYE_ECOLI	83333	enterobacterial common antigen biosynthetic process
+T06528	GO:0009246	WZZE_ECOLI	83333	enterobacterial common antigen biosynthetic process
+T06205	GO:0009242	RCSF_ECOLI	83333	colanic acid biosynthetic process
+T32181	GO:0045719	GRB10_RAT	10116	negative regulation of glycogen biosynthetic process
+T24081	GO:0030148	ELOV1_MOUSE	10090	sphingolipid biosynthetic process
+T28861	GO:0006688	SIA7E_MOUSE	10090	glycosphingolipid biosynthetic process
+T29575	GO:0010866	THRSP_MOUSE	10090	regulation of triglyceride biosynthetic process
+T08980	GO:0009103	RMLC_PSEAE	287	lipopolysaccharide biosynthetic process
+T02300	GO:0046474	PCRB_BACSU	1423	glycerophospholipid biosynthetic process
+T06066	GO:0046474	PGPA_ECOLI	83333	glycerophospholipid biosynthetic process
+T27513	GO:0006506	PIGA_MOUSE	10090	GPI anchor biosynthetic process
+T27521	GO:0006506	PIGP_MOUSE	10090	GPI anchor biosynthetic process
+T27522	GO:0006506	PIGQ_MOUSE	10090	GPI anchor biosynthetic process
+T06801	GO:0006633	YCHM_ECOLI	83333	fatty acid biosynthetic process
+T24082	GO:0042761	ELOV3_MOUSE	10090	very long-chain fatty acid biosynthetic process
+T31842	GO:0042761	ELOV5_RAT	10116	very long-chain fatty acid biosynthetic process
+T40114	GO:0042761	LAG13_ARATH	3702	very long-chain fatty acid biosynthetic process
+T42164	GO:0042761	Y3544_ARATH	3702	very long-chain fatty acid biosynthetic process
+T01620	GO:0030497	FABI_BACSU	1423	fatty acid elongation
+T01621	GO:0030497	FABL_BACSU	1423	fatty acid elongation
+T31842	GO:0034626	ELOV5_RAT	10116	fatty acid elongation, polyunsaturated fatty acid
+T24082	GO:0034625	ELOV3_MOUSE	10090	fatty acid elongation, monounsaturated fatty acid
+T31843	GO:0034625	ELOV6_RAT	10116	fatty acid elongation, monounsaturated fatty acid
+T24082	GO:0019367	ELOV3_MOUSE	10090	fatty acid elongation, saturated fatty acid
+T31843	GO:0019367	ELOV6_RAT	10116	fatty acid elongation, saturated fatty acid
+T30904	GO:0006068	ADHX_RAT	10116	ethanol catabolic process
+T06040	GO:0010124	PAAF_ECOLI	83333	phenylacetate catabolic process
+T06041	GO:0010124	PAAH_ECOLI	83333	phenylacetate catabolic process
+T20387	GO:0006914	ULK3_HUMAN	9606	autophagy
+T15881	GO:0016236	K1324_HUMAN	9606	macroautophagy
+T05728	GO:0046183	IDNK_ECOLI	83333	L-idonate catabolic process
+T05729	GO:0046183	IDNO_ECOLI	83333	L-idonate catabolic process
+T05728	GO:0046177	IDNK_ECOLI	83333	D-gluconate catabolic process
+T06462	GO:0005993	TREF_ECOLI	83333	trehalose catabolic process
+T41366	GO:0034484	RFS2_ARATH	3702	raffinose catabolic process
+T16385	GO:0016042	LIPH_HUMAN	9606	lipid catabolic process
+T16386	GO:0016042	LIPI_HUMAN	9606	lipid catabolic process
+T20386	GO:0010506	ULK2_HUMAN	9606	regulation of autophagy
+T16027	GO:0032801	KI16B_HUMAN	9606	receptor catabolic process
+T05404	GO:0051603	DEGQ_ECOLI	83333	proteolysis involved in cellular protein catabolic process
+T18770	GO:0043161	RN187_HUMAN	9606	proteasomal ubiquitin-dependent protein catabolic process
+T42728	GO:0031146	YD306_YEAST	4932	SCF-dependent proteasomal ubiquitin-dependent protein catabolic process
+T23853	GO:0030433	DJC10_MOUSE	10090	ER-associated protein catabolic process
+T20332	GO:0030433	UBP19_HUMAN	9606	ER-associated protein catabolic process
+T14997	GO:0042787	FXL14_HUMAN	9606	protein ubiquitination during ubiquitin-dependent protein catabolic process
+T18752	GO:0042787	RN146_HUMAN	9606	protein ubiquitination during ubiquitin-dependent protein catabolic process
+T30248	GO:0042176	UBX2A_MOUSE	10090	regulation of protein catabolic process
+T24492	GO:0032436	FBX22_MOUSE	10090	positive regulation of proteasomal ubiquitin-dependent protein catabolic process
+T19315	GO:0032436	SOCS5_HUMAN	9606	positive regulation of proteasomal ubiquitin-dependent protein catabolic process
+T40134	GO:0006807	LBD37_ARATH	3702	nitrogen compound metabolic process
+T14276	GO:0046653	DYRL1_HUMAN	9606	tetrahydrofolate metabolic process
+T05297	GO:0009102	BIOA_ECOLI	83333	biotin biosynthetic process
+T01244	GO:0009102	BIOI_BACSU	1423	biotin biosynthetic process
+T38486	GO:0009440	CYNS_ARATH	3702	cyanate catabolic process
+T05376	GO:0009440	CYNX_ECOLI	83333	cyanate catabolic process
+T25185	GO:0042138	HORM1_MOUSE	10090	meiotic DNA double-strand break formation
+T27592	GO:0034587	PLD6_MOUSE	10090	piRNA metabolic process
+T18799	GO:0006401	RNH2B_HUMAN	9606	RNA catabolic process
+T18800	GO:0006401	RNH2C_HUMAN	9606	RNA catabolic process
+T18170	GO:0071042	PNPT1_HUMAN	9606	nuclear polyadenylation-dependent mRNA catabolic process
+T14100	GO:0016075	DI3L1_HUMAN	9606	rRNA catabolic process
+T06193	GO:0002099	QUEA_ECOLI	83333	tRNA wobble guanine modification
+T06400	GO:0002099	TGT_ECOLI	83333	tRNA wobble guanine modification
+T31299	GO:0008380	CDK12_RAT	10116	RNA splicing
+T40927	GO:0008380	PP269_ARATH	3702	RNA splicing
+T37758	GO:0000373	APO1_ARATH	3702	Group II intron splicing
+T27580	GO:0006397	PLCB1_MOUSE	10090	mRNA processing
+T24570	GO:0006378	FIP1_MOUSE	10090	mRNA polyadenylation
+T18170	GO:0006378	PNPT1_HUMAN	9606	mRNA polyadenylation
+T28599	GO:0006378	SAHH2_MOUSE	10090	mRNA polyadenylation
+T38189	GO:0000289	CAF1K_ARATH	3702	nuclear-transcribed mRNA poly(A) tail shortening
+T11930	GO:0000398	AQR_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T13885	GO:0000398	CWC27_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T14080	GO:0000398	DGC14_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T14098	GO:0000398	DHX35_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T14960	GO:0000398	FRG1_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T15291	GO:0000398	GPTC1_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T18228	GO:0000398	PPIL1_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T18248	GO:0000398	PPWD1_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T19520	GO:0000398	SYF2_HUMAN	9606	nuclear mRNA splicing, via spliceosome
+T22719	GO:0000380	CDK13_MOUSE	10090	alternative nuclear mRNA splicing, via spliceosome
+T18170	GO:0000965	PNPT1_HUMAN	9606	mitochondrial RNA 3'-end processing
+T18170	GO:0000964	PNPT1_HUMAN	9606	mitochondrial RNA 5'-end processing
+T18170	GO:0000958	PNPT1_HUMAN	9606	mitochondrial mRNA catabolic process
+T36687	GO:0006351	RARA_XENLA	8355	transcription, DNA-dependent
+T19066	GO:0006351	SCX_HUMAN	9606	transcription, DNA-dependent
+T28692	GO:0006351	SCX_MOUSE	10090	transcription, DNA-dependent
+T24219	GO:0045190	EXOS3_MOUSE	10090	isotype switching
+T24222	GO:0045190	EXOS6_MOUSE	10090	isotype switching
+T11632	GO:0070383	ABC3A_HUMAN	9606	DNA cytosine deamination
+T11635	GO:0070383	ABC3H_HUMAN	9606	DNA cytosine deamination
+T11632	GO:0080111	ABC3A_HUMAN	9606	DNA demethylation
+T11988	GO:0070914	ARP5_HUMAN	9606	UV-damage excision repair
+T11988	GO:0006302	ARP5_HUMAN	9606	double-strand break repair
+T05956	GO:0006285	MUG_ECOLI	83333	base-excision repair, AP site formation
+T37807	GO:0000724	ASF1A_ARATH	3702	double-strand break repair via homologous recombination
+T13739	GO:0000724	CT029_HUMAN	9606	double-strand break repair via homologous recombination
+T21074	GO:0000724	ZFY26_HUMAN	9606	double-strand break repair via homologous recombination
+T06213	GO:0015949	RELA_ECOLI	83333	nucleobase, nucleoside and nucleotide interconversion
+T06357	GO:0015949	SPOT_ECOLI	83333	nucleobase, nucleoside and nucleotide interconversion
+T12896	GO:0042278	CF130_HUMAN	9606	purine nucleoside metabolic process
+T16647	GO:0042278	MACD1_HUMAN	9606	purine nucleoside metabolic process
+T16648	GO:0042278	MACD2_HUMAN	9606	purine nucleoside metabolic process
+T27674	GO:0046085	PPAP_MOUSE	10090	adenosine metabolic process
+T27674	GO:0006144	PPAP_MOUSE	10090	purine base metabolic process
+T27674	GO:0009117	PPAP_MOUSE	10090	nucleotide metabolic process
+T06213	GO:0015969	RELA_ECOLI	83333	guanosine tetraphosphate metabolic process
+T06295	GO:0006212	RUTA_ECOLI	83333	uracil catabolic process
+T06296	GO:0006212	RUTB_ECOLI	83333	uracil catabolic process
+T06297	GO:0006212	RUTC_ECOLI	83333	uracil catabolic process
+T06298	GO:0006212	RUTD_ECOLI	83333	uracil catabolic process
+T06300	GO:0006212	RUTF_ECOLI	83333	uracil catabolic process
+T06301	GO:0006212	RUTG_ECOLI	83333	uracil catabolic process
+T06880	GO:0006212	YDFG_ECOLI	83333	uracil catabolic process
+T27388	GO:0046069	PDE2A_MOUSE	10090	cGMP catabolic process
+T27388	GO:0006198	PDE2A_MOUSE	10090	cAMP catabolic process
+T06247	GO:0046133	RIHB_ECOLI	83333	pyrimidine ribonucleoside catabolic process
+T06188	GO:0006207	PYRC_ECOLI	83333	'de novo' pyrimidine base biosynthetic process
+T06189	GO:0006207	PYRD_ECOLI	83333	'de novo' pyrimidine base biosynthetic process
+T32500	GO:0006240	KCY_RAT	10116	dCDP biosynthetic process
+T32500	GO:0006227	KCY_RAT	10116	dUDP biosynthetic process
+T32500	GO:0046705	KCY_RAT	10116	CDP biosynthetic process
+T32500	GO:0006225	KCY_RAT	10116	UDP biosynthetic process
+T14276	GO:0046105	DYRL1_HUMAN	9606	thymidine biosynthetic process
+T06193	GO:0008616	QUEA_ECOLI	83333	queuosine biosynthetic process
+T06400	GO:0008616	TGT_ECOLI	83333	queuosine biosynthetic process
+T28599	GO:0031440	SAHH2_MOUSE	10090	regulation of mRNA 3'-end processing
+T13326	GO:0043484	CLK4_HUMAN	9606	regulation of RNA splicing
+T23445	GO:0032793	CRTC2_MOUSE	10090	positive regulation of CREB transcription factor activity
+T31861	GO:0032793	EPHA5_RAT	10116	positive regulation of CREB transcription factor activity
+T27281	GO:0043433	PA2GX_MOUSE	10090	negative regulation of transcription factor activity
+T19121	GO:0032088	SETD6_HUMAN	9606	negative regulation of NF-kappaB transcription factor activity
+T29405	GO:0032088	TAXB1_MOUSE	10090	negative regulation of NF-kappaB transcription factor activity
+T40138	GO:0006355	LBD41_ARATH	3702	regulation of transcription, DNA-dependent
+T42277	GO:0006355	Y5698_ARATH	3702	regulation of transcription, DNA-dependent
+T36243	GO:0045892	MTG8R_XENLA	8355	negative regulation of transcription, DNA-dependent
+T27580	GO:0045892	PLCB1_MOUSE	10090	negative regulation of transcription, DNA-dependent
+T28692	GO:0045892	SCX_MOUSE	10090	negative regulation of transcription, DNA-dependent
+T21197	GO:0045892	ZN425_HUMAN	9606	negative regulation of transcription, DNA-dependent
+T21207	GO:0045892	ZN438_HUMAN	9606	negative regulation of transcription, DNA-dependent
+T21370	GO:0045892	ZN703_HUMAN	9606	negative regulation of transcription, DNA-dependent
+T21397	GO:0045892	ZN746_HUMAN	9606	negative regulation of transcription, DNA-dependent
+T16654	GO:0016480	MAF1_HUMAN	9606	negative regulation of transcription from RNA polymerase III promoter
+T26070	GO:0006357	LIME1_MOUSE	10090	regulation of transcription from RNA polymerase II promoter
+T12551	GO:0000122	CBX6_HUMAN	9606	negative regulation of transcription from RNA polymerase II promoter
+T12552	GO:0000122	CBX7_HUMAN	9606	negative regulation of transcription from RNA polymerase II promoter
+T23954	GO:0000122	DSCR6_MOUSE	10090	negative regulation of transcription from RNA polymerase II promoter
+T25107	GO:0000122	HBBZ_MOUSE	10090	negative regulation of transcription from RNA polymerase II promoter
+T25108	GO:0000122	HBE_MOUSE	10090	negative regulation of transcription from RNA polymerase II promoter
+T32240	GO:0000122	HCFC2_RAT	10116	negative regulation of transcription from RNA polymerase II promoter
+T29025	GO:0000122	SOX11_MOUSE	10090	negative regulation of transcription from RNA polymerase II promoter
+T19293	GO:0043547	SNX13_HUMAN	9606	positive regulation of GTPase activity
+T22630	GO:0043089	CCL19_MOUSE	10090	positive regulation of Cdc42 GTPase activity
+T27388	GO:0030818	PDE2A_MOUSE	10090	negative regulation of cAMP biosynthetic process
+T18170	GO:0061014	PNPT1_HUMAN	9606	positive regulation of mRNA catabolic process
+T18170	GO:0000962	PNPT1_HUMAN	9606	positive regulation of mitochondrial RNA catabolic process
+T11946	GO:0033126	ARHGA_HUMAN	9606	positive regulation of GTP catabolic process
+T11729	GO:0045893	AF1Q_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T14166	GO:0045893	DNJC2_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T40350	GO:0045893	NAC69_ARATH	3702	positive regulation of transcription, DNA-dependent
+T27580	GO:0045893	PLCB1_MOUSE	10090	positive regulation of transcription, DNA-dependent
+T18533	GO:0045893	RBP56_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T18770	GO:0045893	RN187_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T20044	GO:0045893	TOX3_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T20515	GO:0045893	WAC_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T41986	GO:0045893	WRK20_ARATH	3702	positive regulation of transcription, DNA-dependent
+T21068	GO:0045893	ZFP90_HUMAN	9606	positive regulation of transcription, DNA-dependent
+T34613	GO:0045893	ZFP90_RAT	10116	positive regulation of transcription, DNA-dependent
+T24759	GO:0045944	GDF2_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T25180	GO:0045944	HNRPG_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T26360	GO:0045944	MASTR_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T26413	GO:0045944	MED10_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T17131	GO:0045944	NCUG1_HUMAN	9606	positive regulation of transcription from RNA polymerase II promoter
+T18061	GO:0045944	PHX2A_HUMAN	9606	positive regulation of transcription from RNA polymerase II promoter
+T28692	GO:0045944	SCX_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T29157	GO:0045944	SSBP3_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T29346	GO:0045944	T2FA_MOUSE	10090	positive regulation of transcription from RNA polymerase II promoter
+T24117	GO:0034638	ENPP2_MOUSE	10090	phosphatidylcholine catabolic process
+T31853	GO:0034638	ENPP2_RAT	10116	phosphatidylcholine catabolic process
+T06381	GO:0006427	SYH_ECOLI	83333	histidyl-tRNA aminoacylation
+T05219	GO:0019607	AMO_ECOLI	83333	phenylethylamine catabolic process
+T05388	GO:0008295	DCOR_ECOLI	83333	spermidine biosynthetic process
+T05287	GO:0019285	BETB_ECOLI	83333	glycine betaine biosynthetic process from choline
+T05837	GO:0009088	KHSE_ECOLI	83333	threonine biosynthetic process
+T25091	GO:0030213	HAS1_MOUSE	10090	hyaluronan biosynthetic process
+T25093	GO:0030213	HAS3_MOUSE	10090	hyaluronan biosynthetic process
+T28678	GO:0022904	SCO2_MOUSE	10090	respiratory electron transport chain
+T05228	GO:0019646	APPB_ECOLI	83333	aerobic electron transport chain
+T05229	GO:0019646	APPC_ECOLI	83333	aerobic electron transport chain
+T32500	GO:0022602	KCY_RAT	10116	ovulation cycle process
+T11632	GO:0045071	ABC3A_HUMAN	9606	negative regulation of viral genome replication
+T11635	GO:0045869	ABC3H_HUMAN	9606	negative regulation of retroviral genome replication
+T38283	GO:0010183	CHX21_ARATH	3702	pollen tube guidance
+T39914	GO:0010154	GRP2B_ARATH	3702	fruit development
+T40633	GO:0048440	PHYK2_ARATH	3702	carpel development
+T38907	GO:0010228	EDL3_ARATH	3702	vegetative to reproductive phase transition of meristem
+T42011	GO:0009942	WRKY2_ARATH	3702	longitudinal axis specification
+T33294	GO:0008585	PITX2_RAT	10116	female gonad development
+T25350	GO:0008584	IF2B_MOUSE	10090	male gonad development
+T33294	GO:0008584	PITX2_RAT	10116	male gonad development
+T44597	GO:0060176	HD_DICDI	44689	regulation of aggregation involved in sorocarp development
+T30454	GO:0035038	WEE2_MOUSE	10090	female pronucleus assembly
+T29033	GO:0007339	SP17_MOUSE	10090	binding of sperm to zona pellucida
+T30454	GO:0007343	WEE2_MOUSE	10090	egg activation
+T27580	GO:0060466	PLCB1_MOUSE	10090	activation of meiosis involved in egg activation
+T19541	GO:0060478	SYT6_HUMAN	9606	acrosomal vesicle exocytosis
+T39137	GO:0048235	FB215_ARATH	3702	pollen sperm cell differentiation
+T40467	GO:0048235	OPT8_ARATH	3702	pollen sperm cell differentiation
+T25134	GO:0007283	HERC4_MOUSE	10090	spermatogenesis
+T25152	GO:0007283	HILS1_MOUSE	10090	spermatogenesis
+T25185	GO:0007283	HORM1_MOUSE	10090	spermatogenesis
+T27592	GO:0043046	PLD6_MOUSE	10090	DNA methylation involved in gamete generation
+T29500	GO:0043046	TDRD5_MOUSE	10090	DNA methylation involved in gamete generation
+T25185	GO:0048477	HORM1_MOUSE	10090	oogenesis
+T30454	GO:0060283	WEE2_MOUSE	10090	negative regulation of oocyte development
+T27592	GO:0030719	PLD6_MOUSE	10090	P granule organization
+T29500	GO:0030719	TDRD5_MOUSE	10090	P granule organization
+T36568	GO:0001556	PLK1_XENLA	8355	oocyte maturation
+T13949	GO:0007286	D19L2_HUMAN	9606	spermatid development
+T27592	GO:0007286	PLD6_MOUSE	10090	spermatid development
+T29500	GO:0007286	TDRD5_MOUSE	10090	spermatid development
+T30036	GO:0007286	TSSK2_MOUSE	10090	spermatid development
+T24641	GO:0035093	FSHR_MOUSE	10090	spermatogenesis, exchange of chromosomal proteins
