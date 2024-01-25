@@ -152,10 +152,19 @@ The example below shows the effect of applying the `cumulate` falg in `plot.ipun
 ## Critical Assessment of protein Function Annotation (CAFA)
 
 ### Provious CAFA challanges
-In order to replicate CAFA results, you can simply adapt the input files. 
-  - *No/partial knowledge* can be reproduced by filtering/splitting the `ground truth file` 
-  - In order to exclude specific terms from the analyses, 
-e.g. generic "binding" terms, you can directly modify the input `ontology file` 
+
+|        | Ground truth | Ontology                                | Sequences      | Target lists                                      |
+|--------|--------------|-----------------------------------------|----------------|---------------------------------------------------|
+| CAFA 1 | [cafa1_gt.tsv](../datasets/cafa1_gt.tsv) | N/A                                        | [cafa1_gt.fasta](../datasets/cafa1_gt.fasta) | N/A                                                  |
+| CAFA 2 | [cafa2_gt.tsv](../datasets/cafa2_gt.tsv) | [go_20130615.obo](../datasets/cafa2_go_20130615-termdb.obo)            | [cafa2_gt.fasta](../datasets/cafa2_gt.fasta) | [cafa2_type1.txt](../datasets/cafa2_type1.txt), [cafa2_type2.txt](../datasets/cafa2_type2.txt), [cafa2_typex.txt](../datasets/cafa2_typex.txt) |
+| CAFA 3 | [cafa3_gt.tsv](../datasets/cafa3_gt.tsv) | [go_20160601.obo](../datasets/cafa3_gene_ontology_edit.obo.2016-06-01)° | [cafa3_gt.fasta](../datasets/cafa3_gt.fasta) | [cafa3_type1.txt](../datasets/cafa3_type1.txt), [cafa3_type2.txt](../datasets/cafa3_type2.txt), [cafa3_typex.txt](../datasets/cafa3_typex.txt) |
+
+In order to replicate CAFA results, you can simply adapt the input files listed in the table above. 
+  - `No-knowledge` and `Partial-knowledge` benchmarks can be reproduced by filtering the Ground truth file based on Target lists files
+  - In order to exclude specific terms from the analyses you can directly modify the input `Ontology` file. For example you can remove the "binding" term and its children. 
+
+° The version of the provided ontology is the most likely but not necessarely the same as the one used in the official evaluation.
+ 
 
 ### CAFA5 / Kaggle
 Owing to its reliability and accuracy, the organizers have selected CAFA-evaluator as the official evaluation software
