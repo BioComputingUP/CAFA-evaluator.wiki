@@ -7,6 +7,10 @@ The word `aspect`, `namespace` and `sub-ontology` are used interchangeably in th
   <img alt="workflow" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/68996bd6-5cd8-47ae-9073-ff8b9804a986">
 </picture>
 
+<p align="center">
+  <b>Figure 1. CAFA-evaluator workflow.</b>
+</p>
+
 ### Parsing
 
 `Ontology file` - Only the OBO format is accepted. The following rules are applied: 
@@ -38,15 +42,18 @@ Two propagation strategies are available:
   - `max` scores are propagated considering always the max.
   - `fill` prediction scores are propagated without overwriting the scores assigned to the parents.
 
+In some cases the propagation strategy can affect the final evaluation and is not possible to predict which one gives higher scores without knowing the data.
+
 <p align="center" width="100%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/7b04bced-968f-4fd3-984a-9b51445f64fd" width="800">
   <img alt="propagation" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/d183cfb3-5c67-4f42-91c9-c3c82be86a8f" width="800">
 </picture>
 </p>
+<p align="center">
+  <b>Figure 2. Example of different propagation startegies.</b>
+</p>
 
-
-In some cases the propagation strategy can affect the final evaluation and is not possible to predict which one gives higher scores without knowing the data.
 
 ## Evaluation
 
@@ -86,6 +93,10 @@ In the example below, target no. 2 is in the ground truth but it is not predicte
 </picture>
 </p>
 
+<p align="center">
+  <b>Figure 3. Example of a prediction of two targets (proteins).</b>
+</p>
+
 ### Information accretion and weighted evaluation
 
 When the information accretion (IA) file is provided, the CAFA-evaluator tools also provides weighted evaluation for the precision, recall, misinformation and remaining uncertainty measures. This is provided by weighting nodes in the graph based on thei information accretion before calculating the confusion matrix. For example, for a given target the TP is not simply the number of intersecting nodes between the prediction and ground truth sub-graphs, but instead the sum of intersecting nodes multiplied by the corresponding imformation accretion value. Misinformation and remaining uncertainty are always normalized (micro-average) considering all targets in the ground truth. As in the formulas below.
@@ -113,21 +124,27 @@ A nicer explanation is also provided in a [Kaggle discussion thread](https://www
 
 ### Propagation
 
-The example below shows the effect of the two different propagation startegy for the first example figure of this page. `max` propagation on the left, and `fill` on the right. Notably in this specific case, the fill propagation gives a higher F-max.
+The example below shows the effect of the two different propagation startegies for the two examples of Figure 2. `max` propagation on the left, and `fill` on the right. Notably in this specific case, the fill propagation gives a higher F-max.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8482728f-fcdf-4eb8-abc2-8cbe2eef1ce2" width="800">
   <img alt="propagation_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/221c2aad-03b8-4ecc-b858-f6c33cab8b28" width="800">
 </picture>
 
+
+<b>Figure 4. Precision recall curves of two predictions (see Figure 2) expanded with different propagation strategies.</b>
+
+
 ### Normalization and roots
 
-The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the figure above. On the right, the same plot show the effect of removing the roots from the ontology (and therefore excluding them from both the ground truth and the prediction).
+The example below shows the effect on the precision recall curves and max F-score for the three different normalization strategies. The prediction and ground truth contain exatecly the same graphs of the Figure 3. On the right, the same plot show the effect on precision recall curves when removing the roots from the ontology (and therefore excluding them from both the ground truth and the predictions).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/5308abc5-c0a7-4854-95a4-3f1f76742cc1" width="1100">
   <img alt="normalization_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/8fa4eeb3-8d9f-4950-9b99-d42018ba1da4" width="1100">
 </picture>
+
+<b>Figure 5. Precision recall curves of the same prediction (see Figure 3) normalized with different strategies.</b>
 
 ### Number of thresholds (tau)
 
@@ -138,6 +155,8 @@ The example below show the effect of changing the threshold step (`th_step`) par
   <img alt="threshold_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/eb08ca26-e494-4858-884a-963f53882c94" width="1170">
 </picture>
 
+<b>Figure 6. Precision recall curves of the same prediction using different precision (number of thresholds) for the evaluation.</b>
+
 
 ### Monotonic curves
 
@@ -147,6 +166,8 @@ The example below shows the effect of applying the `cumulate` falg in `plot.ipun
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/b50841b7-9162-4d5c-9b4e-cd111d122a31" width="770">
   <img alt="monotonic_plot" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/0cc9de9e-fa9a-480c-924f-4751f9052e0e" width="770">
 </picture>
+
+<b>Figure 7. Precision recall curves of the same prediction excluding or including a comulative operation to obtain monotonic curves.</b>
 
 
 ## Critical Assessment of protein Function Annotation (CAFA)
