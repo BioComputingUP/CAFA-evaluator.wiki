@@ -116,9 +116,9 @@ When the information accretion (IA) file is provided, the CAFA-evaluator tools a
 </p>
 
 Information accretion can be calculated as described in
-[Wyatt and Radivojac, Bioinformatics, 2013](https://pubmed.ncbi.nlm.nih.gov/23813009/).
+[Wyatt and Radivojac, Bioinformatics, 2013](https://pubmed.ncbi.nlm.nih.gov/23813009/). A nice explanation is also provided in a [Kaggle discussion thread](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/405237).
 
-A nicer explanation is also provided in a [Kaggle discussion thread](https://www.kaggle.com/competitions/cafa-5-protein-function-prediction/discussion/405237).
+You can find an implemenation of Information Accretion calculation used for the Gene Ontology prediction in CAFA5 (Kaggle) in the [InformationAccretion](https://github.com/claradepaolis/InformationAccretion) repo.
 
 ## Examples
 
