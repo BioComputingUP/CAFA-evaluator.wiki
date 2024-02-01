@@ -66,9 +66,9 @@ Note that TN are not considered since usually the ontology graph is huge compare
 
 ### Normalization
 
-The CAFA-evaluator package provides different normalization strategies to provide an evaluation at the dataset level (micro-average). 
+The CAFA-evaluator package provides different normalization strategies to provide an evaluation at the dataset level. 
 
-In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1037-6) normalization is performed in a peculiar way where the precision is normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
+In CAFA [Genome Biology, 2016](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1037-6) normalization is performed in a peculiar way. The precision is calculated for each target independently (`macro-average`) and then normalized over the number of predicted targets at a given score, while the recall is normalized by the number of targets in the ground truth as described in the formulas below.
 
 <p align="center" width="100%">
 <picture>
@@ -96,6 +96,8 @@ In the example below, target no. 2 is in the ground truth but it is not predicte
 <p align="center">
   <b>Figure 3. Example of a prediction of two targets (proteins).</b>
 </p>
+
+The current implementation of the software also provides `micro-average` evaluation. The micro-average is calculated normilizing the confusion matrices of each target by the number of targets. As for the macro-average it is possible to choose to normalize by the number of ground truth or predicted targets setting the `norm` parameter.
 
 ### Information accretion and weighted evaluation
 
