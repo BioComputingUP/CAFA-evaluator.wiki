@@ -1,3 +1,16 @@
+
+CAFA-evaluator is a Python program designed to evaluate the performance of prediction methods on targets 
+with hierarchical concept dependencies.
+It generalizes multi-label evaluation to modern ontologies where the prediction targets are drawn 
+from a directed acyclic graph and achieves high efficiency by leveraging matrix computation and topological sorting.
+
+The code replicates the 
+[Critical Assessment of protein Function Annotation (CAFA)](https://www.biofunctionprediction.org/cafa/) benchmarking, 
+which evaluates predictions of the consistent subgraphs in [Gene Ontology](http://geneontology.org/). 
+The package also contains a **Jupyter Notebook** to generate precision-recall and remaining uncertainty–misinformation curves.
+CAFA-evaluator implementation was inspired by the original Matlab code used in CAFA2 assessment and available at 
+[https://github.com/yuxjiang/CAFA2](https://github.com/yuxjiang/CAFA2).
+
 The word `aspect`, `namespace` and `sub-ontology` are used interchangeably in the following documentation.
 
 ## Workflow
