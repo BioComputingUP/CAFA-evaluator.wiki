@@ -14,10 +14,9 @@ CAFA-evaluator implementation was inspired by the original Matlab code used in C
 The word `aspect`, `namespace` and `sub-ontology` are used interchangeably in the following documentation.
 
 ## Workflow
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/2d917580-0406-4c20-8572-aae37e3105b2">
-  <img alt="workflow" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/68996bd6-5cd8-47ae-9073-ff8b9804a986">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/0aabc15d-6bce-4438-877e-33f1d0aca932">
+  <img alt="workflow" src="https://github.com/BioComputingUP/CAFA-evaluator/assets/3759242/799aaffa-cf9b-4022-92d6-e821c5bc2b74">
 </picture>
 
 <p align="center">
